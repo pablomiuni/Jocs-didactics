@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "Jocs Didactics.sln"
+    "dotnet.defaultSolution": "Jocs Didactics.slnx"
 }
