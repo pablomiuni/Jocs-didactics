@@ -973,7 +973,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a0b0b4e169255684f919bf04c41e3f14, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuManager
-  nomDeLEscena: EscenaInicial
+  nomDeLEscena: EscenaPrincipal
 --- !u!4 &1567911830
 Transform:
   m_ObjectHideFlags: 0
