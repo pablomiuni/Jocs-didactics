@@ -2,18 +2,15 @@ using UnityEngine;
 
 namespace SistemaDialogo
 {
-    public class DialogoTurno : MonoBehaviour
+    [System.Serializable]
+    public class DialogoTurno
     {
-        // Start is called once before the first execution of Update after the MonoBehaviour is created
-        void Start()
-        {
-        
-        }
+        [field: SerializeField]
+        public DialogoPersonaje Personatge { get; private set; }
 
-        // Update is called once per frame
-        void Update()
-        {
-        
-        }
+        [SerializeField, TextArea(2, 4)]
+        private string liniaDialeg = string.Empty;
+
+        public string LiniaDialeg => liniaDialeg;
     }
 }
