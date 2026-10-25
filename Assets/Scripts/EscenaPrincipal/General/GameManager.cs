@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace SistemaDialogo
+namespace UnDiaAlBosc
 {
     public class GameManager:MonoBehaviour
     {

@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace SistemaDialogo
+namespace UnDiaAlBosc
 {
     [CreateAssetMenu(fileName = "DialogoPersonaje", menuName = "Scriptable Objects/DialogoPersonaje")]
     public class DialogoPersonaje : ScriptableObject

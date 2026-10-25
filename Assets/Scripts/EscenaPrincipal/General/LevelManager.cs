@@ -9,7 +9,7 @@ el nom dels fondos se posa amb minúscules
 ------------------------------------------------------------------------
 */
 
-namespace SistemaDialogo
+namespace UnDiaAlBosc
 {
     [System.Serializable]
     public struct FondoInfo

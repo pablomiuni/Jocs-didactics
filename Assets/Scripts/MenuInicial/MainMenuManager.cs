@@ -1,16 +1,22 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class MainMenuManager : MonoBehaviour
+
+namespace UnDiaAlBosc
 {
-    public string nomDeLEscena;
+    public class MainMenuManager : MonoBehaviour
+    {
+        public string nomDeLEscena;
 
-    public void començarJoc(){
-        SceneManager.LoadScene(nomDeLEscena);
-    }
+        public void començarJoc()
+        {
+            SceneManager.LoadScene(nomDeLEscena);
+        }
 
-    public void eixirDelJoc(){
-        Debug.Log("S'ha tancat el joc."); // Es mostra al directori de proves de Unity
-        Application.Quit();
+        public void eixirDelJoc()
+        {
+            Debug.Log("S'ha tancat el joc."); // Es mostra al directori de proves de Unity
+            Application.Quit();
+        }
     }
 }
