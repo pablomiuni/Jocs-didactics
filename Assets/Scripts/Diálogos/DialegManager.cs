@@ -1,0 +1,97 @@
+using System.Collections;
+using System.Collections.Generic;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+
+
+namespace UnDiaAlBosc
+{
+    public class DialegManager : MonoBehaviour
+    {
+        //DialegUI
+        [SerializeField] private RectTransform caixaDialeg;
+        [SerializeField] private RectTransform Personatge1;
+        [SerializeField] private RectTransform Personatge2;
+        [SerializeField] private Image fotoPersonatge1;
+        [SerializeField] private Image fotoPersonatge2;
+        [SerializeField] private GameObject recuadreNom1;
+        [SerializeField] private GameObject recuadreNom2;
+        [SerializeField] private TextMeshProUGUI nomPersonatge1;
+        [SerializeField] private TextMeshProUGUI nomPersonatge2;
+        [SerializeField] private TextMeshProUGUI textDialeg;
+
+        public static DialegManager Instance { get; private set; }
+        private Queue<DialogoTurno> tornDialegCua;
+
+
+        private void Awake()
+        {
+            Instance = this;
+            OcultarDialeg();
+        }
+
+        public void IniciarDialeg(ConversacionSO conversacio)
+        {
+            tornDialegCua = new Queue<DialogoTurno>(conversacio.TornDialegLlista);
+            StartCoroutine(DialogoCoroutine());
+        }
+
+        private IEnumerator DialogoCoroutine()
+        {
+            MostrarDialeg();
+            while (tornDialegCua.Count > 0)
+            {
+                DialogoTurno tornDialeg = tornDialegCua.Dequeue();
+                LimpiarDialeg();
+                SetPersonatge(tornDialeg.Personatge);
+                textDialeg.text = tornDialeg.LiniaDialeg;
+                yield return new WaitUntil(() => Input.GetKeyDown(KeyCode.Space));
+                yield return null;
+            }
+            OcultarDialeg();
+        }
+
+        public void MostrarDialeg()
+        {
+            caixaDialeg.gameObject.SetActive(true);
+        }
+
+        public void OcultarDialeg()
+        {
+            caixaDialeg.gameObject.SetActive(false);
+        }
+
+        public void SetPersonatge(DialogoPersonaje personatge)
+        {
+            if (personatge == null) return;
+            if (personatge.Costat == 0)
+            {
+                recuadreNom1.SetActive(true);
+                nomPersonatge1.text = personatge.NomP;
+                fotoPersonatge1.sprite = personatge.ImatgeP;
+                Personatge1.sizeDelta = new Vector2(750, 750);
+                fotoPersonatge1.color = new Color32(255, 255, 255, 255);
+            }
+            else if (personatge.Costat == 1)
+            {
+                recuadreNom2.SetActive(true);
+                nomPersonatge2.text = personatge.NomP;
+                fotoPersonatge2.sprite = personatge.ImatgeP;
+                Personatge2.sizeDelta = new Vector2(750, 750);
+                fotoPersonatge2.color = new Color32(255, 255, 255, 255);
+            }
+        }
+
+        public void LimpiarDialeg()
+        {
+            textDialeg.text = string.Empty;
+            recuadreNom1.SetActive(false);
+            recuadreNom2.SetActive(false);
+            fotoPersonatge1.color = new Color32(123, 123, 123, 255);
+            fotoPersonatge2.color = new Color32(123, 123, 123, 255);
+            Personatge1.sizeDelta = new Vector2(700, 700);
+            Personatge2.sizeDelta = new Vector2(700, 700);
+        }
+    }
+}
