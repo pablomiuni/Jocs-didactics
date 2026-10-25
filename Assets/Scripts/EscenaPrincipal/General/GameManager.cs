@@ -5,10 +5,23 @@ namespace SistemaDialogo
     public class GameManager:MonoBehaviour
     {
         [SerializeField] private GameObject canvaDialog;
-        [SerializeField] private GameObject canvaGamePlay;
+        [SerializeField] private GameObject canvaMostrador;
+        [SerializeField] private GameObject canvaTaulell;
         [SerializeField] private LevelManager levelManager;
 
         [SerializeField] private string[] nomsFondos;
+
+        public void canviarMostradorTaulell(string s) {
+            string pantallaActual = s.ToLower();
+            
+            if (pantallaActual == "mostrador"){
+                canvaMostrador.SetActive(false);
+                canvaTaulell.SetActive(true);
+            } else if (pantallaActual == "taulell"){
+                canvaTaulell.SetActive(false);
+                canvaMostrador.SetActive(true);
+            }
+        }
 
         void Update()
         {
@@ -19,9 +32,9 @@ namespace SistemaDialogo
                     canvaDialog.SetActive(false);
                 }
 
-                if (canvaGamePlay != null)
+                if (canvaMostrador != null)
                 {
-                    canvaGamePlay.SetActive(true);
+                    canvaMostrador.SetActive(true);
                 }
 
                 if (levelManager != null)
