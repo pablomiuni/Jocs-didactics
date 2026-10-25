@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51da102d0743f684f99f35c12db30c6c, type: 3}
+  m_Name: Julia-Marc
+  m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
+  tornDialegLlista:
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 95ccaad223adb3c4693b34cd1591d7a5, type: 2}
+    liniaDialeg: Tia, tia, tiaaaa!! Saps que m'ha passat?!
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 946c8765c0930a642aecb7b7b777ff52, type: 2}
+    liniaDialeg: Hola Marc, bon dia. Que ha passat?
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 95ccaad223adb3c4693b34cd1591d7a5, type: 2}
+    liniaDialeg: "No teu vas a creure!! M'he he topetat la pedra m\xE9s al\xB7lucinant de tot el planeta! Te la fotma exacta d'un TIRANOSAURE REX!! N'estic segur de que \xE9s un f\xF2ssil de veritat :D"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 946c8765c0930a642aecb7b7b777ff52, type: 2}
+    liniaDialeg: ...
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 95ccaad223adb3c4693b34cd1591d7a5, type: 2}
+    liniaDialeg: "Aiii miraaa!! Ahi est\xE0 Paula, vaig a ensenyar-li el meu descobriment. Paulaaa!!"
