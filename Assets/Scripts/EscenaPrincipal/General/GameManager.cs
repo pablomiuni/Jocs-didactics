@@ -8,6 +8,8 @@ namespace UnDiaAlBosc
         [SerializeField] private GameObject canvaDialog;
         [SerializeField] private GameObject canvaMostrador;
         [SerializeField] private GameObject canvaTaulell;
+        [SerializeField] private GameObject canvaConfiguracio;
+        [SerializeField] private GameObject canvaReceptari;
 
         [Header("Managers")]
         [SerializeField] private LevelManager levelManager;
@@ -24,6 +26,12 @@ namespace UnDiaAlBosc
         [SerializeField] private float alturiaSalt = 40f;
         [SerializeField] private int numeroSalts = 3;
 
+        /*
+        -----------------------------------------
+        FUNCIONS AUXILIARS PER A BOTONS DEL CANVA
+        -----------------------------------------
+        */
+
         public void canviarMostradorTaulell(string pantallaDesti) 
         {
             string desti = pantallaDesti.ToLower();
@@ -38,6 +46,23 @@ namespace UnDiaAlBosc
                 canvaTaulell.SetActive(false);
                 canvaMostrador.SetActive(true);
             }
+        }
+
+        public void activarMenuConfiguracio(bool activar){
+            canvaConfiguracio.SetActive(activar);
+        }
+
+        public void activarReceptari(bool activar){
+            canvaReceptari.SetActive(activar);
+        }
+
+        void Start()
+        {
+            canvaDialog.SetActive(true);
+            canvaMostrador.SetActive(false);
+            canvaTaulell.SetActive(false);
+            canvaConfiguracio.SetActive(false);
+            canvaReceptari.SetActive(false);
         }
 
         void Update()

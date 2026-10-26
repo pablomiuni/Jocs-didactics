@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 945089d356355d343b218a86ce0f6811
+guid: 424e8aef1de1d394d8d10e34552d69ec
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1585960307998571522
-    second: Zorro_0
+      213: 6479897870695098687
+    second: spaguetti_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -98,17 +98,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Zorro_0
+      name: spaguetti_0
       rect:
         serializedVersion: 2
-        x: 39
-        y: 0
-        width: 666
-        height: 698
+        x: 221
+        y: 443
+        width: 435
+        height: 220
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 20cbf125f76720610800000000000000
-      internalID: 1585960307998571522
+      spriteID: f39679b08c83de950800000000000000
+      internalID: 6479897870695098687
       vertices: []
       indices: 
       edges: []
@@ -127,7 +140,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -137,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Zorro_0: 1585960307998571522
+      spaguetti_0: 6479897870695098687
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
