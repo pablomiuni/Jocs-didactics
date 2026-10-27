@@ -2,7 +2,15 @@ using UnityEngine;
 
 namespace UnDiaAlBosc
 {
-    public class GameManager:MonoBehaviour
+    public enum FaseJoc
+    {
+        CiutatDia,
+        BoscDia,
+        BoscNit,
+        CiutatNit
+    }
+
+    public class GameManager : MonoBehaviour
     {
         [Header("Canvas")]
         [SerializeField] private GameObject canvaDialog;
@@ -14,9 +22,6 @@ namespace UnDiaAlBosc
         [Header("Managers")]
         [SerializeField] private LevelManager levelManager;
         [SerializeField] private AnimationManager animationManager;
-
-        [Header("Llista nom fondos")]
-        [SerializeField] private string[] nomsFondos;
 
         [Header("Animació del Client")]
         [SerializeField] private RectTransform clientRectTransform;
@@ -32,29 +37,6 @@ namespace UnDiaAlBosc
         -----------------------------------------
         */
 
-        public void canviarMostradorTaulell(string pantallaDesti) 
-        {
-            string desti = pantallaDesti.ToLower();
-            
-            if (desti == "taulell")
-            {
-                canvaMostrador.SetActive(false);
-                canvaTaulell.SetActive(true);
-            } 
-            else if (desti == "mostrador")
-            {
-                canvaTaulell.SetActive(false);
-                canvaMostrador.SetActive(true);
-            }
-        }
-
-        public void activarMenuConfiguracio(bool activar){
-            canvaConfiguracio.SetActive(activar);
-        }
-
-        public void activarReceptari(bool activar){
-            canvaReceptari.SetActive(activar);
-        }
 
         void Start()
         {
@@ -63,6 +45,7 @@ namespace UnDiaAlBosc
             canvaTaulell.SetActive(false);
             canvaConfiguracio.SetActive(false);
             canvaReceptari.SetActive(false);
+            canviarFase(FaseJoc.CiutatDia);
         }
 
         void Update()
@@ -78,26 +61,72 @@ namespace UnDiaAlBosc
                 {
                     canvaMostrador.SetActive(true);
                 }
-
-                if (levelManager != null)
-                {
-                    levelManager.canviarFons(nomsFondos[1]);
-                }
+                canviarFase(FaseJoc.BoscDia);
             }
 
             if (Input.GetKeyDown(KeyCode.M))
             {
-                if (canvaMostrador.activeSelf){
+                if (canvaMostrador.activeSelf)
+                {
                     animationManager.vindreClient(
-                            clientRectTransform, 
-                            posIniciClient, 
-                            posFinalClient, 
-                            duracioAnimacio, 
-                            alturiaSalt, 
+                            clientRectTransform,
+                            posIniciClient,
+                            posFinalClient,
+                            duracioAnimacio,
+                            alturiaSalt,
                             numeroSalts
                         );
                 }
             }
+        }
+
+        public void canviarMostradorTaulell(string pantallaDesti)
+        {
+            string desti = pantallaDesti.ToLower();
+
+            if (desti == "taulell")
+            {
+                canvaMostrador.SetActive(false);
+                canvaTaulell.SetActive(true);
+            }
+            else if (desti == "mostrador")
+            {
+                canvaTaulell.SetActive(false);
+                canvaMostrador.SetActive(true);
+            }
+        }
+
+        public void activarMenuConfiguracio(bool activar)
+        {
+            canvaConfiguracio.SetActive(activar);
+        }
+
+        public void activarReceptari(bool activar)
+        {
+            canvaReceptari.SetActive(activar);
+        }
+
+        public void canviarFase(FaseJoc novaFase)
+        {
+            switch (novaFase)
+            {
+                case FaseJoc.CiutatDia:
+                    levelManager.canviarFons(0);
+                    break;
+                case FaseJoc.BoscDia:
+                    levelManager.canviarFons(1);
+                    break;
+                case FaseJoc.BoscNit:
+                    levelManager.canviarFons(2);
+                    break;
+                case FaseJoc.CiutatNit:
+                    levelManager.canviarFons(3);
+                    break;
+                default:
+                    Debug.LogWarning("Fase de joc desconeguda: " + novaFase);
+                    break;
+            }
+
         }
     }
 }

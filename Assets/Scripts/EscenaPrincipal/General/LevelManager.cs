@@ -1,54 +1,38 @@
 using UnityEngine;
+using UnityEngine.UI;
 using System.Collections.Generic;
 
-/*
-------------------------------------------------------------------------
-AVÍS IMPORTANT
-
-el nom dels fondos se posa amb minúscules
-------------------------------------------------------------------------
-*/
 
 namespace UnDiaAlBosc
 {
-    [System.Serializable]
-    public struct FondoInfo
-    {
-        public string nombre;
-        public Sprite sprite;
-    }
-
     public class LevelManager : MonoBehaviour
     {
-        [SerializeField] private List<FondoInfo> listaFondos;
+        [SerializeField] private List<Sprite> llistaFons;
 
-        //Els diccionaris no se poden mostrar en l'inspector, per això que passa açò
-        private Dictionary<string, Sprite> diccionarioFondos = new Dictionary<string, Sprite>();
+        [SerializeField] private Image fonsSprite;
+        [SerializeField] private RectTransform fonsTamany;
 
-        [SerializeField] private SpriteRenderer fons;
 
-        void Awake()
+        void Start()
         {
-            foreach (var item in listaFondos)
+            if (fonsSprite == null || fonsTamany == null)
             {
-                if (!diccionarioFondos.ContainsKey(item.nombre))
-                {
-                    diccionarioFondos.Add(item.nombre, item.sprite);
-                }
+                Debug.LogError("L'Image del fons o el RectTransform no estan assignats al LevelManager.");
+                return;
             }
+            fonsTamany.sizeDelta = new Vector2(1920f, 1080f);
+            //Vector2(Screen.width, Screen.height) per a adaptar-la a qualsevol resolució de pantalla
         }
 
-        public void canviarFons(string s)
+        public void canviarFons(int i)
         {
-            // Ho pose en minúscules
-            string nombreFondo = s.ToLower();
-
-            if (diccionarioFondos.ContainsKey(nombreFondo))
+            if (llistaFons != null && i >= 0 && i < llistaFons.Count)
             {
-                if (fons != null)
-                {
-                    fons.sprite = diccionarioFondos[nombreFondo];
-                }
+                fonsSprite.sprite = llistaFons[i];
+            }
+            else
+            {
+                Debug.LogWarning("No hi ha més fons a la llista.");
             }
         }
     }
