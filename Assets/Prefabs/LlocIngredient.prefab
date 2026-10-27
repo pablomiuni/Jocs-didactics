@@ -12,7 +12,6 @@ GameObject:
   - component: {fileID: 5193738577697156235}
   - component: {fileID: 4407847526516911237}
   - component: {fileID: 7797728094952645786}
-  - component: {fileID: 2519418256811805057}
   m_Layer: 5
   m_Name: LlocIngredient
   m_TagString: Untagged
@@ -123,17 +122,3 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 134.53775, y: 69.23097}
   m_EdgeRadius: 0
---- !u!114 &2519418256811805057
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8497809154008039920}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 623bfaabbcf33784ea977306de48b51e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.DishSlot
-  estaOcupat: 0
-  ingredientActual: {fileID: 0}
