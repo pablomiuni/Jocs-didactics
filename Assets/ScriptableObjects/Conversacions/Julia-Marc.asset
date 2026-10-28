@@ -18,8 +18,8 @@ MonoBehaviour:
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 946c8765c0930a642aecb7b7b777ff52, type: 2}
     liniaDialeg: Hola Marc, bon dia. Que ha passat?
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 95ccaad223adb3c4693b34cd1591d7a5, type: 2}
-    liniaDialeg: "No teu vas a creure!! M'he he topetat la pedra m\xE9s al\xB7lucinant de tot el planeta! Te la fotma exacta d'un TIRANOSAURE REX!! N'estic segur de que \xE9s un f\xF2ssil de veritat :D"
+    liniaDialeg: "No teu vas a creure!! M'he he topetat la pedra m\xE9s al\xB7lucinant de tot el planeta! Te la fotma (dislexia d'Alba) exacta d'un TIRANOSAURE REX!! N'estic segur de que \xE9s un f\xF2ssil de veritat :D"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 946c8765c0930a642aecb7b7b777ff52, type: 2}
     liniaDialeg: ...
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 95ccaad223adb3c4693b34cd1591d7a5, type: 2}
-    liniaDialeg: "Aiii miraaa!! Ahi est\xE0 Paula, vaig a ensenyar-li el meu descobriment. Paulaaa!!"
+    liniaDialeg: "Aiii miraaa!! Ahi est\xE0 Papapaula, vaig a ensenyar-li el meu descobriment. Paulaaa!!"

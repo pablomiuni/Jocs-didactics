@@ -42,7 +42,7 @@ namespace UnDiaAlBosc
         {
             canviarFons(0);
             //iniciar conversa inicial (ciutat)
-            //quan s'acabe la conversa, cambiar fons a bosc
+            //quan s'acabe la conversa, canviar fons a bosc
             //iniciar conversa de bosc entre els amics
             //Mostrar el mostrador
             //1r nivell (tutorial)

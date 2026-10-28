@@ -1,6 +1,5 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
-using UnityEngine.UI;
 
 namespace UnDiaAlBosc
 {
@@ -8,16 +7,12 @@ namespace UnDiaAlBosc
     [RequireComponent(typeof(CanvasGroup))]
     public class IngredientController : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
     {
-        [Header("Configuració")]
-        [Tooltip("Assigna aquí els 3 llocs/slots del plat on es pot soltar l'ingredient.")]
-        [SerializeField] private RectTransform[] slotsDelPlat;
-        [SerializeField] private Button botoEmplatar;
+        [Header("Gestor del Plat")]
+        [SerializeField] private DishManager platManager;
 
+        [Header("Configuració Detecció")]
         [Tooltip("Distància màxima (en píxels) per a detectar si l'ingredient està a prop d'un slot.")]
         [SerializeField] private float distanciaDeteccioSlot = 100f;
-
-        [Header("Referencia Plat Final")]
-        [SerializeField] private GameObject platFinal;
 
         private RectTransform rectTransform;
         private CanvasGroup canvasGroup;
@@ -26,11 +21,11 @@ namespace UnDiaAlBosc
         private Vector2 posicioInicialAnchor;
         private Transform pareOriginal;
 
-        private int slotActualIndex = -1;
+        public int SlotActualIndex { get; private set; } = -1; // qualsevol pot vore el valor,
+                                                               // pero sols se canvia des de aquesta clase
 
-        // VARIABLES ESTÀTIQUES (Compartides per TOTS els ingredients)
-        private static int ingredientsAlPlat = 0;
-        private static IngredientController[] ingredientsEnSlots = new IngredientController[3];
+        public bool EstavaAlPlat => SlotActualIndex != -1;     // significa que quan es canvia el valor de 
+                                                               // la variable, es canvia automaticament EstavaAlPlat
 
         private void Awake()
         {
@@ -43,45 +38,21 @@ namespace UnDiaAlBosc
         {
             posicioInicialAnchor = rectTransform.anchoredPosition;
             pareOriginal = transform.parent;
-
-            if (botoEmplatar != null)
-            {
-                botoEmplatar.interactable = false;
-            }
-        }
-
-        public void emplatar()
-        {
-            if (platFinal != null)
-            {
-                platFinal.SetActive(true);
-            }
-
-            // Tornem tots els ingredients colocats a la taula
-            for (int i = 0; i < ingredientsEnSlots.Length; i++)
-            {
-                if (ingredientsEnSlots[i] != null)
-                {
-                    ingredientsEnSlots[i].TornarAPosicioInicialDirecte();
-                }
-            }
-
-            // Reiniciem l'estat global
-            ingredientsAlPlat = 0;
-            ActualitzarBoto();
         }
 
         public void OnBeginDrag(PointerEventData eventData)
         {
-            // Bloquegem els Raycasts de la pròpia imatge per no interferir en la detecció del ratolí
-            canvasGroup.blocksRaycasts = false;
+            // Si el plat està bloquejat (emplatat), no permetem arrossegar
+            if (platManager != null && platManager.IngredientsBloquejats) return;
 
-            // Perquè la imatge es veja per damunt de tot mentre s'arrastra
+            canvasGroup.blocksRaycasts = false;
             transform.SetAsLastSibling();
         }
 
         public void OnDrag(PointerEventData eventData)
         {
+            if (platManager != null && platManager.IngredientsBloquejats) return;
+
             if (parentCanvas != null)
             {
                 rectTransform.anchoredPosition += eventData.delta / parentCanvas.scaleFactor;
@@ -90,56 +61,39 @@ namespace UnDiaAlBosc
 
         public void OnEndDrag(PointerEventData eventData)
         {
+            if (platManager != null && platManager.IngredientsBloquejats) return;
+
             canvasGroup.blocksRaycasts = true;
 
             int slotMesApropat = BuscarSlotMesApropat();
-            bool estavaAlPlat = (slotActualIndex != -1);
 
-            if (slotMesApropat != -1)
+            if (slotMesApropat != -1 && platManager != null)
             {
-                // CAS A: Soltem en un slot vàlid
-
-                // Si l'slot destí té UN ALTRE ingredient, el retornem a la taula
-                if (ingredientsEnSlots[slotMesApropat] != null && ingredientsEnSlots[slotMesApropat] != this)
-                {
-                    ingredientsEnSlots[slotMesApropat].TornarAPosicioInicialDirecte();
-                    ingredientsAlPlat--;
-                }
-
-                // Si aquest ingredient venia de la taula (no estava al plat), incrementem el comptador
-                if (!estavaAlPlat)
-                {
-                    ingredientsAlPlat++;
-                }
-
-                ColocarEnSlot(slotMesApropat);
+                platManager.IntentarColocarIngredient(this, slotMesApropat);
             }
             else
             {
-                // CAS B: Soltem FORA de cap slot
-
-                TornarAPosicioInicialDirecte();
-
-                // Només restem si realment provenia del plat
-                if (estavaAlPlat)
+                if (EstavaAlPlat && platManager != null)
                 {
-                    ingredientsAlPlat--;
+                    platManager.TreureIngredientDelPlat(this);
                 }
+                TornarAPosicioInicial();
             }
-
-            ActualitzarBoto();
         }
 
         private int BuscarSlotMesApropat()
         {
+            if (platManager == null || platManager.SlotsDelPlat == null) return -1;
+
             int slotMesApropat = -1;
             float distanciaMesCurta = distanciaDeteccioSlot;
+            RectTransform[] slots = platManager.SlotsDelPlat;
 
-            for (int i = 0; i < slotsDelPlat.Length; i++)
+            for (int i = 0; i < slots.Length; i++)
             {
-                if (slotsDelPlat[i] == null) continue;
+                if (slots[i] == null) continue;
 
-                float distancia = Vector2.Distance(rectTransform.position, slotsDelPlat[i].position);
+                float distancia = Vector2.Distance(rectTransform.position, slots[i].position);
 
                 if (distancia < distanciaMesCurta)
                 {
@@ -151,37 +105,22 @@ namespace UnDiaAlBosc
             return slotMesApropat;
         }
 
-        private void ColocarEnSlot(int indexSlot)
+        public void AssignarSlot(int indexSlot, Vector3 posicioWorld)
         {
-            // Si ja estava en un altre slot del plat, alliberem l'slot antic
-            if (slotActualIndex != -1 && slotActualIndex != indexSlot)
-            {
-                ingredientsEnSlots[slotActualIndex] = null;
-            }
-
-            slotActualIndex = indexSlot;
-            ingredientsEnSlots[indexSlot] = this;
-            rectTransform.position = slotsDelPlat[indexSlot].position;
+            SlotActualIndex = indexSlot;
+            rectTransform.position = posicioWorld;
         }
 
-        public void TornarAPosicioInicialDirecte()
+        public void NetejarSlot()
         {
-            if (slotActualIndex != -1)
-            {
-                ingredientsEnSlots[slotActualIndex] = null;
-                slotActualIndex = -1;
-            }
+            SlotActualIndex = -1;
+        }
 
+        public void TornarAPosicioInicial()
+        {
+            SlotActualIndex = -1;
             transform.SetParent(pareOriginal);
             rectTransform.anchoredPosition = posicioInicialAnchor;
-        }
-
-        private void ActualitzarBoto()
-        {
-            if (botoEmplatar != null)
-            {
-                botoEmplatar.interactable = (ingredientsAlPlat == 3);
-            }
         }
     }
 }
