@@ -22,6 +22,7 @@ namespace UnDiaAlBosc
         [Header("Managers")]
         [SerializeField] private LevelManager levelManager;
         [SerializeField] private AnimationManager animationManager;
+        [SerializeField] private DialegManager dialegManager;
 
         [Header("Animació del Client")]
         [SerializeField] private RectTransform clientRectTransform;
@@ -112,6 +113,7 @@ namespace UnDiaAlBosc
             {
                 case FaseJoc.CiutatDia:
                     levelManager.canviarFons(0);
+                    //dialegManager.IniciarDialeg();
                     break;
                 case FaseJoc.BoscDia:
                     levelManager.canviarFons(1);

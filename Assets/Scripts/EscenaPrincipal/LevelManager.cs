@@ -8,6 +8,7 @@ namespace UnDiaAlBosc
     public class LevelManager : MonoBehaviour
     {
         [SerializeField] private List<Sprite> llistaFons;
+        [SerializeField] private List<NivellSO> llistaNivells;
 
         [SerializeField] private Image fonsSprite;
         [SerializeField] private RectTransform fonsTamany;
@@ -34,6 +35,16 @@ namespace UnDiaAlBosc
             {
                 Debug.LogWarning("No hi ha més fons a la llista.");
             }
+        }
+
+        public void nouNivell()
+        {
+
+        }
+
+        public void iniciarDia()
+        {
+            canviarFons(0);
         }
     }
 }
