@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace UnDiaAlBosc
 {
-    [CreateAssetMenu(fileName = "New Dialogo Personaje", menuName = "Scriptable Objects/Dialogo Personaje")]
+    [CreateAssetMenu(fileName = "New Personatge", menuName = "Scriptable Objects/Personatge")]
     public class DialogoPersonaje : ScriptableObject
     {
         [Header("Información del Personaje")]

@@ -5,15 +5,14 @@ namespace UnDiaAlBosc
     public enum FaseJoc
     {
         CiutatDia,
-        BoscDia,
-        BoscNit,
+        Bosc,
         CiutatNit
     }
 
     public class GameManager : MonoBehaviour
     {
         [Header("Canvas")]
-        [SerializeField] private GameObject canvaDialog;
+        [SerializeField] private GameObject canvaPersonatges;
         [SerializeField] private GameObject canvaMostrador;
         [SerializeField] private GameObject canvaTaulell;
         [SerializeField] private GameObject canvaConfiguracio;
@@ -24,6 +23,10 @@ namespace UnDiaAlBosc
         [SerializeField] private AnimationManager animationManager;
         [SerializeField] private DialegManager dialegManager;
 
+        [Header("Cinemàtiques")]
+        [SerializeField] private ConversacionSO convInicial;
+        [SerializeField] private ConversacionSO convFinal;
+
         /*
         -----------------------------------------
         FUNCIONS AUXILIARS PER A BOTONS DEL CANVA
@@ -33,7 +36,7 @@ namespace UnDiaAlBosc
 
         void Start()
         {
-            canvaDialog.SetActive(true);
+            canvaPersonatges.SetActive(true);
             canvaMostrador.SetActive(false);
             canvaTaulell.SetActive(false);
             canvaConfiguracio.SetActive(false);
@@ -45,16 +48,16 @@ namespace UnDiaAlBosc
         {
             if (Input.GetKeyDown(KeyCode.C))
             {
-                if (canvaDialog != null)
+                if (canvaPersonatges != null)
                 {
-                    canvaDialog.SetActive(false);
+                    canvaPersonatges.SetActive(false);
                 }
 
                 if (canvaMostrador != null)
                 {
                     canvaMostrador.SetActive(true);
                 }
-                canviarFase(FaseJoc.BoscDia);
+                canviarFase(FaseJoc.Bosc);
             }
 
             if (Input.GetKeyDown(KeyCode.M))
@@ -97,13 +100,13 @@ namespace UnDiaAlBosc
             switch (novaFase)
             {
                 case FaseJoc.CiutatDia:
-                    levelManager.iniciarDia();
+                    levelManager.canviarFons(0);
+                    DialegManager.Instance.IniciarDialeg(convInicial, marxaAlBosc);
                     break;
-                case FaseJoc.BoscDia:
+                case FaseJoc.Bosc:
                     levelManager.canviarFons(1);
-                    break;
-                case FaseJoc.BoscNit:
-                    levelManager.canviarFons(2);
+                    canvaPersonatges.SetActive(true);
+                    DialegManager.Instance.IniciarDialeg(convInicial, mostrarMostrador);
                     break;
                 case FaseJoc.CiutatNit:
                     levelManager.canviarFons(3);
@@ -113,6 +116,18 @@ namespace UnDiaAlBosc
                     break;
             }
 
+        }
+
+        public void marxaAlBosc()
+        {
+            canvaPersonatges.SetActive(false);
+            canviarFase(FaseJoc.Bosc);
+        }
+
+        public void mostrarMostrador()
+        {
+            canvaMostrador.SetActive(true);
+            levelManager.nouNivell(0);
         }
     }
 }

@@ -13,6 +13,8 @@ namespace UnDiaAlBosc
         [SerializeField] private Image fonsSprite;
         [SerializeField] private RectTransform fonsTamany;
 
+        [SerializeField] private AnimationManager animationManager;
+
 
         void Start()
         {
@@ -54,13 +56,22 @@ namespace UnDiaAlBosc
             if (llistaNivells != null && i >= 0 && i < llistaNivells.Count)
             {
                 NivellSO nivell = llistaNivells[i];
-                DialegManager.Instance.IniciarDialeg(nivell.convDemanda, OnConversacioInicialTerminada);
+                if (nivell.clientNivell != null) 
+                {
+                    animationManager.ConfigurarClient(nivell.clientNivell.ImatgeP);
+                }
+
+                animationManager.vindreClient(() =>
+                {
+                    DialegManager.Instance.IniciarDialeg(nivell.convDemanda, OnDemandaFinalitzada);
+                });
+
                 //desactivar botons de canvi de pantalla
             }
             else Debug.LogWarning("No hi ha més nivells a la llista.");
         }
 
-        public void OnConversacioInicialTerminada()
+        public void OnDemandaFinalitzada()
         {
             //Activar botons de canvi de pantalla
             //El dialeg se oculta directament en DialegManager

@@ -1,4 +1,6 @@
 using UnityEngine;
+using UnityEngine.UI;
+using System;
 using System.Collections;
 
 namespace UnDiaAlBosc
@@ -7,18 +9,29 @@ namespace UnDiaAlBosc
     {
         [Header("Animació del Client")]
         [SerializeField] private RectTransform clientRectTransform;
+        [SerializeField] private Image clientImage;
         [SerializeField] private Vector2 posIniciClient; // Fora de pantalla (esquerra)
         [SerializeField] private Vector2 posFinalClient;     // Davant del mostrador
         [SerializeField] private float duracioAnimacio;
         [SerializeField] private float alturaSalt;
         [SerializeField] private int numeroSalts;
 
-        public void vindreClient()
+        public void ConfigurarClient(Sprite spriteClient)
         {
-            StartCoroutine(MoureAmbSalts(clientRectTransform, posIniciClient, posFinalClient, duracioAnimacio, alturaSalt, numeroSalts));
+            if (clientImage != null && spriteClient != null)
+            {
+                clientImage.sprite = spriteClient;
+                clientImage.color = new Color32(255, 255, 255, 255);
+                clientRectTransform.sizeDelta = new Vector2(700, 700);
+            }
         }
 
-        private IEnumerator MoureAmbSalts(RectTransform imatge, Vector2 inici, Vector2 final, float duracio, float alturiaSalt, int numeroSalts)
+        public void vindreClient(Action alFinalitzar = null)
+        {
+            StartCoroutine(MoureAmbSalts(clientRectTransform, posIniciClient, posFinalClient, duracioAnimacio, alturaSalt, numeroSalts, alFinalitzar));
+        }
+
+        private IEnumerator MoureAmbSalts(RectTransform imatge, Vector2 inici, Vector2 final, float duracio, float alturiaSalt, int numeroSalts, Action alFinalitzar)
         {
             float tempsPasat = 0f;
 
@@ -43,6 +56,8 @@ namespace UnDiaAlBosc
             }
 
             imatge.anchoredPosition = final;
+
+            alFinalitzar?.Invoke();
         }
     }
 }

@@ -24,7 +24,6 @@ namespace UnDiaAlBosc
         public static DialegManager Instance { get; private set; }
         private Queue<DialogoTurno> tornDialegCua;
 
-
         private void Awake()
         {
             Instance = this;
@@ -51,16 +50,6 @@ namespace UnDiaAlBosc
             }
             OcultarDialeg();
             alFinalitzar?.Invoke();
-        }
-
-        public void MostrarDialeg()
-        {
-            caixaDialeg.gameObject.SetActive(true);
-        }
-
-        public void OcultarDialeg()
-        {
-            caixaDialeg.gameObject.SetActive(false);
         }
 
         public void SetPersonatge(DialogoPersonaje personatge)
@@ -93,6 +82,16 @@ namespace UnDiaAlBosc
             fotoPersonatge2.color = new Color32(123, 123, 123, 255);
             Personatge1.sizeDelta = new Vector2(700, 700);
             Personatge2.sizeDelta = new Vector2(700, 700);
+        }
+
+        public void MostrarDialeg()
+        {
+            caixaDialeg.gameObject.SetActive(true);
+        }
+
+        public void OcultarDialeg()
+        {
+            caixaDialeg.gameObject.SetActive(false);
         }
     }
 }
