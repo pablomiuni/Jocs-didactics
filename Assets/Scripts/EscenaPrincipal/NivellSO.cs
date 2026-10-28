@@ -6,11 +6,11 @@ namespace UnDiaAlBosc
     public class NivellSO : ScriptableObject
     {
         [Header("Diálogos del Nivel")]
-        [SerializeField] private ConversacionSO conversacioInicial;
-        [SerializeField] private ConversacionSO conversacioFinal;
+        [SerializeField] private ConversacionSO demanda;
+        [SerializeField] private ConversacionSO valoracio;
 
-        public ConversacionSO ConversacioInicial => conversacioInicial;
-        public ConversacionSO ConversacioFinal => conversacioFinal;
+        public ConversacionSO convDemanda => demanda;
+        public ConversacionSO convValoracio => valoracio;
 
         //se pot posar ací les condicions de plat específiques de cada animal
         //se pot fer referència als scripts q ja tens dels plats

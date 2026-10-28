@@ -23,6 +23,7 @@ namespace UnDiaAlBosc
             }
             fonsTamany.sizeDelta = new Vector2(1920f, 1080f);
             //Vector2(Screen.width, Screen.height) per a adaptar-la a qualsevol resolució de pantalla
+            //crec q lo de la resolució de la pantalla se pot fer desde el propi canvas en Unity
         }
 
         public void canviarFons(int i)
@@ -37,14 +38,37 @@ namespace UnDiaAlBosc
             }
         }
 
-        public void nouNivell()
-        {
-
-        }
-
         public void iniciarDia()
         {
             canviarFons(0);
+            //iniciar conversa inicial (ciutat)
+            //quan s'acabe la conversa, cambiar fons a bosc
+            //iniciar conversa de bosc entre els amics
+            //Mostrar el mostrador
+            //1r nivell (tutorial)
         }
+
+        //Gestió de nivells
+        public void nouNivell(int i)
+        {
+            if (llistaNivells != null && i >= 0 && i < llistaNivells.Count)
+            {
+                NivellSO nivell = llistaNivells[i];
+                DialegManager.Instance.IniciarDialeg(nivell.convDemanda, OnConversacioInicialTerminada);
+                //desactivar botons de canvi de pantalla
+            }
+            else Debug.LogWarning("No hi ha més nivells a la llista.");
+        }
+
+        public void OnConversacioInicialTerminada()
+        {
+            //Activar botons de canvi de pantalla
+            //El dialeg se oculta directament en DialegManager
+            //Esperar a que el jugador clique el botó de emplatar o despres de emplatar clicar el de tornar al mostrador
+            //Després activar una segona conversa
+        }
+
+        //funció per a iniciar la conversa de la valoració
+        //una vegada acabe la conversa se pot fer animació de client marxant i després canviar al següent nivell
     }
 }

@@ -1,9 +1,9 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-
 
 namespace UnDiaAlBosc
 {
@@ -31,13 +31,13 @@ namespace UnDiaAlBosc
             OcultarDialeg();
         }
 
-        public void IniciarDialeg(ConversacionSO conversacio)
+        public void IniciarDialeg(ConversacionSO conversacio, Action alFinalizar = null)
         {
             tornDialegCua = new Queue<DialogoTurno>(conversacio.TornDialegLlista);
-            StartCoroutine(DialogoCoroutine());
+            StartCoroutine(DialogoCoroutine(alFinalizar));
         }
 
-        private IEnumerator DialogoCoroutine()
+        private IEnumerator DialogoCoroutine(Action alFinalitzar)
         {
             MostrarDialeg();
             while (tornDialegCua.Count > 0)
@@ -50,6 +50,7 @@ namespace UnDiaAlBosc
                 yield return null;
             }
             OcultarDialeg();
+            alFinalitzar?.Invoke();
         }
 
         public void MostrarDialeg()

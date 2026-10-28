@@ -112,8 +112,7 @@ namespace UnDiaAlBosc
             switch (novaFase)
             {
                 case FaseJoc.CiutatDia:
-                    levelManager.canviarFons(0);
-                    //dialegManager.IniciarDialeg();
+                    levelManager.iniciarDia();
                     break;
                 case FaseJoc.BoscDia:
                     levelManager.canviarFons(1);
