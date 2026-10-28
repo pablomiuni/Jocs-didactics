@@ -32,6 +32,7 @@ namespace UnDiaAlBosc
 
         public void IniciarDialeg(ConversacionSO conversacio, Action alFinalizar = null)
         {
+            OcultarPersonatge2();
             tornDialegCua = new Queue<DialogoTurno>(conversacio.TornDialegLlista);
             StartCoroutine(DialogoCoroutine(alFinalizar));
         }
@@ -65,6 +66,10 @@ namespace UnDiaAlBosc
             }
             else if (personatge.Costat == 1)
             {
+                if (Personatge2 != null)
+                {
+                    Personatge2.gameObject.SetActive(true);
+                }
                 recuadreNom2.SetActive(true);
                 nomPersonatge2.text = personatge.NomP;
                 fotoPersonatge2.sprite = personatge.ImatgeP;
@@ -92,6 +97,16 @@ namespace UnDiaAlBosc
         public void OcultarDialeg()
         {
             caixaDialeg.gameObject.SetActive(false);
+            fotoPersonatge1.color = new Color32(255, 255, 255, 255);
+            OcultarPersonatge2();
+        }
+
+        public void OcultarPersonatge2()
+        {
+            if (Personatge2 != null)
+            {
+                Personatge2.gameObject.SetActive(false);
+            }
         }
     }
 }

@@ -429,7 +429,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.AnimationManager
   clientRectTransform: {fileID: 560858044}
-  clientImage: {fileID: 0}
+  clientImage: {fileID: 560858042}
   posIniciClient: {x: 750, y: -270}
   posFinalClient: {x: 91, y: -270}
   duracioAnimacio: 3
