@@ -5,9 +5,17 @@ namespace UnDiaAlBosc
 {
     public class AnimationManager : MonoBehaviour
     {
-        public void vindreClient(RectTransform imatge, Vector2 inici, Vector2 final, float duracio = 2f, float alturiaSalt = 50f, int numeroSalts = 3)
+        [Header("Animació del Client")]
+        [SerializeField] private RectTransform clientRectTransform;
+        [SerializeField] private Vector2 posIniciClient; // Fora de pantalla (esquerra)
+        [SerializeField] private Vector2 posFinalClient;     // Davant del mostrador
+        [SerializeField] private float duracioAnimacio;
+        [SerializeField] private float alturaSalt;
+        [SerializeField] private int numeroSalts;
+
+        public void vindreClient()
         {
-            StartCoroutine(MoureAmbSalts(imatge, inici, final, duracio, alturiaSalt, numeroSalts));
+            StartCoroutine(MoureAmbSalts(clientRectTransform, posIniciClient, posFinalClient, duracioAnimacio, alturaSalt, numeroSalts));
         }
 
         private IEnumerator MoureAmbSalts(RectTransform imatge, Vector2 inici, Vector2 final, float duracio, float alturiaSalt, int numeroSalts)

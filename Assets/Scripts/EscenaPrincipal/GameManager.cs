@@ -24,14 +24,6 @@ namespace UnDiaAlBosc
         [SerializeField] private AnimationManager animationManager;
         [SerializeField] private DialegManager dialegManager;
 
-        [Header("Animació del Client")]
-        [SerializeField] private RectTransform clientRectTransform;
-        [SerializeField] private Vector2 posIniciClient = new Vector2(-1000f, 0f); // Fora de pantalla (esquerra)
-        [SerializeField] private Vector2 posFinalClient = new Vector2(0f, 0f);     // Davant del mostrador
-        [SerializeField] private float duracioAnimacio = 2f;
-        [SerializeField] private float alturiaSalt = 40f;
-        [SerializeField] private int numeroSalts = 3;
-
         /*
         -----------------------------------------
         FUNCIONS AUXILIARS PER A BOTONS DEL CANVA
@@ -69,14 +61,7 @@ namespace UnDiaAlBosc
             {
                 if (canvaMostrador.activeSelf)
                 {
-                    animationManager.vindreClient(
-                            clientRectTransform,
-                            posIniciClient,
-                            posFinalClient,
-                            duracioAnimacio,
-                            alturiaSalt,
-                            numeroSalts
-                        );
+                    animationManager.vindreClient();
                 }
             }
         }
