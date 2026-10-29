@@ -23,7 +23,7 @@ namespace UnDiaAlBosc
         [SerializeField] private AnimationManager animationManager;
         [SerializeField] private DialegManager dialegManager;
 
-        [Header("Cinem‡tiques")]
+        [Header("Cinem√†tiques")]
         [SerializeField] private ConversacionSO convInicial;
         [SerializeField] private ConversacionSO convFinal;
 
