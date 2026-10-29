@@ -1,12 +1,12 @@
 using UnityEngine;
 using UnityEngine.UI;
+using System;
 
 namespace UnDiaAlBosc
 {
     public class DishManager : MonoBehaviour
     {
-        [Header("Referència a GameManager")]
-        [SerializeField] private GameManager gameManager;
+        public event Action OnPlatEntregat;
 
         [Header("UI & Referències")]
         [SerializeField] private GameObject botoEmplatar;
@@ -109,7 +109,8 @@ namespace UnDiaAlBosc
             botoEmplatar.SetActive(true);
             ActualitzarBotoEmplatar();
             botoEntregar.SetActive(false);
-            gameManager.canviarMostradorTaulell("mostrador");
+
+            OnPlatEntregat?.Invoke();
         }
 
         public void BloquejarIngredients()

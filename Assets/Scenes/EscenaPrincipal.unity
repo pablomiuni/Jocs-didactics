@@ -1901,8 +1901,8 @@ MonoBehaviour:
   canvaConfiguracio: {fileID: 1622586817}
   canvaReceptari: {fileID: 859042954}
   levelManager: {fileID: 595715060}
-  animationManager: {fileID: 167714853}
   dialegManager: {fileID: 951089153}
+  dishManager: {fileID: 664909020}
   convInicial: {fileID: 11400000, guid: e42f62ab53a6be54d890a400da7048f5, type: 2}
   convFinal: {fileID: 11400000, guid: e42f62ab53a6be54d890a400da7048f5, type: 2}
 --- !u!1 &487801337
@@ -2494,11 +2494,15 @@ MonoBehaviour:
   - {fileID: 8870147895618916514, guid: 871027f09dd31384f9dc80732356f992, type: 3}
   - {fileID: 9069475402250186396, guid: 4668ed3d6351ef64196ec15a61551a08, type: 3}
   - {fileID: -6994531601981388905, guid: 78eb0de2e15bb8d408ff777289d67a5a, type: 3}
-  llistaNivells:
-  - {fileID: 11400000, guid: ed1d1ba3f3c2b214da6ed5939e16d169, type: 2}
   fonsSprite: {fileID: 2053711362}
   fonsTamany: {fileID: 2053711361}
+  llistaNivells:
+  - {fileID: 11400000, guid: ed1d1ba3f3c2b214da6ed5939e16d169, type: 2}
   animationManager: {fileID: 167714853}
+  gameManager: {fileID: 450414423}
+  dishManager: {fileID: 664909020}
+  botoCanviPantalla: {fileID: 766718205}
+  botoEmplatar: {fileID: 998595436}
 --- !u!1 &664909018
 GameObject:
   m_ObjectHideFlags: 0
@@ -2543,7 +2547,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 73e2f88da4c5db94f8bb802acedbbcb6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.DishManager
-  gameManager: {fileID: 450414423}
   botoEmplatar: {fileID: 1709359395}
   platFinal: {fileID: 1472399684}
   botoEntregar: {fileID: 998595434}

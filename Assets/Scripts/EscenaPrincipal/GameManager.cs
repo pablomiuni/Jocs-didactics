@@ -20,7 +20,6 @@ namespace UnDiaAlBosc
 
         [Header("Managers")]
         [SerializeField] private LevelManager levelManager;
-        [SerializeField] private AnimationManager animationManager;
         [SerializeField] private DialegManager dialegManager;
 
         [Header("Cinemàtiques")]
@@ -58,14 +57,6 @@ namespace UnDiaAlBosc
                     canvaMostrador.SetActive(true);
                 }
                 canviarFase(FaseJoc.Bosc);
-            }
-
-            if (Input.GetKeyDown(KeyCode.M))
-            {
-                if (canvaMostrador.activeSelf)
-                {
-                    animationManager.vindreClient();
-                }
             }
         }
 

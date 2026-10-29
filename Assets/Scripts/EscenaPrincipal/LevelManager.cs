@@ -7,13 +7,43 @@ namespace UnDiaAlBosc
 {
     public class LevelManager : MonoBehaviour
     {
+        [Header("Llista fons i propietats")]
         [SerializeField] private List<Sprite> llistaFons;
-        [SerializeField] private List<NivellSO> llistaNivells;
-
         [SerializeField] private Image fonsSprite;
         [SerializeField] private RectTransform fonsTamany;
 
+        [Header("Llista de nivells")]
+        [SerializeField] private List<NivellSO> llistaNivells;
+
+        [Header("Managers")]
         [SerializeField] private AnimationManager animationManager;
+        [SerializeField] private GameManager gameManager;
+        [SerializeField] private DishManager dishManager;
+
+        [Header("Botons de canvi de pantalla")]
+        [SerializeField] private Button botoCanviPantalla;
+        [SerializeField] private Button botoEmplatar;
+
+        private NivellSO nivellActual;
+
+        //Subscripció a events
+        private void OnEnable()
+        {
+            // Subscripció a l'esdeveniment d'entregar plat
+            if (dishManager != null)
+            {
+                dishManager.OnPlatEntregat += IniciarDiàlegValoració;
+            }
+        }
+
+        private void OnDisable()
+        {
+            // Desubscripció per a evitar errors de memòria
+            if (dishManager != null)
+            {
+                dishManager.OnPlatEntregat -= IniciarDiàlegValoració;
+            }
+        }
 
 
         void Start()
@@ -55,31 +85,67 @@ namespace UnDiaAlBosc
         {
             if (llistaNivells != null && i >= 0 && i < llistaNivells.Count)
             {
-                NivellSO nivell = llistaNivells[i];
-                if (nivell.clientNivell != null) 
+                nivellActual = llistaNivells[i];
+                if (nivellActual.clientNivell != null) 
                 {
-                    animationManager.ConfigurarClient(nivell.clientNivell.ImatgeP);
+                    animationManager.ConfigurarClient(nivellActual.clientNivell.ImatgeP);
+                }
+
+                if (botoCanviPantalla != null)
+                {
+                    botoCanviPantalla.gameObject.SetActive(false);
                 }
 
                 animationManager.vindreClient(() =>
                 {
-                    DialegManager.Instance.IniciarDialeg(nivell.convDemanda, OnDemandaFinalitzada);
+                    DialegManager.Instance.IniciarDialeg(nivellActual.convDemanda, OnDemandaFinalitzada);
                 });
-
-                //desactivar botons de canvi de pantalla
             }
             else Debug.LogWarning("No hi ha més nivells a la llista.");
         }
 
         public void OnDemandaFinalitzada()
         {
+            if (botoCanviPantalla != null)
+            {
+                botoCanviPantalla.gameObject.SetActive(true);
+            }
             //Activar botons de canvi de pantalla
             //El dialeg se oculta directament en DialegManager
             //Esperar a que el jugador clique el botó de emplatar o despres de emplatar clicar el de tornar al mostrador
             //Després activar una segona conversa
         }
 
-        //funció per a iniciar la conversa de la valoració
-        //una vegada acabe la conversa se pot fer animació de client marxant i després canviar al següent nivell
+        private void IniciarDiàlegValoració()
+        {
+            // 1. Canviem la pantalla al mostrador mitjançant el GameManager
+            if (gameManager != null)
+            {
+                gameManager.canviarMostradorTaulell("mostrador");
+            }
+
+            if (botoCanviPantalla != null)
+            {
+                botoCanviPantalla.gameObject.SetActive(false);
+            }
+
+            // 2. Iniciem el segon diàleg de valoració
+            if (nivellActual != null && nivellActual.convValoracio != null)
+            {
+                DialegManager.Instance.IniciarDialeg(nivellActual.convValoracio, OnValoracioFinalitzada);
+            }
+        }
+
+        private void OnValoracioFinalitzada()
+        {
+            Debug.Log("Valoració finalitzada. El client marxa i el nivell s'acaba.");
+            if (botoCanviPantalla != null)
+            {
+                botoCanviPantalla.gameObject.SetActive(false);
+            }
+            //animació del client marxant
+            //esperar uns segons
+            //nou nivell
+        }
     }
 }
