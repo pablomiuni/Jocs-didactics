@@ -505,7 +505,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.AnimationManager
   clientRectTransform: {fileID: 560858044}
   clientImage: {fileID: 560858042}
-  posIniciClient: {x: 750, y: -270}
+  posIniciClient: {x: 900, y: -270}
   posFinalClient: {x: 91, y: -270}
   duracioAnimacio: 3
   alturaSalt: 40
@@ -1902,7 +1902,6 @@ MonoBehaviour:
   canvaReceptari: {fileID: 859042954}
   levelManager: {fileID: 595715060}
   dialegManager: {fileID: 951089153}
-  dishManager: {fileID: 664909020}
   convInicial: {fileID: 11400000, guid: e42f62ab53a6be54d890a400da7048f5, type: 2}
   convFinal: {fileID: 11400000, guid: e42f62ab53a6be54d890a400da7048f5, type: 2}
 --- !u!1 &487801337

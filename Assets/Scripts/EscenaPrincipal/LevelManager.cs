@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
+using System.Collections;
 using System.Collections.Generic;
 
 
@@ -44,8 +45,6 @@ namespace UnDiaAlBosc
                 dishManager.OnPlatEntregat -= IniciarDiàlegValoració;
             }
         }
-
-
         void Start()
         {
             if (fonsSprite == null || fonsTamany == null)
@@ -138,14 +137,16 @@ namespace UnDiaAlBosc
 
         private void OnValoracioFinalitzada()
         {
-            Debug.Log("Valoració finalitzada. El client marxa i el nivell s'acaba.");
-            if (botoCanviPantalla != null)
-            {
-                botoCanviPantalla.gameObject.SetActive(false);
-            }
-            //animació del client marxant
-            //esperar uns segons
-            //nou nivell
+            StartCoroutine(EsperarMarxaClient());
+        }
+
+        private IEnumerator EsperarMarxaClient()
+        {
+            animationManager.marxarClient();
+            yield return new WaitForSeconds(5f);
+            animationManager.FlipImatgeClient();
+            nouNivell(0);
+            
         }
     }
 }

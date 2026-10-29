@@ -26,9 +26,25 @@ namespace UnDiaAlBosc
             }
         }
 
+        public void FlipImatgeClient()
+        {
+            clientImage.color = new Color32(255, 255, 255, 255);
+            clientRectTransform.sizeDelta = new Vector2(700, 700);
+            Vector3 scale = clientRectTransform.localScale;
+            scale.x *= -1f;
+            clientRectTransform.localScale = scale;
+        }
+
         public void vindreClient(Action alFinalitzar = null)
         {
             StartCoroutine(MoureAmbSalts(clientRectTransform, posIniciClient, posFinalClient, duracioAnimacio, alturaSalt, numeroSalts, alFinalitzar));
+        }
+        public void marxarClient(Action alFinalitzar = null)
+        {
+            FlipImatgeClient();
+            Vector2 posInici = posFinalClient + new Vector2(700f, 0f);
+            Vector2 posFinal = posIniciClient + new Vector2(700f, 0f);
+            StartCoroutine(MoureAmbSalts(clientRectTransform, posInici, posFinal, duracioAnimacio, alturaSalt, numeroSalts, alFinalitzar));
         }
 
         private IEnumerator MoureAmbSalts(RectTransform imatge, Vector2 inici, Vector2 final, float duracio, float alturiaSalt, int numeroSalts, Action alFinalitzar)
@@ -56,7 +72,6 @@ namespace UnDiaAlBosc
             }
 
             imatge.anchoredPosition = final;
-
             alFinalitzar?.Invoke();
         }
     }
