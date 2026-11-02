@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 51da102d0743f684f99f35c12db30c6c, type: 3}
-  m_Name: ConvCiutat
+  m_Name: "Marc-J\xFAlia"
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
   tornDialegLlista:
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 95ccaad223adb3c4693b34cd1591d7a5, type: 2}

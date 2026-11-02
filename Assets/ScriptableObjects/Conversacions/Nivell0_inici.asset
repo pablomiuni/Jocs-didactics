@@ -16,6 +16,6 @@ MonoBehaviour:
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
     liniaDialeg: Que vol demanar?
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 946c8765c0930a642aecb7b7b777ff52, type: 2}
-    liniaDialeg: Uns espaguetis perfavor
+    liniaDialeg: Uns espaguetis amb <b><color=#2ECC71>verdures</color></b>, perfavor.
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
     liniaDialeg: Martxant!!
