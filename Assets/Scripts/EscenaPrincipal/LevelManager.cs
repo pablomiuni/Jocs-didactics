@@ -70,16 +70,6 @@ namespace UnDiaAlBosc
             }
         }
 
-        public void iniciarDia()
-        {
-            canviarFons(0);
-            //iniciar conversa inicial (ciutat)
-            //quan s'acabe la conversa, canviar fons a bosc
-            //iniciar conversa de bosc entre els amics
-            //Mostrar el mostrador
-            //1r nivell (tutorial)
-        }
-
         //Gestió de nivells
         public void nouNivell(int i)
         {
@@ -110,10 +100,6 @@ namespace UnDiaAlBosc
             {
                 botoCanviPantalla.gameObject.SetActive(true);
             }
-            //Activar botons de canvi de pantalla
-            //El dialeg se oculta directament en DialegManager
-            //Esperar a que el jugador clique el botó de emplatar o despres de emplatar clicar el de tornar al mostrador
-            //Després activar una segona conversa
         }
 
         private void IniciarDiàlegValoració()

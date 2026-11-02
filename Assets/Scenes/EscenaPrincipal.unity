@@ -2500,6 +2500,7 @@ MonoBehaviour:
   animationManager: {fileID: 167714853}
   gameManager: {fileID: 450414423}
   dishManager: {fileID: 664909020}
+  dialegManager: {fileID: 0}
   botoCanviPantalla: {fileID: 766718205}
   botoEmplatar: {fileID: 998595436}
 --- !u!1 &664909018
