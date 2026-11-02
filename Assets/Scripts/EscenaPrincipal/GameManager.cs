@@ -92,12 +92,12 @@ namespace UnDiaAlBosc
             {
                 case FaseJoc.CiutatDia:
                     levelManager.canviarFons(0);
-                    DialegManager.Instance.IniciarDialeg(convInicial, marxaAlBosc);
+                    dialegManager.IniciarDialeg(convInicial, marxaAlBosc);
                     break;
                 case FaseJoc.Bosc:
                     levelManager.canviarFons(1);
                     canvaPersonatges.SetActive(true);
-                    DialegManager.Instance.IniciarDialeg(convInicial, mostrarMostrador);
+                    dialegManager.IniciarDialeg(convInicial, mostrarMostrador);
                     break;
                 case FaseJoc.CiutatNit:
                     levelManager.canviarFons(3);

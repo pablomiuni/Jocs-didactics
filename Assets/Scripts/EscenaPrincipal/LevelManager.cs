@@ -20,6 +20,7 @@ namespace UnDiaAlBosc
         [SerializeField] private AnimationManager animationManager;
         [SerializeField] private GameManager gameManager;
         [SerializeField] private DishManager dishManager;
+        [SerializeField] private DialegManager dialegManager;
 
         [Header("Botons de canvi de pantalla")]
         [SerializeField] private Button botoCanviPantalla;
@@ -97,7 +98,7 @@ namespace UnDiaAlBosc
 
                 animationManager.vindreClient(() =>
                 {
-                    DialegManager.Instance.IniciarDialeg(nivellActual.convDemanda, OnDemandaFinalitzada);
+                    dialegManager.IniciarDialeg(nivellActual.convDemanda, OnDemandaFinalitzada);
                 });
             }
             else Debug.LogWarning("No hi ha més nivells a la llista.");
@@ -131,7 +132,7 @@ namespace UnDiaAlBosc
             // 2. Iniciem el segon diàleg de valoració
             if (nivellActual != null && nivellActual.convValoracio != null)
             {
-                DialegManager.Instance.IniciarDialeg(nivellActual.convValoracio, OnValoracioFinalitzada);
+                dialegManager.IniciarDialeg(nivellActual.convValoracio, OnValoracioFinalitzada);
             }
         }
 

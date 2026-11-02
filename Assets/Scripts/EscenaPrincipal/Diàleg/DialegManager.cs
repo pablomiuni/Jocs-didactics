@@ -21,12 +21,10 @@ namespace UnDiaAlBosc
         [SerializeField] private TextMeshProUGUI nomPersonatge2;
         [SerializeField] private TextMeshProUGUI textDialeg;
 
-        public static DialegManager Instance { get; private set; }
         private Queue<DialogoTurno> tornDialegCua;
 
         private void Awake()
         {
-            Instance = this;
             OcultarDialeg();
         }
 
