@@ -90,6 +90,8 @@ namespace UnDiaAlBosc
                 {
                     dialegManager.IniciarDialeg(nivellActual.convDemanda, OnDemandaFinalitzada);
                 });
+
+                dishManager.nivellActual = nivellActual;
             }
             else Debug.LogWarning("No hi ha més nivells a la llista.");
         }
@@ -115,25 +117,36 @@ namespace UnDiaAlBosc
                 botoCanviPantalla.gameObject.SetActive(false);
             }
 
+            ConversacionSO valoracio;
+            if (dishManager.estrelles > 1) valoracio = nivellActual.convValoracioPositiva;
+            else valoracio = nivellActual.convValoracioNegativa
+            ;
             // 2. Iniciem el segon diàleg de valoració
-            if (nivellActual != null && nivellActual.convValoracio != null)
+            if (nivellActual != null && valoracio != null)
             {
-                dialegManager.IniciarDialeg(nivellActual.convValoracio, OnValoracioFinalitzada);
+                dialegManager.IniciarDialeg(valoracio, OnValoracioFinalitzada);
             }
         }
 
         private void OnValoracioFinalitzada()
         {
-            StartCoroutine(EsperarMarxaClient());
+            StartCoroutine(FaseFinalitzacioSequence());
         }
 
-        private IEnumerator EsperarMarxaClient()
+        private IEnumerator FaseFinalitzacioSequence()
         {
+            int estrellesAconseguides = dishManager.estrelles;
+
+            // 2. Executem l'animació de les estrelles i ESPEREM que acabi
+            yield return StartCoroutine(animationManager.AnimacioEstrellesCoroutine(estrellesAconseguides));
+
+            // 3. Petit temps d'espera opcional després que desapareguin les estrelles
+            yield return new WaitForSeconds(0.5f);
+
             animationManager.marxarClient();
             yield return new WaitForSeconds(5f);
             animationManager.FlipImatgeClient();
             nouNivell(0);
-            
         }
     }
 }

@@ -5,7 +5,7 @@ namespace UnDiaAlBosc
     [CreateAssetMenu(fileName = "New Personatge", menuName = "Scriptable Objects/Personatge")]
     public class DialogoPersonaje : ScriptableObject
     {
-        [Header("Información del Personaje")]
+        [Header("Informaciï¿½n del Personaje")]
         [SerializeField] private string nomPersonatge;
         [SerializeField] private Sprite imatgePersonatge;
         [SerializeField] private int costat = 0; // 0 = dreta, 1 = esquerra

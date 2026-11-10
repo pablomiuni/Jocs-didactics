@@ -10,9 +10,11 @@ namespace UnDiaAlBosc
         [Header("Gestor del Plat")]
         [SerializeField] private DishManager platManager;
 
-        [Header("Configuració Detecció")]
+        [Header("Paràmetres")]
+        [SerializeField] public string nomIngredient;
+
         [Tooltip("Distància màxima (en píxels) per a detectar si l'ingredient està a prop d'un slot.")]
-        [SerializeField] private float distanciaDeteccioSlot = 100f;
+        [SerializeField] private float distanciaDeteccioSlot = 1.1f;
 
         private RectTransform rectTransform;
         private CanvasGroup canvasGroup;

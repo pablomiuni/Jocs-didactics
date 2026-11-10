@@ -13,5 +13,10 @@ MonoBehaviour:
   m_Name: Nivell_0
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.NivellSO
   demanda: {fileID: 11400000, guid: a2d1ddbd1baecdd42be49a878a798f33, type: 2}
-  valoracio: {fileID: 11400000, guid: d2ce2f605d32ad04aa464ac67cbe58e4, type: 2}
+  valoracioN: {fileID: 11400000, guid: 77733eb09d5b4c64da0e22631109c548, type: 2}
+  valoracioP: {fileID: 11400000, guid: d2ce2f605d32ad04aa464ac67cbe58e4, type: 2}
   client: {fileID: 11400000, guid: 946c8765c0930a642aecb7b7b777ff52, type: 2}
+  plat:
+  - carn
+  - pasta
+  - tomaca

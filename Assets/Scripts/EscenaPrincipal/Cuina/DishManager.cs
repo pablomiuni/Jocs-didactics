@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using System;
+using System.Linq;
 
 namespace UnDiaAlBosc
 {
@@ -15,6 +16,9 @@ namespace UnDiaAlBosc
         
         [Tooltip("Assigna ací els 3 slots del plat.")]
         [SerializeField] private RectTransform[] slotsDelPlat = new RectTransform[3];
+
+        public NivellSO nivellActual;
+        public int estrelles;
 
         private IngredientController[] ingredientsEnSlots = new IngredientController[3];
         private int ingredientsAlPlatCount = 0;
@@ -36,6 +40,7 @@ namespace UnDiaAlBosc
             botoEmplatar.SetActive(true);
             ActualitzarBotoEmplatar();
             botoEntregar.SetActive(false);
+            estrelles = 0;
         }
 
         public void IntentarColocarIngredient(IngredientController ingredient, int indexSlot)
@@ -98,8 +103,19 @@ namespace UnDiaAlBosc
                 }
             }
 
+            estrelles = 0;
+            ComprobarPlat();
+
             ingredientsEnSlots = new IngredientController[3];
             ingredientsAlPlatCount = 0;
+        }
+
+        private void ComprobarPlat(){
+            for (int i = 0; i < ingredientsEnSlots.Length; i++) 
+            {
+                if (nivellActual.platDemanat.Contains(ingredientsEnSlots[i].nomIngredient))
+                    estrelles++;
+            }
         }
 
         public void Entregar()

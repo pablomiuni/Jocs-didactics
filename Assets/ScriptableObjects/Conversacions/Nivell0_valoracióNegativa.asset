@@ -10,10 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 51da102d0743f684f99f35c12db30c6c, type: 3}
-  m_Name: "Nivell0_valoraci\xF3"
+  m_Name: "Nivell0_valoraci\xF3Negativa"
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
   tornDialegLlista:
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
     liniaDialeg: "Ac\xED tens ovelleta"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 946c8765c0930a642aecb7b7b777ff52, type: 2}
-    liniaDialeg: Mmmm que bo!! Moltes gracies
+    liniaDialeg: "Mmmm, crec que t'has conf\xF3s d'ingredients"
