@@ -1267,7 +1267,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 234511608}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 322962925}
+        m_TargetAssemblyTypeName: UnDiaAlBosc.RecipeBookManager, Assembly-CSharp
+        m_MethodName: MostrarPlat
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 11400000, guid: 6a84b017c72353a4495f723772298107, type: 2}
+          m_ObjectArgumentAssemblyTypeName: UnDiaAlBosc.PlatSO, Assembly-CSharp
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &234511608
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1453,7 +1465,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &250432248
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1634,6 +1646,67 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &322962923
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 322962924}
+  - component: {fileID: 322962925}
+  m_Layer: 0
+  m_Name: RecipeBookManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &322962924
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 322962923}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -1.07964, y: -1.37571, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1894828329}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &322962925
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 322962923}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de10bf5570defd04c80c19f3c3203707, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.RecipeBookManager
+  llistaPlatsUI:
+  - plat: {fileID: 11400000, guid: 1ab440798e5303f429b0beff28298aba, type: 2}
+    botoPlat: {fileID: 735081675}
+  - plat: {fileID: 11400000, guid: 6a84b017c72353a4495f723772298107, type: 2}
+    botoPlat: {fileID: 1296801940}
+  - plat: {fileID: 11400000, guid: f20096256b2b0124fb91a8b4ebae9c8d, type: 2}
+    botoPlat: {fileID: 894351344}
+  canvaPagPlat: {fileID: 250432247}
+  imatgePlat: {fileID: 943716230}
+  descripcioPlat: {fileID: 2097544307}
+  ingredientsPlat:
+  - {fileID: 1079555467}
+  - {fileID: 2014131758}
+  - {fileID: 485456881}
+  canvaPagIngredient: {fileID: 1966508323}
+  imatgeIngredient: {fileID: 552732335}
+  descripcioIngredient: {fileID: 186471172}
 --- !u!1 &325973055
 GameObject:
   m_ObjectHideFlags: 0
@@ -2613,7 +2686,7 @@ GameObject:
   - component: {fileID: 485456881}
   - component: {fileID: 485456880}
   m_Layer: 5
-  m_Name: BotoIngredient
+  m_Name: BotoIngredient3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2681,7 +2754,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 485456881}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 322962925}
+        m_TargetAssemblyTypeName: UnDiaAlBosc.RecipeBookManager, Assembly-CSharp
+        m_MethodName: MostrarIngredients
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 2
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &485456881
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6048,7 +6133,7 @@ GameObject:
   - component: {fileID: 1079555467}
   - component: {fileID: 1079555466}
   m_Layer: 5
-  m_Name: BotoIngredient
+  m_Name: BotoIngredient1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6116,7 +6201,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1079555467}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 322962925}
+        m_TargetAssemblyTypeName: UnDiaAlBosc.RecipeBookManager, Assembly-CSharp
+        m_MethodName: MostrarIngredients
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1079555467
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8094,7 +8191,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1486109396}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 322962925}
+        m_TargetAssemblyTypeName: UnDiaAlBosc.RecipeBookManager, Assembly-CSharp
+        m_MethodName: MostrarPlat
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 11400000, guid: f20096256b2b0124fb91a8b4ebae9c8d, type: 2}
+          m_ObjectArgumentAssemblyTypeName: UnDiaAlBosc.PlatSO, Assembly-CSharp
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1486109396
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9220,7 +9329,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1652636687}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 322962925}
+        m_TargetAssemblyTypeName: UnDiaAlBosc.RecipeBookManager, Assembly-CSharp
+        m_MethodName: MostrarPlat
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 11400000, guid: 1ab440798e5303f429b0beff28298aba, type: 2}
+          m_ObjectArgumentAssemblyTypeName: UnDiaAlBosc.PlatSO, Assembly-CSharp
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1652636687
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9577,138 +9698,6 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1699821642}
-  m_CullTransparentMesh: 1
---- !u!1 &1701602692
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1701602693}
-  - component: {fileID: 1701602696}
-  - component: {fileID: 1701602695}
-  - component: {fileID: 1701602694}
-  m_Layer: 5
-  m_Name: BotoEnrere
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1701602693
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1701602692}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.2, y: 0.2, z: 0.2}
-  m_ConstrainProportionsScale: 1
-  m_Children: []
-  m_Father: {fileID: 1966508324}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 250, y: -350}
-  m_SizeDelta: {x: 512, y: 512}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1701602694
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1701602692}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
-  m_Navigation:
-    m_Mode: 3
-    m_WrapAround: 0
-    m_SelectOnUp: {fileID: 0}
-    m_SelectOnDown: {fileID: 0}
-    m_SelectOnLeft: {fileID: 0}
-    m_SelectOnRight: {fileID: 0}
-  m_Transition: 1
-  m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
-    m_ColorMultiplier: 1
-    m_FadeDuration: 0.1
-  m_SpriteState:
-    m_HighlightedSprite: {fileID: 0}
-    m_PressedSprite: {fileID: 0}
-    m_SelectedSprite: {fileID: 0}
-    m_DisabledSprite: {fileID: 0}
-  m_AnimationTriggers:
-    m_NormalTrigger: Normal
-    m_HighlightedTrigger: Highlighted
-    m_PressedTrigger: Pressed
-    m_SelectedTrigger: Selected
-    m_DisabledTrigger: Disabled
-  m_Interactable: 1
-  m_TargetGraphic: {fileID: 1701602695}
-  m_OnClick:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 450414423}
-        m_TargetAssemblyTypeName: UnDiaAlBosc.GameManager, Assembly-CSharp
-        m_MethodName: activarReceptari
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: mostrador
-          m_BoolArgument: 0
-        m_CallState: 2
---- !u!114 &1701602695
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1701602692}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: -2991812946922125415, guid: 42afb7945c34ccb44b6b238d1ffa1444, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &1701602696
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1701602692}
   m_CullTransparentMesh: 1
 --- !u!1 &1709359395
 GameObject:
@@ -10669,6 +10658,7 @@ Transform:
   m_Children:
   - {fileID: 450414422}
   - {fileID: 595715059}
+  - {fileID: 322962924}
   - {fileID: 167714852}
   - {fileID: 951089152}
   - {fileID: 664909019}
@@ -10953,7 +10943,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1966508324
 RectTransform:
   m_ObjectHideFlags: 0
@@ -10968,7 +10958,6 @@ RectTransform:
   m_Children:
   - {fileID: 186471171}
   - {fileID: 1480029504}
-  - {fileID: 1701602693}
   m_Father: {fileID: 1231026688}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -10989,7 +10978,7 @@ GameObject:
   - component: {fileID: 2014131758}
   - component: {fileID: 2014131757}
   m_Layer: 5
-  m_Name: BotoIngredient
+  m_Name: BotoIngredient2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11057,7 +11046,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2014131758}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 322962925}
+        m_TargetAssemblyTypeName: UnDiaAlBosc.RecipeBookManager, Assembly-CSharp
+        m_MethodName: MostrarIngredients
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 1
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2014131758
 MonoBehaviour:
   m_ObjectHideFlags: 0
