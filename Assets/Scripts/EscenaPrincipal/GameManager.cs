@@ -21,6 +21,7 @@ namespace UnDiaAlBosc
         [Header("Managers")]
         [SerializeField] private LevelManager levelManager;
         [SerializeField] private DialegManager dialegManager;
+        [SerializeField] private AnimationManager animationManager;
 
         [Header("Cinemàtiques")]
         [SerializeField] private ConversacionSO convInicial;
@@ -68,11 +69,13 @@ namespace UnDiaAlBosc
             {
                 canvaMostrador.SetActive(false);
                 canvaTaulell.SetActive(true);
+                // animationManager.CanviarPantalla(desti);
             }
             else if (desti == "mostrador")
             {
-                canvaTaulell.SetActive(false);
                 canvaMostrador.SetActive(true);
+                canvaTaulell.SetActive(false);
+                // animationManager.CanviarPantalla(desti);
             }
         }
 

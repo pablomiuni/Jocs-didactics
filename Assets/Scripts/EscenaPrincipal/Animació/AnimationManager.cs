@@ -7,11 +7,25 @@ namespace UnDiaAlBosc
 {
     public class AnimationManager : MonoBehaviour
     {
+        /*
+        [Header("Animació Canvi Mostrador-Taulell")]
+        [SerializeField] private RectTransform grupMostrador;
+        [SerializeField] private RectTransform grupTaulell;
+        [SerializeField] private float durada = 0.5f;
+
+        // Opcional: puedes dejar estas posiciones fijas o editables en el Inspector
+        [SerializeField] private Vector2 mostradorVisible = new Vector2(0, 0);
+        [SerializeField] private Vector2 mostradorOcult = new Vector2(0, 1080);
+
+        [SerializeField] private Vector2 taulellVisible = new Vector2(0, 0);
+        [SerializeField] private Vector2 taulellOcult = new Vector2(0, -1080);
+        */
+
         [Header("Animació del Client")]
         [SerializeField] private RectTransform clientRectTransform;
         [SerializeField] private Image clientImage;
         [SerializeField] private Vector2 posIniciClient; // Fora de pantalla (esquerra)
-        [SerializeField] private Vector2 posFinalClient;     // Davant del mostrador
+        [SerializeField] private Vector2 posFinalClient; // Davant del mostrador
         [SerializeField] private float duracioAnimacio;
         [SerializeField] private float alturaSalt;
         [SerializeField] private int numeroSalts;
@@ -21,6 +35,61 @@ namespace UnDiaAlBosc
         [SerializeField] private float tempsVisiblesEstrelles = 2f;
         [SerializeField] private float intervalAparicio = 0.1f;
         [SerializeField] private float intervalDesaparacio = 0.1f;
+
+        /*
+        ------------------------------------------------------------------------------------------
+        ANIMACIÓ MOSTRADOR-TAULELL
+        ------------------------------------------------------------------------------------------
+        */
+
+        /*
+        public IEnumerator CanviarPantalla(string pantalla)
+        {
+            Vector2 iniciMostrador, fiMostrador;
+            Vector2 iniciTaulell, fiTaulell;
+
+            if (pantalla == "taulell") // MOURE DE MOSTRADOR A TAULELL
+            {
+                iniciMostrador = mostradorVisible; // (0, 0)
+                fiMostrador = mostradorOcult;      // (0, 1080)
+
+                iniciTaulell = taulellOcult;       // (0, -1080)
+                fiTaulell = taulellVisible;        // (0, 0)
+            }
+            else // MOURE DE TAULELL A MOSTRADOR
+            {
+                iniciMostrador = mostradorOcult;   // (0, 1080)
+                fiMostrador = mostradorVisible;    // (0, 0)
+
+                iniciTaulell = taulellVisible;     // (0, 0)
+                fiTaulell = taulellOcult;          // (0, -1080)
+            }
+
+            float tempsTranscorregut = 0f;
+
+            while (tempsTranscorregut < durada)
+            {
+                tempsTranscorregut += Time.deltaTime;
+                float t = Mathf.SmoothStep(0f, 1f, tempsTranscorregut / durada);
+
+                // Movemos ambos grupos a la vez en cada frame
+                grupMostrador.anchoredPosition = Vector2.Lerp(iniciMostrador, fiMostrador, t);
+                grupTaulell.anchoredPosition = Vector2.Lerp(iniciTaulell, fiTaulell, t);
+
+                yield return null;
+            }
+
+            // Aseguramos las posiciones exactas al terminar
+            grupMostrador.anchoredPosition = fiMostrador;
+            grupTaulell.anchoredPosition = fiTaulell;
+        }
+        */
+
+        /*
+        ------------------------------------------------------------------------------------------
+        ANIMACIÓ VINDRE CLIENT
+        ------------------------------------------------------------------------------------------
+        */
 
         public void ConfigurarClient(Sprite spriteClient)
         {
@@ -81,6 +150,12 @@ namespace UnDiaAlBosc
             imatge.anchoredPosition = final;
             alFinalitzar?.Invoke();
         }
+
+        /*
+        ------------------------------------------------------------------------------------------
+        ANIMACIÓ ESTRELLES
+        ------------------------------------------------------------------------------------------
+        */
 
         public IEnumerator AnimacioEstrellesCoroutine(int estrellesAconseguides, Action alFinalitzar = null)
         {

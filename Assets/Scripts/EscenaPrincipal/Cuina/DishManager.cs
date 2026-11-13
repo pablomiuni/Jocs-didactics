@@ -33,8 +33,6 @@ namespace UnDiaAlBosc
             I l'altra tb
         */
 
-        
-
         private void Start()
         {
             botoEmplatar.SetActive(true);
@@ -103,19 +101,10 @@ namespace UnDiaAlBosc
                 }
             }
 
-            estrelles = 0;
-            ComprobarPlat();
+            // estrelles = NivellSO.ComprobarPlat(0, plat);
 
             ingredientsEnSlots = new IngredientController[3];
             ingredientsAlPlatCount = 0;
-        }
-
-        private void ComprobarPlat(){
-            for (int i = 0; i < ingredientsEnSlots.Length; i++) 
-            {
-                if (nivellActual.platDemanat.Contains(ingredientsEnSlots[i].nomIngredient))
-                    estrelles++;
-            }
         }
 
         public void Entregar()

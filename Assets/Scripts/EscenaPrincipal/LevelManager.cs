@@ -27,6 +27,7 @@ namespace UnDiaAlBosc
         [SerializeField] private Button botoEmplatar;
 
         private NivellSO nivellActual;
+        private int indexNivellActual;
 
         //Subscripció a events
         private void OnEnable()
@@ -73,6 +74,12 @@ namespace UnDiaAlBosc
         //Gestió de nivells
         public void nouNivell(int i)
         {
+            if (indexNivellActual >= llistaNivells.Count)
+            {
+                indexNivellActual = 0;
+                i = 0;
+            }
+
             if (llistaNivells != null && i >= 0 && i < llistaNivells.Count)
             {
                 nivellActual = llistaNivells[i];
@@ -118,23 +125,36 @@ namespace UnDiaAlBosc
             }
 
             ConversacionSO valoracio;
-            if (dishManager.estrelles > 1) valoracio = nivellActual.convValoracioPositiva;
-            else valoracio = nivellActual.convValoracioNegativa
-            ;
-            // 2. Iniciem el segon diàleg de valoració
-            if (nivellActual != null && valoracio != null)
+            if (dishManager.estrelles > 1){
+                valoracio = nivellActual.convValoracioPositiva;
+
+                // 2. Iniciem el segon diàleg de valoració
+                // Passa de nivell
+                if (nivellActual != null && valoracio != null)
+                {
+                    dialegManager.IniciarDialeg(valoracio, PasarNivellFinalitzada);
+                }
+            }
+            else
             {
-                dialegManager.IniciarDialeg(valoracio, OnValoracioFinalitzada);
+                valoracio = nivellActual.convValoracioNegativa;
+                dialegManager.IniciarDialeg(valoracio, RepetirNivell);
             }
         }
 
-        private void OnValoracioFinalitzada()
+        private void PasarNivellFinalitzada()
         {
             StartCoroutine(FaseFinalitzacioSequence());
         }
 
-        private IEnumerator FaseFinalitzacioSequence()
+        private void RepetirNivell()
         {
+            StartCoroutine(AnimacioValoracio());
+            botoCanviPantalla.gameObject.SetActive(true);
+        }
+
+         private IEnumerator AnimacioValoracio()
+         {
             int estrellesAconseguides = dishManager.estrelles;
 
             // 2. Executem l'animació de les estrelles i ESPEREM que acabi
@@ -142,11 +162,16 @@ namespace UnDiaAlBosc
 
             // 3. Petit temps d'espera opcional després que desapareguin les estrelles
             yield return new WaitForSeconds(0.5f);
+         }
 
+        private IEnumerator FaseFinalitzacioSequence()
+        {
+            yield return StartCoroutine(AnimacioValoracio());
             animationManager.marxarClient();
             yield return new WaitForSeconds(5f);
             animationManager.FlipImatgeClient();
-            nouNivell(0);
+            indexNivellActual++;
+            nouNivell(indexNivellActual);
         }
     }
 }
