@@ -3365,7 +3365,7 @@ RectTransform:
   m_AnchorMin: {x: 0.55, y: 0.23}
   m_AnchorMax: {x: 0.55, y: 0.23}
   m_AnchoredPosition: {x: 91, y: -270}
-  m_SizeDelta: {x: 750, y: 750}
+  m_SizeDelta: {x: 700, y: 700}
   m_Pivot: {x: 0, y: 0}
 --- !u!1 &574506481
 GameObject:
@@ -5436,7 +5436,7 @@ RectTransform:
   m_AnchorMin: {x: 0.45, y: 0.23}
   m_AnchorMax: {x: 0.45, y: 0.23}
   m_AnchoredPosition: {x: -91, y: -270}
-  m_SizeDelta: {x: 752, y: 752}
+  m_SizeDelta: {x: 700, y: 700}
   m_Pivot: {x: 1, y: 0}
 --- !u!1 &998595434
 GameObject:
