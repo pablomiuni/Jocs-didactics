@@ -27,6 +27,12 @@ namespace UnDiaAlBosc
         [SerializeField] private Button botoCanviPantalla;
         [SerializeField] private Button botoEmplatar;
 
+        [Header("Paràmetres per desbloquetjar ingredients")]
+        [SerializeField] private Transform contenidorIngredientsProteics;
+        [SerializeField] private Transform contenidorIngredientsCarbohirats;
+        [SerializeField] private Transform contenidorIngredientsFV;
+        [SerializeField] private GameObject ingredientPrefab; // El prefab de 1 botón de plato
+
         private NivellSO nivellActual;
         private int indexNivellActual;
 
@@ -119,6 +125,42 @@ namespace UnDiaAlBosc
                 receptesManager.DesbloquejarPlat(nivellActual.platDemanat);
                 mostrarNovaRecepta = true;
             }
+        }
+
+        private void DesbloquetjarIngredient(IngredientSO nouIngredient)
+        {
+            if (nouIngredient.Desbloquejat) return;
+
+            nouIngredient.Desbloquejat = true;
+            
+            CrearIngredientEnTaulell(nouIngredient);
+        }
+
+        private void CrearIngredientEnTaulell(IngredientSO nIngredient)
+        {
+            // 1. Creamos el objeto padre (el fondo oscuro) dentro del Grid Layout Group
+            GameObject nouIngredientGO;
+
+            switch(nIngredient.GrupAlimentari)
+            {
+                case 0:
+                    nouIngredientGO = Instantiate(ingredientPrefab, contenidorIngredientsProteics);
+                    break;
+                case 1:
+                    nouIngredientGO = Instantiate(ingredientPrefab, contenidorIngredientsCarbohirats);
+                    break;
+                case 2:
+                    nouIngredientGO = Instantiate(ingredientPrefab, contenidorIngredientsFV);
+                    break;
+                default:
+                    nouIngredientGO = Instantiate(ingredientPrefab, contenidorIngredientsProteics);
+                    break;
+            }
+
+            nouIngredientGO.GetComponent<Image>().sprite = nIngredient.Imatge;
+            nouIngredientGO.GetComponent<IngredientController>().platManager = dishManager;
+            nouIngredientGO.GetComponent<IngredientController>().ingredient = nIngredient;
+            nouIngredientGO.GetComponent<IngredientController>().distanciaDeteccioSlot = 1.1f;
         }
 
         public void AnimacioDesbloquetjarRecepta()

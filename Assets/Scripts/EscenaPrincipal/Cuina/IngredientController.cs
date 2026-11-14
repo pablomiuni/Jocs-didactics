@@ -8,13 +8,13 @@ namespace UnDiaAlBosc
     public class IngredientController : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
     {
         [Header("Gestor del Plat")]
-        [SerializeField] private DishManager platManager;
+        [SerializeField] public DishManager platManager;
 
         [Header("Paràmetres")]
         [SerializeField] public IngredientSO ingredient;
 
         [Tooltip("Distància màxima (en píxels) per a detectar si l'ingredient està a prop d'un slot.")]
-        [SerializeField] private float distanciaDeteccioSlot = 1.1f;
+        [SerializeField] public float distanciaDeteccioSlot = 1.1f;
 
         private RectTransform rectTransform;
         private CanvasGroup canvasGroup;

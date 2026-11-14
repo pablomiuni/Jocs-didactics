@@ -25,7 +25,11 @@ MonoBehaviour:
     liniaDialeg: "Aiii miraaa!! Ahi est\xE0 Papapaula, vaig a ensenyar-li el meu descobriment. Paulaaa!!"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
     liniaDialeg: "Hola s\xF3c el jugador"
-  - <Personatge>k__BackingField: {fileID: 11400000, guid: 946c8765c0930a642aecb7b7b777ff52, type: 2}
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 95ccaad223adb3c4693b34cd1591d7a5, type: 2}
     liniaDialeg: En serio eres Tu?
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
     liniaDialeg: "Si s\xF3c"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 946c8765c0930a642aecb7b7b777ff52, type: 2}
+    liniaDialeg: Wow impresionant
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
+    liniaDialeg: "Ja ho s\xE9 B)"
