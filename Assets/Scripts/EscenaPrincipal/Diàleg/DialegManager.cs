@@ -23,6 +23,8 @@ namespace UnDiaAlBosc
 
         private Queue<DialogoTurno> tornDialegCua;
 
+        private GameObject siguientRecuadreNom;
+
         private void Awake()
         {
             OcultarDialeg();
@@ -38,8 +40,13 @@ namespace UnDiaAlBosc
         private IEnumerator DialogoCoroutine(Action alFinalitzar)
         {
             MostrarDialeg();
+            int totalDialegs = tornDialegCua.Count;
             while (tornDialegCua.Count > 0)
             {
+                if (tornDialegCua.Count == totalDialegs)
+                {
+                    siguientRecuadreNom = recuadreNom2;
+                }
                 DialogoTurno tornDialeg = tornDialegCua.Dequeue();
                 LimpiarDialeg();
                 SetPersonatge(tornDialeg.Personatge);
@@ -57,6 +64,7 @@ namespace UnDiaAlBosc
             if (personatge.Costat == 0)
             {
                 recuadreNom1.SetActive(true);
+                siguientRecuadreNom = recuadreNom2;
                 nomPersonatge1.text = personatge.NomP;
                 fotoPersonatge1.sprite = personatge.ImatgeP;
                 Personatge1.sizeDelta = new Vector2(750, 750);
@@ -69,10 +77,16 @@ namespace UnDiaAlBosc
                     Personatge2.gameObject.SetActive(true);
                 }
                 recuadreNom2.SetActive(true);
+                siguientRecuadreNom = recuadreNom1;
                 nomPersonatge2.text = personatge.NomP;
                 fotoPersonatge2.sprite = personatge.ImatgeP;
                 Personatge2.sizeDelta = new Vector2(750, 750);
                 fotoPersonatge2.color = new Color32(255, 255, 255, 255);
+            }
+            else if (personatge.Costat == 2)
+            {
+                siguientRecuadreNom.SetActive(true);
+                nomPersonatge1.text = personatge.NomP;
             }
         }
 
