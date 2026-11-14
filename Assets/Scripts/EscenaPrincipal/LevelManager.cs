@@ -33,10 +33,11 @@ namespace UnDiaAlBosc
         [SerializeField] private Transform contenidorIngredientsFV;
         [SerializeField] private GameObject ingredientPrefab; // El prefab de 1 botón de plato
 
+        [Header("No tocar aquest paràmetre")]
+        public bool mostrarNovaRecepta;
+
         private NivellSO nivellActual;
         private int indexNivellActual;
-
-        public bool mostrarNovaRecepta;
 
         //Subscripció a events
         private void OnEnable()
@@ -127,42 +128,6 @@ namespace UnDiaAlBosc
             }
         }
 
-        private void DesbloquetjarIngredient(IngredientSO nouIngredient)
-        {
-            if (nouIngredient.Desbloquejat) return;
-
-            nouIngredient.Desbloquejat = true;
-            
-            CrearIngredientEnTaulell(nouIngredient);
-        }
-
-        private void CrearIngredientEnTaulell(IngredientSO nIngredient)
-        {
-            // 1. Creamos el objeto padre (el fondo oscuro) dentro del Grid Layout Group
-            GameObject nouIngredientGO;
-
-            switch(nIngredient.GrupAlimentari)
-            {
-                case 0:
-                    nouIngredientGO = Instantiate(ingredientPrefab, contenidorIngredientsProteics);
-                    break;
-                case 1:
-                    nouIngredientGO = Instantiate(ingredientPrefab, contenidorIngredientsCarbohirats);
-                    break;
-                case 2:
-                    nouIngredientGO = Instantiate(ingredientPrefab, contenidorIngredientsFV);
-                    break;
-                default:
-                    nouIngredientGO = Instantiate(ingredientPrefab, contenidorIngredientsProteics);
-                    break;
-            }
-
-            nouIngredientGO.GetComponent<Image>().sprite = nIngredient.Imatge;
-            nouIngredientGO.GetComponent<IngredientController>().platManager = dishManager;
-            nouIngredientGO.GetComponent<IngredientController>().ingredient = nIngredient;
-            nouIngredientGO.GetComponent<IngredientController>().distanciaDeteccioSlot = 1.1f;
-        }
-
         public void AnimacioDesbloquetjarRecepta()
         {
             mostrarNovaRecepta = false;
@@ -211,25 +176,69 @@ namespace UnDiaAlBosc
             botoCanviPantalla.gameObject.SetActive(true);
         }
 
-         private IEnumerator AnimacioValoracio()
-         {
-            int estrellesAconseguides = dishManager.estrelles;
+        private IEnumerator AnimacioValoracio()
+        {
+        int estrellesAconseguides = dishManager.estrelles;
 
-            // 2. Executem l'animació de les estrelles i ESPEREM que acabi
-            yield return StartCoroutine(animationManager.AnimacioEstrellesCoroutine(estrellesAconseguides));
+        // 2. Executem l'animació de les estrelles i ESPEREM que acabi
+        yield return StartCoroutine(animationManager.AnimacioEstrellesCoroutine(estrellesAconseguides));
 
-            // 3. Petit temps d'espera opcional després que desapareguin les estrelles
-            yield return new WaitForSeconds(0.5f);
-         }
+        // 3. Petit temps d'espera opcional després que desapareguin les estrelles
+        yield return new WaitForSeconds(0.5f);
+        }
 
         private IEnumerator FaseFinalitzacioSequence()
         {
             yield return StartCoroutine(AnimacioValoracio());
+            yield return StartCoroutine(ObtindreIngredients());
             animationManager.marxarClient();
             yield return new WaitForSeconds(5f);
             animationManager.FlipImatgeClient();
             indexNivellActual++;
             nouNivell(indexNivellActual);
+        }
+
+        private IEnumerator ObtindreIngredients()
+        {
+            foreach (IngredientSO i in nivellActual.ingredientsObtesos)
+            {
+                yield return StartCoroutine(DesbloquetjarIngredient(i));
+            }
+        }
+
+        private IEnumerator DesbloquetjarIngredient(IngredientSO nouIngredient)
+        {
+            if (nouIngredient.Desbloquejat) yield break;
+
+            nouIngredient.Desbloquejat = true;
+
+            CrearIngredientEnTaulell(nouIngredient);
+
+            yield return null;
+            // fer animacio
+        }
+
+        private void CrearIngredientEnTaulell(IngredientSO nIngredient)
+        {
+            // 1. Creamos el objeto padre (el fondo oscuro) dentro del Grid Layout Group
+            Transform contenidorDesti = ObtenirContenidorPerGrup(nIngredient.GrupAlimentari);
+            GameObject nouIngredientGO = Instantiate(ingredientPrefab, contenidorDesti);
+
+            nouIngredientGO.GetComponent<Image>().sprite = nIngredient.Imatge;
+            nouIngredientGO.GetComponent<IngredientController>().platManager = dishManager;
+            nouIngredientGO.GetComponent<IngredientController>().ingredient = nIngredient;
+            nouIngredientGO.GetComponent<IngredientController>().distanciaDeteccioSlot = 1.1f;
+        }
+
+        private Transform ObtenirContenidorPerGrup(int grupAlimentari)
+        {
+            switch (grupAlimentari)
+            {
+                case 0: return contenidorIngredientsProteics;
+                case 1: return contenidorIngredientsCarbohirats;
+                case 2: return contenidorIngredientsFV;
+                default: return contenidorIngredientsProteics;
+            }
         }
     }
 }

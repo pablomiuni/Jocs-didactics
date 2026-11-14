@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bf3dcfe4ca73eb14197011738194ce55, type: 3}
   m_Name: Pa
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
-  desbloquejat: 0
+  desbloquejatPerDefecte: 0
   imatge: {fileID: 21300000, guid: 8905841c67f8de2439410a6af0892e6e, type: 3}
   descripcio: Compra'l a la panaderia
+  grupAlimentari: 1

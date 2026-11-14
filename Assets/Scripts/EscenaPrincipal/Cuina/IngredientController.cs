@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.UI;
 
 namespace UnDiaAlBosc
 {
@@ -20,14 +21,10 @@ namespace UnDiaAlBosc
         private CanvasGroup canvasGroup;
         private Canvas parentCanvas;
 
-        private Vector2 posicioInicialAnchor;
         private Transform pareOriginal;
 
-        public int SlotActualIndex { get; private set; } = -1; // qualsevol pot vore el valor,
-                                                               // pero sols se canvia des de aquesta clase
-
-        public bool EstavaAlPlat => SlotActualIndex != -1;     // significa que quan es canvia el valor de 
-                                                               // la variable, es canvia automaticament EstavaAlPlat
+        public int SlotActualIndex { get; private set; } = -1;
+        public bool EstavaAlPlat => SlotActualIndex != -1;
 
         private void Awake()
         {
@@ -38,17 +35,15 @@ namespace UnDiaAlBosc
 
         private void Start()
         {
-            posicioInicialAnchor = rectTransform.anchoredPosition;
             pareOriginal = transform.parent;
         }
 
         public void OnBeginDrag(PointerEventData eventData)
         {
-            // Si el plat està bloquejat (emplatat), no permetem arrossegar
             if (platManager != null && platManager.IngredientsBloquejats) return;
 
             canvasGroup.blocksRaycasts = false;
-            transform.SetAsLastSibling();
+            // Eliminat SetAsLastSibling() perquè no es desordeni el Grid ni es vegi per sobre del llibre
         }
 
         public void OnDrag(PointerEventData eventData)
@@ -121,8 +116,12 @@ namespace UnDiaAlBosc
         public void TornarAPosicioInicial()
         {
             SlotActualIndex = -1;
-            transform.SetParent(pareOriginal);
-            rectTransform.anchoredPosition = posicioInicialAnchor;
+
+            if (pareOriginal != null)
+            {
+                // Forcem al GridLayoutGroup a recalcular la posició d'aquest fill amb el seu Padding
+                LayoutRebuilder.ForceRebuildLayoutImmediate(pareOriginal as RectTransform);
+            }
         }
     }
 }

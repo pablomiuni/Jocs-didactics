@@ -3353,10 +3353,10 @@ MonoBehaviour:
   receptesManager: {fileID: 322962925}
   botoCanviPantalla: {fileID: 766718205}
   botoEmplatar: {fileID: 998595436}
-  contenidorIngredientsProteics: {fileID: 0}
-  contenidorIngredientsCarbohirats: {fileID: 0}
-  contenidorIngredientsFV: {fileID: 0}
-  ingredientPrefab: {fileID: 0}
+  contenidorIngredientsProteics: {fileID: 1744665285}
+  contenidorIngredientsCarbohirats: {fileID: 191024003}
+  contenidorIngredientsFV: {fileID: 54325008}
+  ingredientPrefab: {fileID: 2010599280}
   mostrarNovaRecepta: 0
 --- !u!1 &664909018
 GameObject:
@@ -8225,7 +8225,7 @@ MonoBehaviour:
   m_Padding:
     m_Left: 25
     m_Right: 0
-    m_Top: -20
+    m_Top: -15
     m_Bottom: 0
   m_ChildAlignment: 0
   m_StartCorner: 0
@@ -8903,6 +8903,11 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &2010599280 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8351473227432662541, guid: 73b909901d2eb7a49b96fab76b5ddcb3, type: 3}
+  m_PrefabInstance: {fileID: 4660961020464201222}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2014131755
 GameObject:
   m_ObjectHideFlags: 0
