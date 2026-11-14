@@ -6,18 +6,25 @@ namespace UnDiaAlBosc
     public class PlatSO : ScriptableObject
     {
         [Header("Paràmetres Plat")]
-        [SerializeField] private bool desbloquejat;
+        [SerializeField] private bool desbloquejatPerDefecte;
         [SerializeField] private Sprite imatge;
         [SerializeField] private string descripcio;
         [SerializeField] private IngredientSO[] ingredients;
 
+        [System.NonSerialized] private bool desbloquejatActual;
+
         public bool Desbloquejat 
         { 
-            get => desbloquejat; 
-            set => desbloquejat = value; 
+            get => desbloquejatActual; 
+            set => desbloquejatActual = value; 
         }
         public Sprite Imatge => imatge;
         public string Descripcio => descripcio;
         public IngredientSO[] Ingredients => ingredients;
+
+        private void OnEnable()
+        {
+            desbloquejatActual = desbloquejatPerDefecte;
+        }
     }
 }

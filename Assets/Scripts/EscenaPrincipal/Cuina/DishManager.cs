@@ -101,10 +101,34 @@ namespace UnDiaAlBosc
                 }
             }
 
-            // estrelles = NivellSO.ComprobarPlat(0, plat);
+
+            IngredientSO[] plat = new IngredientSO[ingredientsEnSlots.Length];
+
+            for (int i = 0;i < ingredientsEnSlots.Length; i++)
+            {
+                plat[i] = ingredientsEnSlots[i].ingredient;
+            }
+
+            estrelles = ComprobarPlat(0, plat);
 
             ingredientsEnSlots = new IngredientController[3];
             ingredientsAlPlatCount = 0;
+        }
+
+        private int ComprobarPlat(int mode, IngredientSO[] platFet)
+        {
+            int estrelles = 0;
+
+            if (mode == 0) // EXACTE: tots els ingredients tenen que ser iguals
+            {
+                IngredientSO[] ingredientsDemanats = nivellActual.platDemanat.Ingredients;
+
+                for(int i = 0;i < ingredientsDemanats.Length;i++)
+                    if (platFet.Contains(ingredientsDemanats[i]))
+                        estrelles++;
+            }
+
+            return estrelles;
         }
 
         public void Entregar()

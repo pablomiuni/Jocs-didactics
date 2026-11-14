@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Paella
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.PlatSO
   desbloquejat: 0
-  imatge: {fileID: -6994531601981388905, guid: 78eb0de2e15bb8d408ff777289d67a5a, type: 3}
+  imatge: {fileID: -4795456792837125864, guid: 70a9a601ce400ce40a759e7b9a032f4f, type: 3}
   descripcio: "Val\xE8ncia"
   ingredients:
   - {fileID: 11400000, guid: 651ec3e0823e4334997b1af6eaa7f332, type: 2}

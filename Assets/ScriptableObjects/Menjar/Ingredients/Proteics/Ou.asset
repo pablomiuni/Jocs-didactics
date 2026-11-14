@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Ou
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
   desbloquejat: 0
-  imatge: {fileID: 21300000, guid: bd16dc5b06f48fe42896904e354da03e, type: 3}
+  imatge: {fileID: 21300000, guid: 3b91d9d15e981ca46b9817d80e1555d5, type: 3}
   descripcio: El produiexen les gallines

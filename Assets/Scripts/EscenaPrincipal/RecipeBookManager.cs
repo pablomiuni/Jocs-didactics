@@ -7,18 +7,15 @@ namespace UnDiaAlBosc
 {
     public class RecipeBookManager : MonoBehaviour
     {
-        [System.Serializable]
-        public struct PlatUI
-        {
-            public PlatSO plat;           // El ScriptableObject (la clave)
-            public GameObject botoPlat;   // El botón o ficha en el Canvas (el valor)
-        }
+        [Header("Manager d'animacions")]
+        [SerializeField] private AnimationManager animationManager;
+
+        [Header("Info Receptes")]
+        [SerializeField] public List<PlatSO> receptesObtingudes = new List<PlatSO>();
 
         [Header("Canvas Pàgina Esquerra")]
-        public List<PlatUI> llistaPlatsUI; // Aquí arrastras tus pares en el Inspector
-
-        // 2. Este es el diccionario real que usaremos por código (es ultra rápido)
-        private Dictionary<PlatSO, GameObject> diccionariPlats = new Dictionary<PlatSO, GameObject>();
+        [SerializeField] private Transform contenidorPlats; // El objeto con el Grid Layout Group
+        [SerializeField] private GameObject botoPlatPrefab; // El prefab de 1 botón de plato
 
         [Header("Canvas Info Plat")]
         [SerializeField] private GameObject canvaPagPlat;
@@ -33,25 +30,29 @@ namespace UnDiaAlBosc
 
         private PlatSO platActual;
 
-        private void Awake()
+        public void DesbloquejarPlat(PlatSO platNou)
         {
-            // Al arrancar, volcamos la lista del Inspector al Diccionario
-            foreach (PlatUI element in llistaPlatsUI)
-            {
-                if (element.plat != null && element.botoPlat != null)
-                {
-                    diccionariPlats[element.plat] = element.botoPlat;
-                    
-                    // Aprovechamos para dejarlo activado o desactivado según su estado inicial
-                    element.botoPlat.SetActive(element.plat.Desbloquejat);
-                }
-            }
+            if (platNou.Desbloquejat) return;
+
+            platNou.Desbloquejat = true;
+            receptesObtingudes.Add(platNou);
+            
+            CrearBotoEnReceptari(platNou);
         }
 
-        public void desbloquejarPlat(PlatSO platNou)
+        private void CrearBotoEnReceptari(PlatSO plat)
         {
-            platNou.Desbloquejat = true;
-            diccionariPlats[platNou].SetActive(platNou.Desbloquejat);
+            // 1. Creamos el objeto padre (el fondo oscuro) dentro del Grid Layout Group
+            GameObject nouBoto = Instantiate(botoPlatPrefab, contenidorPlats);
+
+            // 2. Buscamos el componente Button en el hijo
+            Button botoFill = nouBoto.GetComponentInChildren<Button>();
+
+            // 3. Cambiamos el sprite de la imagen que está en ese mismo hijo
+            botoFill.GetComponent<Image>().sprite = plat.Imatge;
+
+            // 4. Le asignamos el evento onClick al botón del hijo
+            botoFill.onClick.AddListener(() => MostrarPlat(plat));
         }
 
         public void MostrarPlat(PlatSO plat)

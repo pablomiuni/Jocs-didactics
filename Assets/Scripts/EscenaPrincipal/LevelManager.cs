@@ -21,6 +21,7 @@ namespace UnDiaAlBosc
         [SerializeField] private GameManager gameManager;
         [SerializeField] private DishManager dishManager;
         [SerializeField] private DialegManager dialegManager;
+        [SerializeField] private RecipeBookManager receptesManager;
 
         [Header("Botons de canvi de pantalla")]
         [SerializeField] private Button botoCanviPantalla;
@@ -108,6 +109,11 @@ namespace UnDiaAlBosc
             if (botoCanviPantalla != null)
             {
                 botoCanviPantalla.gameObject.SetActive(true);
+            }
+
+            if (!nivellActual.platDemanat.Desbloquejat)
+            {
+                receptesManager.DesbloquejarPlat(nivellActual.platDemanat);
             }
         }
 

@@ -16,7 +16,4 @@ MonoBehaviour:
   valoracioN: {fileID: 11400000, guid: 0b906c645e3a13541952fb5ff06f7101, type: 2}
   valoracioP: {fileID: 11400000, guid: d41f7b7ef1de67e42bb1c2833d7a495e, type: 2}
   client: {fileID: 11400000, guid: bffef7f6c59986e43a6dbe4e007a34be, type: 2}
-  plat:
-  - carn
-  - arros
-  - tomaca
+  plat: {fileID: 11400000, guid: f20096256b2b0124fb91a8b4ebae9c8d, type: 2}

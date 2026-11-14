@@ -11,7 +11,7 @@ namespace UnDiaAlBosc
         [SerializeField] private DishManager platManager;
 
         [Header("Paràmetres")]
-        [SerializeField] public string nomIngredient;
+        [SerializeField] public IngredientSO ingredient;
 
         [Tooltip("Distància màxima (en píxels) per a detectar si l'ingredient està a prop d'un slot.")]
         [SerializeField] private float distanciaDeteccioSlot = 1.1f;
