@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
+using TMPro;
 using System;
 using System.Collections;
 
@@ -35,6 +36,21 @@ namespace UnDiaAlBosc
         [SerializeField] private float tempsVisiblesEstrelles = 2f;
         [SerializeField] private float intervalAparicio = 0.1f;
         [SerializeField] private float intervalDesaparacio = 0.1f;
+
+        [Header("Animació Desbloquejar Recepta")]
+        [SerializeField] private Image fonsNegreDesbloqueig;       // Imatge 1920x1080 negra
+        [SerializeField] private RectTransform imatgePlatAnim;     // Imatge del plat al centre
+        [SerializeField] private TextMeshProUGUI textReceptaAnim;  // Text "Recepta Desbloquejada"
+        [SerializeField] private RectTransform iconaReceptari;     // Icona del receptari a la UI
+
+        [Header("Sprites Icona Receptari")]
+        [SerializeField] private Sprite spriteReceptariNormal;
+        [SerializeField] private Sprite spriteReceptariNou;        // El mateix però amb interrogant
+
+        [Header("Configuració Temps i Escales")]
+        [SerializeField] private Vector3 escalaInicialPlat = new Vector3(1.5f, 1.5f, 1f);
+        [SerializeField] private float tempsEsperaLectura = 1.5f;
+        [SerializeField] private float duradaViatgeIcona = 0.6f;
 
         /*
         ------------------------------------------------------------------------------------------
@@ -283,6 +299,122 @@ namespace UnDiaAlBosc
 
             target.localScale = objectiu;
             alFinal?.Invoke();
+        }
+
+        /*
+        ------------------------------------------------------------------------------------------
+        ANIMACIÓ DESBLOQUETJAR NOVA RECEPTA
+        ------------------------------------------------------------------------------------------
+        */
+
+        public void IniciarAnimacioDesbloqueig(Sprite spritePlat)
+        {
+            StartCoroutine(AnimacioDesbloquejarRecepta(spritePlat));
+        }
+
+        private IEnumerator AnimacioDesbloquejarRecepta(Sprite spritePlat)
+        {
+            // --- 1. PREPARACIÓ INICIAL ---
+            Vector2 posicioCentreInicial = imatgePlatAnim.anchoredPosition; // Guarda la posició central configurada a l'escena
+            Vector3 escalaOriginalText = Vector3.one;
+            Vector3 escalaOriginalIcona = iconaReceptari.localScale;
+
+            imatgePlatAnim.GetComponent<Image>().sprite = spritePlat;
+            imatgePlatAnim.localScale = escalaInicialPlat;
+            
+            textReceptaAnim.text = "Recepta Desbloquejada";
+            textReceptaAnim.maxVisibleCharacters = 0;
+            textReceptaAnim.transform.localScale = escalaOriginalText;
+
+            // Fons negre amb alpha 150 (150 / 255 = ~0.588f)
+            Color colorFons = fonsNegreDesbloqueig.color;
+            colorFons.a = 150f / 255f;
+            fonsNegreDesbloqueig.color = colorFons;
+
+            fonsNegreDesbloqueig.gameObject.SetActive(true);
+            imatgePlatAnim.gameObject.SetActive(true);
+            textReceptaAnim.gameObject.SetActive(true);
+
+            // --- 2. APARICIÓ DEL TEXT POC A POC (Efecte màquina d'escriure) ---
+            textReceptaAnim.ForceMeshUpdate();
+            int totalCaracters = textReceptaAnim.textInfo.characterCount;
+            for (int i = 0; i <= totalCaracters; i++)
+            {
+                textReceptaAnim.maxVisibleCharacters = i;
+                yield return new WaitForSeconds(0.04f); // Velocitat d'aparició de cada lletra
+            }
+
+            // --- 3. ESPERA PER LLEGIR ---
+            yield return new WaitForSeconds(tempsEsperaLectura);
+
+            // --- 4. DESAPARICIÓ DEL TEXT (Escala a 1.25 i després a 0) ---
+            float t = 0f;
+            float duradaPop = 0.15f;
+            while (t < duradaPop)
+            {
+                t += Time.deltaTime;
+                textReceptaAnim.transform.localScale = Vector3.Lerp(escalaOriginalText, escalaOriginalText * 1.25f, t / duradaPop);
+                yield return null;
+            }
+
+            t = 0f;
+            float duradaAmagar = 0.2f;
+            while (t < duradaAmagar)
+            {
+                t += Time.deltaTime;
+                textReceptaAnim.transform.localScale = Vector3.Lerp(escalaOriginalText * 1.25f, Vector3.zero, t / duradaAmagar);
+                yield return null;
+            }
+            textReceptaAnim.gameObject.SetActive(false);
+
+            // --- 5. MOVIMENT DEL PLAT CAP A LA ICONA + REDUCCIÓ + FADE OUT FONS ---
+            Vector3 posInicialMon = imatgePlatAnim.position;
+            Vector3 posDestiMon = iconaReceptari.position; // Usem .position (World Space) per si tenen diferents pares al Canvas
+            float alphaInicialFons = colorFons.a;
+
+            t = 0f;
+            while (t < duradaViatgeIcona)
+            {
+                t += Time.deltaTime;
+                float percentatge = t / duradaViatgeIcona;
+                // Corba suau (Ease-In-Out) perquè el moviment siga més orgànic
+                float corba = percentatge * percentatge * (3f - 2f * percentatge);
+
+                imatgePlatAnim.position = Vector3.Lerp(posInicialMon, posDestiMon, corba);
+                imatgePlatAnim.localScale = Vector3.Lerp(escalaInicialPlat, Vector3.zero, corba);
+
+                // El fons negre s'esvaeix mentre el plat viatja
+                colorFons.a = Mathf.Lerp(alphaInicialFons, 0f, corba);
+                fonsNegreDesbloqueig.color = colorFons;
+
+                yield return null;
+            }
+
+            // Amaguem el plat i el fons, i restaurem la posició central per a la pròxima vegada
+            imatgePlatAnim.gameObject.SetActive(false);
+            fonsNegreDesbloqueig.gameObject.SetActive(false);
+            imatgePlatAnim.anchoredPosition = posicioCentreInicial;
+
+            // --- 6. REACCIÓ DE LA ICONA DEL RECEPTARI (Escala x1.35 + Canvi d'sprite) ---
+            iconaReceptari.GetComponent<Image>().sprite = spriteReceptariNou;
+
+            t = 0f;
+            float duradaBatec = 0.15f;
+            while (t < duradaBatec)
+            {
+                t += Time.deltaTime;
+                iconaReceptari.localScale = Vector3.Lerp(escalaOriginalIcona, escalaOriginalIcona * 1.35f, t / duradaBatec);
+                yield return null;
+            }
+
+            t = 0f;
+            while (t < duradaBatec)
+            {
+                t += Time.deltaTime;
+                iconaReceptari.localScale = Vector3.Lerp(escalaOriginalIcona * 1.35f, escalaOriginalIcona, t / duradaBatec);
+                yield return null;
+            }
+            iconaReceptari.localScale = escalaOriginalIcona;
         }
     }
 }

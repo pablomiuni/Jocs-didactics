@@ -30,6 +30,8 @@ namespace UnDiaAlBosc
         private NivellSO nivellActual;
         private int indexNivellActual;
 
+        public bool mostrarNovaRecepta;
+
         //Subscripció a events
         private void OnEnable()
         {
@@ -58,6 +60,7 @@ namespace UnDiaAlBosc
             fonsTamany.sizeDelta = new Vector2(1920f, 1080f);
             //Vector2(Screen.width, Screen.height) per a adaptar-la a qualsevol resolució de pantalla
             //crec q lo de la resolució de la pantalla se pot fer desde el propi canvas en Unity
+            mostrarNovaRecepta = false;
         }
 
         public void canviarFons(int i)
@@ -114,7 +117,14 @@ namespace UnDiaAlBosc
             if (!nivellActual.platDemanat.Desbloquejat)
             {
                 receptesManager.DesbloquejarPlat(nivellActual.platDemanat);
+                mostrarNovaRecepta = true;
             }
+        }
+
+        public void AnimacioDesbloquetjarRecepta()
+        {
+            mostrarNovaRecepta = false;
+            animationManager.IniciarAnimacioDesbloqueig(nivellActual.platDemanat.Imatge);
         }
 
         private void IniciarDiàlegValoració()

@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace UnDiaAlBosc
 {
@@ -17,6 +18,8 @@ namespace UnDiaAlBosc
         [SerializeField] private GameObject canvaTaulell;
         [SerializeField] private GameObject canvaConfiguracio;
         [SerializeField] private GameObject canvaReceptari;
+        [SerializeField] private Image iconaReceptari;
+        [SerializeField] private Sprite spriteReceptari;
 
         [Header("Managers")]
         [SerializeField] private LevelManager levelManager;
@@ -27,12 +30,13 @@ namespace UnDiaAlBosc
         [SerializeField] private ConversacionSO convInicial;
         [SerializeField] private ConversacionSO convFinal;
 
+        private bool novaReceptaVista;
+
         /*
         -----------------------------------------
         FUNCIONS AUXILIARS PER A BOTONS DEL CANVA
         -----------------------------------------
         */
-
 
         void Start()
         {
@@ -42,6 +46,8 @@ namespace UnDiaAlBosc
             canvaConfiguracio.SetActive(false);
             canvaReceptari.SetActive(false);
             canviarFase(FaseJoc.CiutatDia);
+
+            novaReceptaVista = true;
         }
 
         void Update()
@@ -69,6 +75,13 @@ namespace UnDiaAlBosc
             {
                 canvaMostrador.SetActive(false);
                 canvaTaulell.SetActive(true);
+
+                if (levelManager.mostrarNovaRecepta)
+                {
+                    levelManager.AnimacioDesbloquetjarRecepta();
+
+                    novaReceptaVista = false;
+                }
                 // animationManager.CanviarPantalla(desti);
             }
             else if (desti == "mostrador")
@@ -86,6 +99,12 @@ namespace UnDiaAlBosc
 
         public void activarReceptari(bool activar)
         {
+            if (!novaReceptaVista)
+            {
+                iconaReceptari.sprite = spriteReceptari;
+                novaReceptaVista = true;
+            }
+
             canvaReceptari.SetActive(activar);
         }
 
