@@ -214,8 +214,7 @@ namespace UnDiaAlBosc
 
             CrearIngredientEnTaulell(nouIngredient);
 
-            yield return null;
-            // fer animacio
+            yield return animationManager.IniciarAnimacioIngredient(nouIngredient.Imatge);
         }
 
         private void CrearIngredientEnTaulell(IngredientSO nIngredient)

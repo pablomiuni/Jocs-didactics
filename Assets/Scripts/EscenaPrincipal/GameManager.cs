@@ -30,6 +30,10 @@ namespace UnDiaAlBosc
         [SerializeField] private ConversacionSO convInicial;
         [SerializeField] private ConversacionSO convFinal;
 
+
+        [Header("Estat d'animació (per bloquetjar mecàniques)")]
+        [SerializeField] public bool animacioEnProces;
+
         private bool novaReceptaVista;
 
         /*
@@ -48,6 +52,7 @@ namespace UnDiaAlBosc
             canviarFase(FaseJoc.CiutatDia);
 
             novaReceptaVista = true;
+            animacioEnProces = false;
         }
 
         void Update()
@@ -80,6 +85,7 @@ namespace UnDiaAlBosc
                 {
                     levelManager.AnimacioDesbloquetjarRecepta();
 
+                    animacioEnProces = true;
                     novaReceptaVista = false;
                 }
                 // animationManager.CanviarPantalla(desti);
@@ -99,6 +105,8 @@ namespace UnDiaAlBosc
 
         public void activarReceptari(bool activar)
         {
+            if (animacioEnProces) return;
+
             if (!novaReceptaVista)
             {
                 iconaReceptari.sprite = spriteReceptari;
