@@ -13,13 +13,17 @@ namespace UnDiaAlBosc
     public class GameManager : MonoBehaviour
     {
         [Header("Canvas")]
-        [SerializeField] private GameObject canvaPersonatges;
+        [SerializeField] private GameObject canvaCinematiques;
+        [SerializeField] private GameObject canvaPersonatge1;
+        [SerializeField] private GameObject canvaPersonatge2;
         [SerializeField] private GameObject canvaMostrador;
         [SerializeField] private GameObject canvaTaulell;
         [SerializeField] private GameObject canvaConfiguracio;
         [SerializeField] private GameObject canvaReceptari;
         [SerializeField] private Image iconaReceptari;
         [SerializeField] private Sprite spriteReceptari;
+        [SerializeField] private Button canviaMostradorTaulell;
+        [SerializeField] private Button canviaTaulellMostrador;
 
         [Header("Managers")]
         [SerializeField] private LevelManager levelManager;
@@ -44,7 +48,7 @@ namespace UnDiaAlBosc
 
         void Start()
         {
-            canvaPersonatges.SetActive(true);
+            canvaCinematiques.SetActive(true);
             canvaMostrador.SetActive(false);
             canvaTaulell.SetActive(false);
             canvaConfiguracio.SetActive(false);
@@ -55,46 +59,62 @@ namespace UnDiaAlBosc
             animacioEnProces = false;
         }
 
-        void Update()
-        {
-            if (Input.GetKeyDown(KeyCode.C))
-            {
-                if (canvaPersonatges != null)
-                {
-                    canvaPersonatges.SetActive(false);
-                }
-
-                if (canvaMostrador != null)
-                {
-                    canvaMostrador.SetActive(true);
-                }
-                canviarFase(FaseJoc.Bosc);
-            }
-        }
-
         public void canviarMostradorTaulell(string pantallaDesti)
         {
             string desti = pantallaDesti.ToLower();
 
+            // 1. Desactivem els botons perquè no es puguin clicar durant l'animació
+            if (canviaMostradorTaulell != null) canviaMostradorTaulell.interactable = false;
+            if (canviaTaulellMostrador != null) canviaTaulellMostrador.interactable = false;
+
             if (desti == "taulell")
             {
-                canvaMostrador.SetActive(false);
+                canvaMostrador.SetActive(true);
                 canvaTaulell.SetActive(true);
 
-                if (levelManager.mostrarNovaRecepta)
+                animationManager.CanviarMostradorTaulell(true, () => 
                 {
-                    levelManager.AnimacioDesbloquetjarRecepta();
+                    // Quan acaba l'animació cap al taulell:
+                    if (levelManager.mostrarNovaRecepta)
+                    {
+                        levelManager.AnimacioDesbloquetjarRecepta();
 
-                    animacioEnProces = true;
-                    novaReceptaVista = false;
-                }
-                // animationManager.CanviarPantalla(desti);
+                        animacioEnProces = true;
+                        novaReceptaVista = false;
+                    }
+
+                    // 2. Reactivem els botons en acabar (o només el contrari)
+                    ActualitzarEstatBotons("taulell");
+                });
             }
             else if (desti == "mostrador")
             {
                 canvaMostrador.SetActive(true);
-                canvaTaulell.SetActive(false);
-                // animationManager.CanviarPantalla(desti);
+                canvaTaulell.SetActive(true);
+
+                animationManager.CanviarMostradorTaulell(false, () => 
+                {
+                    canvaTaulell.SetActive(false);
+
+                    // 2. Reactivem els botons en acabar
+                    ActualitzarEstatBotons("mostrador");
+                });
+            }
+        }
+
+        private void ActualitzarEstatBotons(string pantallaActual)
+        {
+            if (pantallaActual == "taulell")
+            {
+                // Si estem al taulell, desactivem el botó d'anar al taulell i activem el de tornar al mostrador
+                if (canviaMostradorTaulell != null) canviaMostradorTaulell.interactable = false;
+                if (canviaTaulellMostrador != null) canviaTaulellMostrador.interactable = true;
+            }
+            else
+            {
+                // Si estem al mostrador, al revés
+                if (canviaMostradorTaulell != null) canviaMostradorTaulell.interactable = true;
+                if (canviaTaulellMostrador != null) canviaTaulellMostrador.interactable = false;
             }
         }
 
@@ -126,7 +146,7 @@ namespace UnDiaAlBosc
                     break;
                 case FaseJoc.Bosc:
                     levelManager.canviarFons(1);
-                    canvaPersonatges.SetActive(true);
+                    canvaCinematiques.SetActive(true);
                     dialegManager.IniciarDialeg(convInicial, mostrarMostrador);
                     break;
                 case FaseJoc.CiutatNit:
@@ -141,12 +161,14 @@ namespace UnDiaAlBosc
 
         public void marxaAlBosc()
         {
-            canvaPersonatges.SetActive(false);
+            canvaCinematiques.SetActive(false);
             canviarFase(FaseJoc.Bosc);
         }
 
         public void mostrarMostrador()
         {
+            canvaCinematiques.SetActive(false);
+            dialegManager.canviarReferenciesDialeg(canvaPersonatge1, canvaPersonatge2);
             canvaMostrador.SetActive(true);
             levelManager.nouNivell(0);
         }

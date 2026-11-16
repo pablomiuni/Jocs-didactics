@@ -8,22 +8,13 @@ namespace UnDiaAlBosc
 {
     public class AnimationManager : MonoBehaviour
     {
-        [Header("Animació del Client")]
+        [Header("Game manager")]
         [SerializeField] private GameManager gameManager;
 
-        /*
         [Header("Animació Canvi Mostrador-Taulell")]
-        [SerializeField] private RectTransform grupMostrador;
-        [SerializeField] private RectTransform grupTaulell;
-        [SerializeField] private float durada = 0.5f;
-
-        // Opcional: puedes dejar estas posiciones fijas o editables en el Inspector
-        [SerializeField] private Vector2 mostradorVisible = new Vector2(0, 0);
-        [SerializeField] private Vector2 mostradorOcult = new Vector2(0, 1080);
-
-        [SerializeField] private Vector2 taulellVisible = new Vector2(0, 0);
-        [SerializeField] private Vector2 taulellOcult = new Vector2(0, -1080);
-        */
+        [SerializeField] private RectTransform mostradorRectTransform;
+        [SerializeField] private RectTransform taulellRectTransform;
+        [SerializeField] private float duracioCanviPantalla = 0.5f; // Duración de la transición en segundos
 
         [Header("Animació del Client")]
         [SerializeField] private RectTransform clientRectTransform;
@@ -82,48 +73,67 @@ namespace UnDiaAlBosc
         ------------------------------------------------------------------------------------------
         */
 
-        /*
-        public IEnumerator CanviarPantalla(string pantalla)
+        public void CanviarMostradorTaulell(bool mostrarTaulell, Action alFinalitzar = null)
         {
-            Vector2 iniciMostrador, fiMostrador;
-            Vector2 iniciTaulell, fiTaulell;
-
-            if (pantalla == "taulell") // MOURE DE MOSTRADOR A TAULELL
+            if (mostradorRectTransform == null || taulellRectTransform == null)
             {
-                iniciMostrador = mostradorVisible; // (0, 0)
-                fiMostrador = mostradorOcult;      // (0, 1080)
-
-                iniciTaulell = taulellOcult;       // (0, -1080)
-                fiTaulell = taulellVisible;        // (0, 0)
-            }
-            else // MOURE DE TAULELL A MOSTRADOR
-            {
-                iniciMostrador = mostradorOcult;   // (0, 1080)
-                fiMostrador = mostradorVisible;    // (0, 0)
-
-                iniciTaulell = taulellVisible;     // (0, 0)
-                fiTaulell = taulellOcult;          // (0, -1080)
+                Debug.LogWarning("Falten assignar els RectTransform del Mostrador o del Taulell a l'inspector!");
+                alFinalitzar?.Invoke();
+                return;
             }
 
-            float tempsTranscorregut = 0f;
+            // Definim les posicions inicials i finals segons la lògica demanada:
+            Vector2 iniciMostrador, finalMostrador;
+            Vector2 iniciTaulell, finalTaulell;
 
-            while (tempsTranscorregut < durada)
+            if (mostrarTaulell)
             {
-                tempsTranscorregut += Time.deltaTime;
-                float t = Mathf.SmoothStep(0f, 1f, tempsTranscorregut / durada);
+                // Mostrador puja de 0 a 1080
+                iniciMostrador = new Vector2(mostradorRectTransform.anchoredPosition.x, 0f);
+                finalMostrador = new Vector2(mostradorRectTransform.anchoredPosition.x, 1080f);
 
-                // Movemos ambos grupos a la vez en cada frame
-                grupMostrador.anchoredPosition = Vector2.Lerp(iniciMostrador, fiMostrador, t);
-                grupTaulell.anchoredPosition = Vector2.Lerp(iniciTaulell, fiTaulell, t);
+                // Taulell ve de -1080 a 0
+                iniciTaulell = new Vector2(taulellRectTransform.anchoredPosition.x, -1080f);
+                finalTaulell = new Vector2(taulellRectTransform.anchoredPosition.x, 0f);
+            }
+            else
+            {
+                // Mostrador baixa de 1080 a 0
+                iniciMostrador = new Vector2(mostradorRectTransform.anchoredPosition.x, 1080f);
+                finalMostrador = new Vector2(mostradorRectTransform.anchoredPosition.x, 0f);
+
+                // Taulell passa de 0 a -1080
+                iniciTaulell = new Vector2(taulellRectTransform.anchoredPosition.x, 0f);
+                finalTaulell = new Vector2(taulellRectTransform.anchoredPosition.x, -1080f);
+            }
+
+            StartCoroutine(AnimarCanviPantalles(iniciMostrador, finalMostrador, iniciTaulell, finalTaulell, duracioCanviPantalla, alFinalitzar));
+        }
+
+        private IEnumerator AnimarCanviPantalles(Vector2 iniciM, Vector2 finalM, Vector2 iniciT, Vector2 finalT, float duracio, Action alFinalitzar)
+        {
+            float tempsPasat = 0f;
+
+            while (tempsPasat < duracio)
+            {
+                tempsPasat += Time.deltaTime;
+                float t = Mathf.Clamp01(tempsPasat / duracio);
+
+                // Apliquem una corba suau (SmoothStep) perquè comenci i acabi fluidament
+                float tSuau = Mathf.SmoothStep(0f, 1f, t);
+
+                mostradorRectTransform.anchoredPosition = Vector2.Lerp(iniciM, finalM, tSuau);
+                taulellRectTransform.anchoredPosition = Vector2.Lerp(iniciT, finalT, tSuau);
 
                 yield return null;
             }
 
-            // Aseguramos las posiciones exactas al terminar
-            grupMostrador.anchoredPosition = fiMostrador;
-            grupTaulell.anchoredPosition = fiTaulell;
+            // Assegurem posicions exactes al final
+            mostradorRectTransform.anchoredPosition = finalM;
+            taulellRectTransform.anchoredPosition = finalT;
+
+            alFinalitzar?.Invoke();
         }
-        */
 
         /*
         ------------------------------------------------------------------------------------------
