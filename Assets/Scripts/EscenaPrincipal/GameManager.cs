@@ -168,8 +168,9 @@ namespace UnDiaAlBosc
         public void mostrarMostrador()
         {
             canvaCinematiques.SetActive(false);
-            dialegManager.canviarReferenciesDialeg(canvaPersonatge1, canvaPersonatge2);
             canvaMostrador.SetActive(true);
+            // dialegManager.SetPersonatge(personatgeRamon); igual dsps fa falta
+            dialegManager.canviarReferenciesDialeg(canvaPersonatge1, canvaPersonatge2);
             levelManager.nouNivell(0);
         }
     }

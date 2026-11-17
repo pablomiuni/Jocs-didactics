@@ -35,7 +35,7 @@ namespace UnDiaAlBosc
             Personatge1 = canvaPersonatge1.GetComponent<RectTransform>();
             Personatge2 = canvaPersonatge2.GetComponent<RectTransform>();
             fotoPersonatge1 = canvaPersonatge1.GetComponent<Image>();
-            fotoPersonatge2 = canvaPersonatge1.GetComponent<Image>();
+            fotoPersonatge2 = canvaPersonatge2.GetComponent<Image>();
         }
 
         public void IniciarDialeg(ConversacionSO conversacio, Action alFinalizar = null)

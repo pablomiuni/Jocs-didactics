@@ -2649,8 +2649,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SistemaDialogo.GameManager
   canvaCinematiques: {fileID: 1110576674}
-  canvaPersonatge1: {fileID: 1528689262}
-  canvaPersonatge2: {fileID: 1926799548}
+  canvaPersonatge1: {fileID: 560858041}
+  canvaPersonatge2: {fileID: 998453917}
   canvaMostrador: {fileID: 1841638436}
   canvaTaulell: {fileID: 1923265192}
   canvaConfiguracio: {fileID: 1622586817}
@@ -5210,7 +5210,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 945089d356355d343b218a86ce0f6811, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 16a902fe9c138a2418ebfe2ed8940023, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -7603,7 +7603,7 @@ GameObject:
   - component: {fileID: 1528689265}
   - component: {fileID: 1528689264}
   m_Layer: 5
-  m_Name: Personatge1
+  m_Name: RetratoPersonatge1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9113,7 +9113,7 @@ GameObject:
   - component: {fileID: 1926799551}
   - component: {fileID: 1926799550}
   m_Layer: 5
-  m_Name: Personatge2
+  m_Name: RetratoPersonatge2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
