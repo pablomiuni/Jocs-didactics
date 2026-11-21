@@ -37,7 +37,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 39, y: 124}
-  m_SizeDelta: {x: 512, y: 436}
+  m_SizeDelta: {x: 300, y: 300}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2862903161763169989
 CanvasRenderer:
@@ -89,7 +89,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a41c7cae8dc1a7349bb9dc9c1c749801, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientController
-  slotsDelPlat: []
+  platManager: {fileID: 0}
+  ingredient: {fileID: 0}
   distanciaDeteccioSlot: 1.1
 --- !u!225 &2758242540688664035
 CanvasGroup:

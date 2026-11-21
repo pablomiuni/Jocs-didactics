@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eef601fc7fd5e514fb2953dfcf485f9f, type: 3}
+  m_Name: "Entrep\xE0_llonganisses"
+  m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.PlatSO
+  desbloquejatPerDefecte: 1
+  imatge: {fileID: 3698441596249178333, guid: efe238c22cf629e4cafed06209dccb8f, type: 3}
+  descripcio: Un bon plat de llonganisses protiques amb tomaca fregida entre dos pans
+  ingredients:
+  - {fileID: 11400000, guid: 9d2b4433f94e9584a95d6333a4d185e1, type: 2}
+  - {fileID: 11400000, guid: 651ec3e0823e4334997b1af6eaa7f332, type: 2}
+  - {fileID: 11400000, guid: ace405ff89ac2d44ea1791120807517d, type: 2}
