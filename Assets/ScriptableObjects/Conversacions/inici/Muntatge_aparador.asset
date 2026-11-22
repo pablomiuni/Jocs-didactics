@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51da102d0743f684f99f35c12db30c6c, type: 3}
+  m_Name: Muntatge_aparador
+  m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
+  tornDialegLlista:
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "Ara ja est\xE0 tot preparat per servir a la gent!!"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: 'I que bonic ens ha quedat jiji '
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: "Doncs b\xE9, comen\xE7em {input name}?"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
+    liniaDialeg: "Jo?? Pero si no s\xE9 cuinar! :("
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: "No et preocupes, la MILLOR CUINERA DEL M\xD3N te n'ensenyar\xE0 encantada jiji"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: "El primer de tot \xE9s saber quin plat hem de cuinar."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: 'TINC UNA IDEA!! '
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "El meu plat favorit es l'entrep\xE0 de llonganisses que fa ma mare. "
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "Ara que he pensat en ells m'ha entrat gana\u2026 "
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: 'Perfecte!! Tenim els ingredients ideals per aquest plat. '

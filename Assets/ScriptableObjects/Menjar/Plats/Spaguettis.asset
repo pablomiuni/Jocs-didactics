@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eef601fc7fd5e514fb2953dfcf485f9f, type: 3}
   m_Name: Spaguettis
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.PlatSO
-  desbloquejatPerDefecte: 1
+  desbloquejatPerDefecte: 0
   imatge: {fileID: -6994531601981388905, guid: 78eb0de2e15bb8d408ff777289d67a5a, type: 3}
   descripcio: "Un delici\xF3s plat equilibrat i sencill de fer. Es fa amb carn, pasta i tomaca."
   ingredients:

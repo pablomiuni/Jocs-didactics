@@ -10,8 +10,11 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 36066d046daab0144b3c9e5c5cf0a8d9, type: 3}
-  m_Name: new Nivell
+  m_Name: Tutorial
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.NivellSO
-  demanda: {fileID: 0}
-  valoracio: {fileID: 0}
+  demanda: {fileID: 11400000, guid: b9b2e4542c52c9341b8908d08b5d00fc, type: 2}
+  valoracioN: {fileID: 0}
+  valoracioP: {fileID: 11400000, guid: 3b6b1d3b1d8b5704ea5955994414efbc, type: 2}
   client: {fileID: 0}
+  plat: {fileID: 11400000, guid: 843e5e3920f04e547a6f64d7893c6f32, type: 2}
+  ingredientsObtinguts: []

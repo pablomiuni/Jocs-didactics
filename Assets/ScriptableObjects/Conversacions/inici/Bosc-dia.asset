@@ -10,10 +10,16 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 51da102d0743f684f99f35c12db30c6c, type: 3}
-  m_Name: ConvInici
+  m_Name: Bosc-dia
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
   tornDialegLlista:
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: Bon dia!! Com heu dormit?
+    liniaDialeg: "Aquest lloc \xE9s perfecte per al nostre restaurant!"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
+    liniaDialeg: "S\xED! A m\xE9s, baix l'ombra d'aquest arbre corre una brisa molt agradable :)"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: Jo vaig a organitzar els ingredients.
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: Bon dia!! Com heu dormit?
+    liniaDialeg: Doncs {input name} i jo montem la paradeta!!
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
+    liniaDialeg: A treballar!!

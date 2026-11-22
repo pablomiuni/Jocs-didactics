@@ -52,7 +52,7 @@ namespace UnDiaAlBosc
         private void OnDisable()
         {
             // Desubscripció per a evitar errors de memòria
-            if (dishManager != null)
+            if (dishManager != null) 
             {
                 dishManager.OnPlatEntregat -= IniciarDiàlegValoració;
             }
@@ -82,7 +82,38 @@ namespace UnDiaAlBosc
             }
         }
 
-        //Gestió de nivells
+        //Tutorial
+        public void Tutorial()
+        {
+            indexNivellActual = 0;
+            nivellActual = llistaNivells[indexNivellActual];
+
+            if (botoCanviPantalla != null)
+            {
+                botoCanviPantalla.gameObject.SetActive(false);
+            }
+
+            dialegManager.IniciarDialeg(nivellActual.convDemanda, PrimerPlat);
+
+        }
+
+        public void PrimerPlat()
+        {
+            if (botoCanviPantalla != null)
+            {
+                botoCanviPantalla.gameObject.SetActive(true);
+            }
+            dishManager.nivellActual = nivellActual;
+
+            //programació tutorial (se pot fer un script apart ns)
+        }
+
+        public void TutorialFinalitzat()
+        {
+            nouNivell(1);
+        }
+
+        //Gestó nivells
         public void nouNivell(int i)
         {
             if (indexNivellActual >= llistaNivells.Count)
@@ -94,6 +125,7 @@ namespace UnDiaAlBosc
             if (llistaNivells != null && i >= 0 && i < llistaNivells.Count)
             {
                 nivellActual = llistaNivells[i];
+                indexNivellActual = i;
                 if (nivellActual.clientNivell != null) 
                 {
                     animationManager.ConfigurarClient(nivellActual.clientNivell.ImatgeP);
@@ -145,6 +177,12 @@ namespace UnDiaAlBosc
             if (botoCanviPantalla != null)
             {
                 botoCanviPantalla.gameObject.SetActive(false);
+            }
+
+            if(indexNivellActual == 0)
+            {
+                dialegManager.IniciarDialeg(nivellActual.convValoracioPositiva, TutorialFinalitzat);
+                return;
             }
 
             ConversacionSO valoracio;
