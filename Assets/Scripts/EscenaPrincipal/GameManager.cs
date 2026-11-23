@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -13,6 +14,7 @@ namespace UnDiaAlBosc
     public class GameManager : MonoBehaviour
     {
         [Header("Canvas")]
+        [SerializeField] private GameObject canvaNomJugador;
         [SerializeField] private GameObject canvaCinematiques;
         [SerializeField] private GameObject canvaPersonatge1;
         [SerializeField] private GameObject canvaPersonatge2;
@@ -25,6 +27,10 @@ namespace UnDiaAlBosc
         [SerializeField] private Button canviaMostradorTaulell;
         [SerializeField] private Button canviaTaulellMostrador;
 
+        [Header("Input Jugador")]
+        [SerializeField] private TMP_InputField inputNomJugador;
+        [SerializeField] private Button botoConfirmarNom;
+
         [Header("Managers")]
         [SerializeField] private LevelManager levelManager;
         [SerializeField] private DialegManager dialegManager;
@@ -32,7 +38,7 @@ namespace UnDiaAlBosc
 
         [Header("Cinemàtiques")]
         [SerializeField] private ConversacionSO convInicial;
-        [SerializeField] private ConversacionSO convFinal;
+        [SerializeField] private ConversacionSO convBosc;
 
 
         [Header("Estat d'animació (per bloquetjar mecàniques)")]
@@ -48,15 +54,49 @@ namespace UnDiaAlBosc
 
         void Start()
         {
-            canvaCinematiques.SetActive(true);
+            inputNomJugador.characterLimit = 15;
+            botoConfirmarNom.interactable = false;
+
+            inputNomJugador.onValueChanged.AddListener(ValidarNomJugador);
+
+            canvaNomJugador.SetActive(true);
+            canvaCinematiques.SetActive(false);
             canvaMostrador.SetActive(false);
             canvaTaulell.SetActive(false);
             canvaConfiguracio.SetActive(false);
             canvaReceptari.SetActive(false);
+
+            novaReceptaVista = false;
+            animacioEnProces = false;
+        }
+
+        private void OnDestroy()
+        {
+            // Limpiar el evento al destruir el objeto
+            if (inputNomJugador != null)
+            {
+                inputNomJugador.onValueChanged.RemoveListener(ValidarNomJugador);
+            }
+        }
+
+        private void ValidarNomJugador(string textActual)
+        {
+            // El botón solo se activa si hay al menos un carácter que no sea un espacio
+            botoConfirmarNom.interactable = !string.IsNullOrWhiteSpace(textActual);
+        }
+
+        public void ConfirmarNomJugador()
+        {
+            // Doble comprobación de seguridad
+            if (string.IsNullOrWhiteSpace(inputNomJugador.text)) return;
+
+            dialegManager.SetNombreJugador(inputNomJugador.text);
+
+            canvaNomJugador.SetActive(false);
+            canvaCinematiques.SetActive(true);
             canviarFase(FaseJoc.CiutatDia);
 
             novaReceptaVista = true;
-            animacioEnProces = false;
         }
 
         public void canviarMostradorTaulell(string pantallaDesti)
@@ -147,7 +187,7 @@ namespace UnDiaAlBosc
                 case FaseJoc.Bosc:
                     levelManager.canviarFons(1);
                     canvaCinematiques.SetActive(true);
-                    dialegManager.IniciarDialeg(convInicial, mostrarMostrador);
+                    dialegManager.IniciarDialeg(convBosc, mostrarMostrador);
                     break;
                 case FaseJoc.CiutatNit:
                     levelManager.canviarFons(3);
@@ -171,7 +211,7 @@ namespace UnDiaAlBosc
             canvaMostrador.SetActive(true);
             // dialegManager.SetPersonatge(personatgeRamon); igual dsps fa falta
             dialegManager.canviarReferenciesDialeg(canvaPersonatge1, canvaPersonatge2);
-            levelManager.nouNivell(0);
+            levelManager.Tutorial();
         }
     }
 }

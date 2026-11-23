@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a57baa6c391af043ab0c29cf7b926be, type: 3}
   m_Name: "Ram\xF3n"
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.DialogoPersonaje
-  nomPersonatge: "Ram\xF3n"
-  imatgePersonatge: {fileID: 21300000, guid: 16a902fe9c138a2418ebfe2ed8940023, type: 3}
+  nomPersonatge: Ramon
+  imatgePersonatge: {fileID: 21300000, guid: 47e022434372c944aa133e07843dc0ea, type: 3}
   costat: 1

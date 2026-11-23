@@ -20,6 +20,8 @@ namespace UnDiaAlBosc
         [SerializeField] private TextMeshProUGUI nomPersonatge1;
         [SerializeField] private TextMeshProUGUI nomPersonatge2;
         [SerializeField] private TextMeshProUGUI textDialeg;
+        
+        private string nomJugador;
 
         private Queue<DialogoTurno> tornDialegCua;
 
@@ -28,6 +30,11 @@ namespace UnDiaAlBosc
         private void Awake()
         {
             OcultarDialeg();
+        }
+
+        public void SetNombreJugador(string nouNom)
+        {
+            nomJugador = nouNom.Trim();
         }
 
         public void canviarReferenciesDialeg(GameObject canvaPersonatge1, GameObject canvaPersonatge2)
@@ -58,12 +65,23 @@ namespace UnDiaAlBosc
                 DialogoTurno tornDialeg = tornDialegCua.Dequeue();
                 LimpiarDialeg();
                 SetPersonatge(tornDialeg.Personatge);
-                textDialeg.text = tornDialeg.LiniaDialeg;
+                textDialeg.text = FormatearTexto(tornDialeg.LiniaDialeg);
                 yield return new WaitUntil(() => Input.GetKeyDown(KeyCode.Space));
                 yield return null;
             }
             OcultarDialeg();
             alFinalitzar?.Invoke();
+        }
+
+        private string FormatearTexto(string textoOriginal)
+        {
+            if (string.IsNullOrEmpty(textoOriginal)) return string.Empty;
+
+            string textoFormateado = textoOriginal;
+
+            textoFormateado = textoFormateado.Replace("{input name}", nomJugador);
+
+            return textoFormateado;
         }
 
         public void SetPersonatge(DialogoPersonaje personatge)
