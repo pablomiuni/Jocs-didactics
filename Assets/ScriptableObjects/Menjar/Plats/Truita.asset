@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eef601fc7fd5e514fb2953dfcf485f9f, type: 3}
   m_Name: Truita
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.PlatSO
-  desbloquejat: 0
-  imatge: {fileID: -6994531601981388905, guid: 78eb0de2e15bb8d408ff777289d67a5a, type: 3}
+  desbloquejatPerDefecte: 0
+  imatge: {fileID: -9109449529776208936, guid: 9fe7ef2d6906fdd45a5a900d701c8417, type: 3}
   descripcio: Espanya
   ingredients:
   - {fileID: 11400000, guid: b5c65480a5c9af64fac6ad9f8cc2893d, type: 2}

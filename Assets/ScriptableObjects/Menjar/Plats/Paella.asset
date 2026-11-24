@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eef601fc7fd5e514fb2953dfcf485f9f, type: 3}
   m_Name: Paella
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.PlatSO
-  desbloquejat: 0
+  desbloquejatPerDefecte: 0
   imatge: {fileID: -4795456792837125864, guid: 70a9a601ce400ce40a759e7b9a032f4f, type: 3}
-  descripcio: "Val\xE8ncia"
+  descripcio: "Un plat tradicional de la Comunitat Valenciana. Es pot fer amb diversos ingredients, per\xF2 el ingredient principal sempre \xE9s l'arr\xF2s."
   ingredients:
   - {fileID: 11400000, guid: 651ec3e0823e4334997b1af6eaa7f332, type: 2}
   - {fileID: 11400000, guid: b9ceed3825f160841bbdaf1b4761b4ba, type: 2}
-  - {fileID: 11400000, guid: ace405ff89ac2d44ea1791120807517d, type: 2}
+  - {fileID: 11400000, guid: 0d431d5b37a67fa4d97941e17669748d, type: 2}

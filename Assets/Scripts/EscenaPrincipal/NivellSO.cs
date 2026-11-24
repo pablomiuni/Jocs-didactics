@@ -11,14 +11,16 @@ namespace UnDiaAlBosc
         [SerializeField] private ConversacionSO valoracioP;
         [SerializeField] private DialogoPersonaje client;
         [SerializeField] private PlatSO plat;
-        [SerializeField] private IngredientSO[] ingredientsObtinguts;
+        [SerializeField] private IngredientSO[] ingredientsObtingutsPreEntrega;
+        [SerializeField] private IngredientSO[] ingredientsObtingutsPostEntrega;
 
         public ConversacionSO convDemanda => demanda;
         public ConversacionSO convValoracioNegativa => valoracioN;
         public ConversacionSO convValoracioPositiva => valoracioP;
         public DialogoPersonaje clientNivell => client;
         public PlatSO platDemanat => plat;
-        public IngredientSO[] ingredientsObtesos => ingredientsObtinguts;
+        public IngredientSO[] ingredientsObtesosPreEntrega => ingredientsObtingutsPreEntrega;
+        public IngredientSO[] ingredientsObtesosPostEntrega => ingredientsObtingutsPostEntrega;
 
         
         //se pot posar ací les condicions de plat específiques de cada animal

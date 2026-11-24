@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36066d046daab0144b3c9e5c5cf0a8d9, type: 3}
+  m_Name: Nivell_6
+  m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.NivellSO
+  demanda: {fileID: 11400000, guid: 18fdc28e1057fb544abdb99e12cd4354, type: 2}
+  valoracioN: {fileID: 11400000, guid: 0b906c645e3a13541952fb5ff06f7101, type: 2}
+  valoracioP: {fileID: 11400000, guid: d41f7b7ef1de67e42bb1c2833d7a495e, type: 2}
+  client: {fileID: 11400000, guid: bffef7f6c59986e43a6dbe4e007a34be, type: 2}
+  plat: {fileID: 11400000, guid: a397a749bc182d84092a60c9e06dab0b, type: 2}
+  ingredientsObtingutsPreEntrega:
+  - {fileID: 11400000, guid: 2fcdb0d61488b244aa2aacdb39f1c607, type: 2}
+  ingredientsObtingutsPostEntrega: []

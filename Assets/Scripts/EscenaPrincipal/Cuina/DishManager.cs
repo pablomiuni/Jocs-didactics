@@ -89,6 +89,7 @@ namespace UnDiaAlBosc
 
             if (platFinal != null)
             {
+                platFinal.GetComponent<Image>().sprite = nivellActual.platDemanat.Imatge;
                 platFinal.SetActive(true);
             }
 

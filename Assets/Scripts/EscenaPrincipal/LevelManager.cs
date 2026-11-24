@@ -153,6 +153,11 @@ namespace UnDiaAlBosc
                 botoCanviPantalla.gameObject.SetActive(true);
             }
 
+            if (nivellActual.ingredientsObtesosPreEntrega.Length > 0)
+            {
+                StartCoroutine(ObtindreIngredients(true));
+            }
+
             if (!nivellActual.platDemanat.Desbloquejat)
             {
                 receptesManager.DesbloquejarPlat(nivellActual.platDemanat);
@@ -228,7 +233,7 @@ namespace UnDiaAlBosc
         private IEnumerator FaseFinalitzacioSequence()
         {
             yield return StartCoroutine(AnimacioValoracio());
-            yield return StartCoroutine(ObtindreIngredients());
+            yield return StartCoroutine(ObtindreIngredients(false));
             animationManager.marxarClient();
             yield return new WaitForSeconds(5f);
             animationManager.FlipImatgeClient();
@@ -236,12 +241,22 @@ namespace UnDiaAlBosc
             nouNivell(indexNivellActual);
         }
 
-        private IEnumerator ObtindreIngredients()
+        private IEnumerator ObtindreIngredients(bool preEntrega)
         {
-            foreach (IngredientSO i in nivellActual.ingredientsObtesos)
+            if (preEntrega)
             {
-                yield return StartCoroutine(DesbloquetjarIngredient(i));
+                foreach (IngredientSO i in nivellActual.ingredientsObtesosPreEntrega)
+                {
+                    yield return StartCoroutine(DesbloquetjarIngredient(i));
+                }
+            } else {
+                foreach (IngredientSO i in nivellActual.ingredientsObtesosPostEntrega)
+                {
+                    yield return StartCoroutine(DesbloquetjarIngredient(i));
+                }
             }
+            
+            yield return null;
         }
 
         private IEnumerator DesbloquetjarIngredient(IngredientSO nouIngredient)

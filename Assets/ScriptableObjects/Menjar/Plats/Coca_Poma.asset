@@ -10,12 +10,12 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: eef601fc7fd5e514fb2953dfcf485f9f, type: 3}
-  m_Name: Spaguettis
+  m_Name: Coca_Poma
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.PlatSO
   desbloquejatPerDefecte: 0
-  imatge: {fileID: -6994531601981388905, guid: 78eb0de2e15bb8d408ff777289d67a5a, type: 3}
+  imatge: {fileID: 6509686192666523362, guid: 0226a2bf87cd5e9499bae7c418bb5299, type: 3}
   descripcio: "Un delici\xF3s plat equilibrat i sencill de fer. Es fa amb carn, pasta i tomaca."
   ingredients:
-  - {fileID: 11400000, guid: 651ec3e0823e4334997b1af6eaa7f332, type: 2}
-  - {fileID: 11400000, guid: 624a72680fe28c64b9365e4388a3ca06, type: 2}
-  - {fileID: 11400000, guid: ace405ff89ac2d44ea1791120807517d, type: 2}
+  - {fileID: 11400000, guid: b5c65480a5c9af64fac6ad9f8cc2893d, type: 2}
+  - {fileID: 11400000, guid: f9a526e92ab2e0745be1f9617d98208c, type: 2}
+  - {fileID: 11400000, guid: c781bb702ebccbf45b32d080307e180c, type: 2}

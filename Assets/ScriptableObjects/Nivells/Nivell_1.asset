@@ -17,6 +17,8 @@ MonoBehaviour:
   valoracioP: {fileID: 11400000, guid: d41f7b7ef1de67e42bb1c2833d7a495e, type: 2}
   client: {fileID: 11400000, guid: bffef7f6c59986e43a6dbe4e007a34be, type: 2}
   plat: {fileID: 11400000, guid: f20096256b2b0124fb91a8b4ebae9c8d, type: 2}
-  ingredientsObtinguts:
+  ingredientsObtingutsPreEntrega:
+  - {fileID: 11400000, guid: b9ceed3825f160841bbdaf1b4761b4ba, type: 2}
+  - {fileID: 11400000, guid: 0d431d5b37a67fa4d97941e17669748d, type: 2}
+  ingredientsObtingutsPostEntrega:
   - {fileID: 11400000, guid: b5c65480a5c9af64fac6ad9f8cc2893d, type: 2}
-  - {fileID: 11400000, guid: 71b5a9b6db9f702419e75b1090333bdc, type: 2}

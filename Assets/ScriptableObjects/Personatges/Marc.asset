@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Marc
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.DialogoPersonaje
   nomPersonatge: Marc
-  imatgePersonatge: {fileID: 21300000, guid: 945089d356355d343b218a86ce0f6811, type: 3}
-  costat: 1
+  imatgePersonatge: {fileID: 21300000, guid: cd5408ed6c429984b99404834cda5398, type: 3}
+  costat: 0
