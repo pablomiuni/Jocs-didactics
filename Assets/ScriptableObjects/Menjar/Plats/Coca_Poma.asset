@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.PlatSO
   desbloquejatPerDefecte: 0
   imatge: {fileID: 6509686192666523362, guid: 0226a2bf87cd5e9499bae7c418bb5299, type: 3}
+  nom: Coca de poma
   descripcio: "Un delici\xF3s plat equilibrat i sencill de fer. Es fa amb carn, pasta i tomaca."
   ingredients:
   - {fileID: 11400000, guid: b5c65480a5c9af64fac6ad9f8cc2893d, type: 2}

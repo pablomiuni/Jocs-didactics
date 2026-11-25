@@ -14,5 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
   desbloquejatPerDefecte: 0
   imatge: {fileID: 21300000, guid: 8905841c67f8de2439410a6af0892e6e, type: 3}
+  nom: Pataca
   descripcio: "Ve del terra. En Fran\xE7a li diuen pomes del terra."
   grupAlimentari: 1
+  platsPertanyen:
+  - {fileID: 11400000, guid: 6a84b017c72353a4495f723772298107, type: 2}
+  - {fileID: 11400000, guid: 523036ffb60cbf04a88d94e23e5f47bd, type: 2}

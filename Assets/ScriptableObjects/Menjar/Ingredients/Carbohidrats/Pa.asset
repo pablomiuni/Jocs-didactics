@@ -14,5 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
   desbloquejatPerDefecte: 1
   imatge: {fileID: 21300000, guid: 8905841c67f8de2439410a6af0892e6e, type: 3}
+  nom: Pa
   descripcio: Compra'l a la panaderia
   grupAlimentari: 1
+  platsPertanyen:
+  - {fileID: 11400000, guid: 843e5e3920f04e547a6f64d7893c6f32, type: 2}

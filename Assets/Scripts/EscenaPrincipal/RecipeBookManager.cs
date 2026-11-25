@@ -7,43 +7,57 @@ namespace UnDiaAlBosc
 {
     public class RecipeBookManager : MonoBehaviour
     {
-        [Header("Manager d'animacions")]
+        [Header("Managers")]
+        [SerializeField] private GameManager gameManager;
         [SerializeField] private AnimationManager animationManager;
 
-        [Header("Info Receptes")]
-        [SerializeField] public List<PlatSO> receptesObtingudes = new List<PlatSO>();
+        [Header("Canvas Core")]
+        [SerializeField] private GameObject pagEsquerraPpal;
+        [SerializeField] private GameObject pagDretaPpal;
+        [SerializeField] private GameObject pagEsquerraDetall;
+        [SerializeField] private GameObject pagDretaDetall;
 
-        [Header("Canvas Pàgina Esquerra")]
-        [SerializeField] private Transform contenidorPlats; // El objeto con el Grid Layout Group
+        [Header("Configuració Prefab Plats")]
+        [SerializeField] private Transform contenidorPlatsPpal; // El objeto con el Grid Layout Group
+        [SerializeField] private Transform contenidorPlatsDetall; // El objeto con el Grid Layout Group
         [SerializeField] private GameObject botoPlatPrefab; // El prefab de 1 botón de plato
 
-        [Header("Canvas Info Plat")]
-        [SerializeField] private GameObject canvaPagPlat;
-        [SerializeField] private Image imatgePlat;
-        [SerializeField] private TextMeshProUGUI descripcioPlat;
-        [SerializeField] private Image[] ingredientsPlat;
+        [Header("Configuració Prefab Ingredients")]
+        [SerializeField] private Transform contenidorIngredientsPpal;
+        [SerializeField] private Transform contenidorIngredientsDetall;
+        [SerializeField] private GameObject botoIngredientPrefab;
 
-        [Header("Canvas Info Ingredient")]
-        [SerializeField] private GameObject canvaPagIngredient;
-        [SerializeField] private Image imatgeIngredient;
-        [SerializeField] private TextMeshProUGUI descripcioIngredient;
+        [Header("Canvas Detall")]
+        [SerializeField] private TextMeshProUGUI titolSegonaPag;
+        [SerializeField] private Image imatge;
+        [SerializeField] private TextMeshProUGUI nom;
+        [SerializeField] private TextMeshProUGUI descripcio;
+        
+        [Header("Colors per Grup Alimentari")]
+        [SerializeField] private Color colorProteics = Color.red;    // Rojo por defecto
+        [SerializeField] private Color colorCarbohidrats = Color.yellow; // Amarillo por defecto
+        [SerializeField] private Color colorFruitesVerdures = Color.green;  // Verde por defecto
 
-        private PlatSO platActual;
+        private bool enVistaDetallada;
+
+        void Start()
+        {
+            enVistaDetallada = false;
+        }
 
         public void DesbloquejarPlat(PlatSO platNou)
         {
             if (platNou.Desbloquejat) return;
 
             platNou.Desbloquejat = true;
-            receptesObtingudes.Add(platNou);
             
-            CrearBotoEnReceptari(platNou);
+            CrearBotoPlatEnReceptari(platNou, contenidorPlatsPpal);
         }
 
-        private void CrearBotoEnReceptari(PlatSO plat)
+        private void CrearBotoPlatEnReceptari(PlatSO plat, Transform contenidor)
         {
             // 1. Creamos el objeto padre (el fondo oscuro) dentro del Grid Layout Group
-            GameObject nouBoto = Instantiate(botoPlatPrefab, contenidorPlats);
+            GameObject nouBoto = Instantiate(botoPlatPrefab, contenidor);
 
             // 2. Buscamos el componente Button en el hijo
             Button botoFill = nouBoto.GetComponentInChildren<Button>();
@@ -55,35 +69,120 @@ namespace UnDiaAlBosc
             botoFill.onClick.AddListener(() => MostrarPlat(plat));
         }
 
-        public void MostrarPlat(PlatSO plat)
+        public void DesbloquetjarIngredient(IngredientSO ingredientNou)
         {
-            platActual = plat;
-
-            imatgePlat.sprite = plat.Imatge;
-            descripcioPlat.text = plat.Descripcio;
-
-            if (ingredientsPlat.Length == plat.Ingredients.Length)
-            {
-                for (int i = 0; i < ingredientsPlat.Length; i++)
-                {
-                    ingredientsPlat[i].sprite = plat.Ingredients[i].Imatge;
-                }
-            }
-
-            canvaPagPlat.SetActive(true);
-            canvaPagIngredient.SetActive(false);
+            if (ingredientNou.Desbloquejat) return;
+            
+            CrearBotoIngredientEnReceptari(ingredientNou, contenidorIngredientsPpal);
         }
 
-        public void MostrarIngredients(int numIngredient)
+        private void CrearBotoIngredientEnReceptari(IngredientSO ingredient, Transform contenidor)
         {
-            if (platActual != null)
+            // 1. Creamos el objeto padre dentro del Grid Layout Group
+            GameObject nouBoto = Instantiate(botoIngredientPrefab, contenidor);
+
+            // 3. PRIMER HIJO (Índice 0): Cambiar el sprite de la imagen
+            Transform primerFill = nouBoto.transform.GetChild(0);
+
+            Button botoFill = primerFill.GetComponentInChildren<Button>();
+            botoFill.onClick.AddListener(() => MostrarIngredient(ingredient));
+
+            Image imatgeIngredient = primerFill.GetComponent<Image>();
+            if (imatgeIngredient != null)
             {
-                imatgeIngredient.sprite = platActual.Ingredients[numIngredient].Imatge;
-                descripcioIngredient.text = platActual.Ingredients[numIngredient].Descripcio;
+                imatgeIngredient.sprite = ingredient.Imatge;
             }
 
-            canvaPagPlat.SetActive(false);
-            canvaPagIngredient.SetActive(true);
+            // 4. SEGUNDO HIJO (Índice 1): Cambiar el texto y su color
+            Transform segonFill = nouBoto.transform.GetChild(1);
+            
+            // Nota: Si usas el Text legacy de Unity en vez de TextMeshPro, cambia "TextMeshProUGUI" por "Text"
+            TextMeshProUGUI textIngredient = segonFill.GetComponent<TextMeshProUGUI>(); 
+            
+            if (textIngredient != null)
+            {
+                textIngredient.text = ingredient.Nom;
+
+                // Asignamos el color según el grupo alimentario (ajusta el nombre de la variable del SO)
+                switch ((int)ingredient.GrupAlimentari) 
+                {
+                    case 0:
+                        textIngredient.color = colorProteics;
+                        break;
+                    case 1:
+                        textIngredient.color = colorCarbohidrats;
+                        break;
+                    case 2:
+                        textIngredient.color = colorFruitesVerdures;
+                        break;
+                    default:
+                        textIngredient.color = Color.white; // Color de seguridad por si hay otro valor
+                        break;
+                }
+            }
+        }
+
+        public void MostrarPlat(PlatSO plat)
+        {
+            enVistaDetallada = true;
+
+            imatge.sprite = plat.Imatge;
+            nom.text = plat.Nom;
+            descripcio.text = plat.Descripcio;
+
+            titolSegonaPag.text = "Ingredients";
+
+            NetejarContenidor(contenidorIngredientsDetall);
+            foreach(IngredientSO i in plat.Ingredients)
+            {
+                CrearBotoIngredientEnReceptari(i, contenidorIngredientsDetall);
+            }
+
+            CanviarVistaReceptari(enVistaDetallada);
+        }
+
+        public void MostrarIngredient(IngredientSO ingredient)
+        {
+            enVistaDetallada = true;
+
+            imatge.sprite = ingredient.Imatge;
+            nom.text = ingredient.Nom;
+            descripcio.text = ingredient.Descripcio;
+
+            titolSegonaPag.text = "Receptes";
+
+            NetejarContenidor(contenidorPlatsDetall);
+            foreach(PlatSO p in ingredient.PlatsPertanyen)
+            {
+                if (p.Desbloquejat)
+                    CrearBotoPlatEnReceptari(p, contenidorPlatsDetall);
+            }
+
+            CanviarVistaReceptari(enVistaDetallada);
+        }
+
+        private void NetejarContenidor(Transform contenidor)
+        {
+            foreach (Transform fill in contenidor)
+                Destroy(fill.gameObject);
+        }
+
+        public void BotoTornar()
+        {
+            if (enVistaDetallada)
+            {
+                enVistaDetallada = false;
+                CanviarVistaReceptari(enVistaDetallada);
+            }
+            else gameManager.activarReceptari(false);
+        }
+
+        private void CanviarVistaReceptari(bool anarAVistaDetallada)
+        {
+            pagEsquerraPpal.SetActive(!anarAVistaDetallada);
+            pagDretaPpal.SetActive(!anarAVistaDetallada);
+            pagEsquerraDetall.SetActive(anarAVistaDetallada);
+            pagDretaDetall.SetActive(anarAVistaDetallada);
         }
     }
 }

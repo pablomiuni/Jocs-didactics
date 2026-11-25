@@ -8,6 +8,7 @@ namespace UnDiaAlBosc
         [Header("Paràmetres Plat")]
         [SerializeField] private bool desbloquejatPerDefecte;
         [SerializeField] private Sprite imatge;
+        [SerializeField] private string nom;
         [SerializeField] private string descripcio;
         [SerializeField] private IngredientSO[] ingredients;
 
@@ -19,6 +20,7 @@ namespace UnDiaAlBosc
             set => desbloquejatActual = value; 
         }
         public Sprite Imatge => imatge;
+        public string Nom => nom;
         public string Descripcio => descripcio;
         public IngredientSO[] Ingredients => ingredients;
 

@@ -19,5 +19,5 @@ MonoBehaviour:
   plat: {fileID: 11400000, guid: 8fec42428d7bbaf4eb2776322e2a60a9, type: 2}
   ingredientsObtingutsPreEntrega:
   - {fileID: 11400000, guid: c781bb702ebccbf45b32d080307e180c, type: 2}
-  ingredientsObtingutsPostEntrega:
-  - {fileID: 11400000, guid: dae8e57e9ddd56b4abd67da6a1db3565, type: 2}
+  - {fileID: 11400000, guid: 1983290dfb3f93c4b850ee441fe5a4c8, type: 2}
+  ingredientsObtingutsPostEntrega: []

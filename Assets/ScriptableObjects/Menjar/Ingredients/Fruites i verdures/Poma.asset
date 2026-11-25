@@ -14,5 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
   desbloquejatPerDefecte: 0
   imatge: {fileID: 21300000, guid: e6720063d5ecba248823aa8ad4df43d1, type: 3}
+  nom: Poma
   descripcio: "B\xE0sica"
   grupAlimentari: 2
+  platsPertanyen:
+  - {fileID: 11400000, guid: 8fec42428d7bbaf4eb2776322e2a60a9, type: 2}

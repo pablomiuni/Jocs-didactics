@@ -247,11 +247,13 @@ namespace UnDiaAlBosc
             {
                 foreach (IngredientSO i in nivellActual.ingredientsObtesosPreEntrega)
                 {
+                    receptesManager.DesbloquetjarIngredient(i);
                     yield return StartCoroutine(DesbloquetjarIngredient(i));
                 }
             } else {
                 foreach (IngredientSO i in nivellActual.ingredientsObtesosPostEntrega)
                 {
+                    receptesManager.DesbloquetjarIngredient(i);
                     yield return StartCoroutine(DesbloquetjarIngredient(i));
                 }
             }

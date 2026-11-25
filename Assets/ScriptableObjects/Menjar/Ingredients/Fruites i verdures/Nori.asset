@@ -12,7 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bf3dcfe4ca73eb14197011738194ce55, type: 3}
   m_Name: Nori
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
-  desbloquejatPerDefecte: 1
+  desbloquejatPerDefecte: 0
   imatge: {fileID: 21300000, guid: aa1fc6c657328794d813742b8a4bb766, type: 3}
+  nom: Nori
   descripcio: "\xC9s una alga"
   grupAlimentari: 2
+  platsPertanyen:
+  - {fileID: 11400000, guid: a397a749bc182d84092a60c9e06dab0b, type: 2}

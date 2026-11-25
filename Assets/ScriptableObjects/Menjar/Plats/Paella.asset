@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.PlatSO
   desbloquejatPerDefecte: 0
   imatge: {fileID: -4795456792837125864, guid: 70a9a601ce400ce40a759e7b9a032f4f, type: 3}
+  nom: Paella
   descripcio: "Un plat tradicional de la Comunitat Valenciana. Es pot fer amb diversos ingredients, per\xF2 el ingredient principal sempre \xE9s l'arr\xF2s."
   ingredients:
   - {fileID: 11400000, guid: 651ec3e0823e4334997b1af6eaa7f332, type: 2}

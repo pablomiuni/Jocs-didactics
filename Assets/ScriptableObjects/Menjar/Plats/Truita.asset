@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.PlatSO
   desbloquejatPerDefecte: 0
   imatge: {fileID: -9109449529776208936, guid: 9fe7ef2d6906fdd45a5a900d701c8417, type: 3}
+  nom: Truita
   descripcio: Espanya
   ingredients:
   - {fileID: 11400000, guid: b5c65480a5c9af64fac6ad9f8cc2893d, type: 2}

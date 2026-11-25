@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.PlatSO
   desbloquejatPerDefecte: 1
   imatge: {fileID: 3698441596249178333, guid: efe238c22cf629e4cafed06209dccb8f, type: 3}
+  nom: "Entrep\xE0 de llonganisses"
   descripcio: Un bon plat de llonganisses protiques amb tomaca fregida entre dos pans
   ingredients:
   - {fileID: 11400000, guid: 9d2b4433f94e9584a95d6333a4d185e1, type: 2}

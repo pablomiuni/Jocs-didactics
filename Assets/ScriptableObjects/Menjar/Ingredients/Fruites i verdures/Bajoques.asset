@@ -14,5 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
   desbloquejatPerDefecte: 0
   imatge: {fileID: 21300000, guid: 8626242b3e6eaa6429e042ede992c7a5, type: 3}
+  nom: Bajoques
   descripcio: Se fan amb pataques
   grupAlimentari: 2
+  platsPertanyen:
+  - {fileID: 11400000, guid: f20096256b2b0124fb91a8b4ebae9c8d, type: 2}

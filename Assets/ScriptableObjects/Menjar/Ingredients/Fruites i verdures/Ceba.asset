@@ -14,5 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
   desbloquejatPerDefecte: 0
   imatge: {fileID: 21300000, guid: cd46d1f8dcbf6f848a38ee1e8053a657, type: 3}
+  nom: Ceba
   descripcio: No m'agrada que asco.
   grupAlimentari: 2
+  platsPertanyen:
+  - {fileID: 11400000, guid: 1ab440798e5303f429b0beff28298aba, type: 2}
+  - {fileID: 11400000, guid: 6a84b017c72353a4495f723772298107, type: 2}

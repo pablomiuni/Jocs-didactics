@@ -10,8 +10,12 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bf3dcfe4ca73eb14197011738194ce55, type: 3}
-  m_Name: Bolets
+  m_Name: Farina
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
-  desbloquejat: 0
-  imatge: {fileID: 21300000, guid: e814cc956009ab346ad892f8ce46495c, type: 3}
-  descripcio: Se troben a la tardor
+  desbloquejatPerDefecte: 0
+  imatge: {fileID: 21300000, guid: 862bd7f1b8ecc4c48998b108ea4134a8, type: 3}
+  nom: Farina
+  descripcio: Serveix per a fer masses per a pastissos.
+  grupAlimentari: 1
+  platsPertanyen:
+  - {fileID: 11400000, guid: 8fec42428d7bbaf4eb2776322e2a60a9, type: 2}
