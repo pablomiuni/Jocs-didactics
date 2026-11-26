@@ -35,6 +35,7 @@ namespace UnDiaAlBosc
         [SerializeField] private LevelManager levelManager;
         [SerializeField] private DialegManager dialegManager;
         [SerializeField] private AnimationManager animationManager;
+        [SerializeField] private TutorialManager tutorialManager;
 
         [Header("Cinemàtiques")]
         [SerializeField] private ConversacionSO convInicial;
@@ -125,6 +126,8 @@ namespace UnDiaAlBosc
 
                     // 2. Reactivem els botons en acabar (o només el contrari)
                     ActualitzarEstatBotons("taulell");
+
+                    if (tutorialManager.tutorialComençat) tutorialManager.ComençarSequenciaTutorial();
                 });
             }
             else if (desti == "mostrador")
@@ -171,6 +174,11 @@ namespace UnDiaAlBosc
             {
                 iconaReceptari.sprite = spriteReceptari;
                 novaReceptaVista = true;
+            }
+
+            if (tutorialManager.tutorialComençat)
+            {
+                tutorialManager.MostrarSeguentPas(); // Si no ha acabat, ho acaba
             }
 
             canvaReceptari.SetActive(activar);

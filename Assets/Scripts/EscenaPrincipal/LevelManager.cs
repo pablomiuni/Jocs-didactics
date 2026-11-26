@@ -22,6 +22,7 @@ namespace UnDiaAlBosc
         [SerializeField] private DishManager dishManager;
         [SerializeField] private DialegManager dialegManager;
         [SerializeField] private RecipeBookManager receptesManager;
+        [SerializeField] private TutorialManager tutorialManager;
 
         [Header("Botons de canvi de pantalla")]
         [SerializeField] private Button botoCanviPantalla;
@@ -105,7 +106,7 @@ namespace UnDiaAlBosc
             }
             dishManager.nivellActual = nivellActual;
 
-            //programació tutorial (se pot fer un script apart ns)
+            tutorialManager.ActivarPanelMostrador();
         }
 
         public void TutorialFinalitzat()
