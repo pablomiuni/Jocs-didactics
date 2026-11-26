@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 36066d046daab0144b3c9e5c5cf0a8d9, type: 3}
   m_Name: Nivell_6
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.NivellSO
-  demanda: {fileID: 11400000, guid: 18fdc28e1057fb544abdb99e12cd4354, type: 2}
-  valoracioN: {fileID: 11400000, guid: 0b906c645e3a13541952fb5ff06f7101, type: 2}
-  valoracioP: {fileID: 11400000, guid: d41f7b7ef1de67e42bb1c2833d7a495e, type: 2}
-  client: {fileID: 11400000, guid: bffef7f6c59986e43a6dbe4e007a34be, type: 2}
+  demanda: {fileID: 11400000, guid: c37b21a643bb981499420d46b8507df9, type: 2}
+  valoracioN: {fileID: 11400000, guid: 223eeb8edf2f62841b04bc60b975934f, type: 2}
+  valoracioP: {fileID: 11400000, guid: 8b2e16f65b378bb4fb6fa73f9a2aa06f, type: 2}
+  client: {fileID: 11400000, guid: b7be72f450179a44eac55c762f369735, type: 2}
   plat: {fileID: 11400000, guid: a397a749bc182d84092a60c9e06dab0b, type: 2}
   ingredientsObtingutsPreEntrega:
   - {fileID: 11400000, guid: 2fcdb0d61488b244aa2aacdb39f1c607, type: 2}
