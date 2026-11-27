@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Sushi
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.PlatSO
   desbloquejatPerDefecte: 0
-  imatge: {fileID: 4950050522181106302, guid: efbf2a632e86d25459b235902d80dabe, type: 3}
+  imatge: {fileID: -3990193172455995110, guid: 2a53075633c55d947bc2d583a48c1d47, type: 3}
   nom: Sushi
   descripcio: "Un delici\xF3s plat equilibrat i sencill de fer. Es fa amb carn, pasta i tomaca."
   ingredients:

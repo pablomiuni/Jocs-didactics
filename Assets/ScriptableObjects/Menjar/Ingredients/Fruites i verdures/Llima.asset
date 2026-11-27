@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Llima
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
   desbloquejatPerDefecte: 0
-  imatge: {fileID: 21300000, guid: 8626242b3e6eaa6429e042ede992c7a5, type: 3}
+  imatge: {fileID: -2007710930416294841, guid: 8f5c3e7c0ff992448b5671a472dbff3c, type: 3}
   nom: Llima
   descripcio: "Est\xE0 amarg."
   grupAlimentari: 2

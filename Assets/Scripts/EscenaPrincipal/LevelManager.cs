@@ -106,7 +106,7 @@ namespace UnDiaAlBosc
             }
             dishManager.nivellActual = nivellActual;
 
-            tutorialManager.ActivarPanelMostrador();
+            tutorialManager.ActivarPanelMostrador(true);
         }
 
         public void TutorialFinalitzat()

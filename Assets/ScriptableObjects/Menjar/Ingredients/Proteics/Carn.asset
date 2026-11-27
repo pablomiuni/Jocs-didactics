@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Carn
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
   desbloquejatPerDefecte: 1
-  imatge: {fileID: 21300000, guid: f2ea6aeccbc5676438eaa752df650cf7, type: 3}
+  imatge: {fileID: 4177072775317334242, guid: e017a20959a20bf4ea660cb1cedfec61, type: 3}
   nom: Carn
   descripcio: "Un tro\xE7 de carn que aporta molta prote\xEFna als plats per obtindre energia."
   grupAlimentari: 0

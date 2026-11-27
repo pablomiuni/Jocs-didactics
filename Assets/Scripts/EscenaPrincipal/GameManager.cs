@@ -127,7 +127,11 @@ namespace UnDiaAlBosc
                     // 2. Reactivem els botons en acabar (o només el contrari)
                     ActualitzarEstatBotons("taulell");
 
-                    if (tutorialManager.tutorialComençat) tutorialManager.ComençarSequenciaTutorial();
+                    if (tutorialManager.tutorialComençat)
+                    {
+                        tutorialManager.ComençarSequenciaTutorial();
+                        tutorialManager.ActivarPanelMostrador(false);
+                    }
                 });
             }
             else if (desti == "mostrador")

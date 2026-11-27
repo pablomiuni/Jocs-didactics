@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Peix_Forn
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.PlatSO
   desbloquejatPerDefecte: 0
-  imatge: {fileID: 7902889563540020156, guid: 7645c7e1d1cde9647bfc5f1883f938b7, type: 3}
+  imatge: {fileID: 5283934858841488953, guid: 0d5fcbbb5cb3c214c9b777ea1de371ae, type: 3}
   nom: Peix al forn
   descripcio: "Un delici\xF3s plat equilibrat i sencill de fer. Es fa amb carn, pasta i tomaca."
   ingredients:

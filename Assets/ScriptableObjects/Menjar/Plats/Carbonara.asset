@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Carbonara
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.PlatSO
   desbloquejatPerDefecte: 0
-  imatge: {fileID: 1710330193963734559, guid: 593d2791a1f3c3746acad64b5c47659a, type: 3}
+  imatge: {fileID: 7376267220825811353, guid: 118a7f8aea31ef14d83f01cb3d668469, type: 3}
   nom: Carbonara
   descripcio: "Un delici\xF3s plat equilibrat i sencill de fer. Es fa amb carn, pasta i tomaca."
   ingredients:

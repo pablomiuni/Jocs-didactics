@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Lleit
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
   desbloquejatPerDefecte: 0
-  imatge: {fileID: 21300000, guid: 85312e85c69a0134587d39f1c8012470, type: 3}
+  imatge: {fileID: 1368461449837188400, guid: 7011fef47dfc56f4d8c6b7d6ae32b9d7, type: 3}
   nom: Llet
   descripcio: "Qu\xE8 bo que est\xE0 pels matins!!!"
   grupAlimentari: 0

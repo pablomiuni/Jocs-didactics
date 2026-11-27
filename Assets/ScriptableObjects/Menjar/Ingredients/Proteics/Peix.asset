@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Peix
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
   desbloquejatPerDefecte: 0
-  imatge: {fileID: 21300000, guid: a275a874aae74d6458c9c0948ad56064, type: 3}
+  imatge: {fileID: 3935596471704567147, guid: 18d5ec24beb5ebd4aa72862287d6bdf7, type: 3}
   nom: Peix
   descripcio: "Puaj, qu\xE8 pudor!!!"
   grupAlimentari: 0

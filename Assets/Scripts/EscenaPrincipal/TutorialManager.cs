@@ -51,10 +51,10 @@ namespace UnDiaAlBosc
             }
         }
 
-        public void ActivarPanelMostrador()
+        public void ActivarPanelMostrador(bool activar)
         {
             tutorialComençat = true;
-            panelTutorialMostrador.SetActive(true);
+            panelTutorialMostrador.SetActive(activar);
         }
 
         public void ComençarSequenciaTutorial()
