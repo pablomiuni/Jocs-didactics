@@ -66,7 +66,7 @@ namespace UnDiaAlBosc
                 LimpiarDialeg();
                 SetPersonatge(tornDialeg.Personatge);
                 textDialeg.text = FormatearTexto(tornDialeg.LiniaDialeg);
-                yield return new WaitUntil(() => Input.GetKeyDown(KeyCode.Space));
+                yield return new WaitUntil(() => Input.GetKeyDown(KeyCode.Space) || Input.GetMouseButtonDown(0));
                 yield return null;
             }
             OcultarDialeg();
