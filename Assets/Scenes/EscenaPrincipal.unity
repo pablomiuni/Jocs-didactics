@@ -5115,6 +5115,51 @@ RectTransform:
   m_AnchoredPosition: {x: -309.07, y: 61.413}
   m_SizeDelta: {x: 653.21, y: 736.24}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &805894411
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 805894412}
+  - component: {fileID: 805894413}
+  m_Layer: 0
+  m_Name: SoundManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &805894412
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 805894411}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -1.99475, y: -0.94405997, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1894828329}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &805894413
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 805894411}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fc940138c22ef04690cffb693f3d1bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.SoundManager
+  slider: {fileID: 2004268202}
 --- !u!1 &833940745
 GameObject:
   m_ObjectHideFlags: 0
@@ -12597,6 +12642,7 @@ Transform:
   - {fileID: 450414422}
   - {fileID: 595715059}
   - {fileID: 322962924}
+  - {fileID: 805894412}
   - {fileID: 1793923699}
   - {fileID: 167714852}
   - {fileID: 951089152}
