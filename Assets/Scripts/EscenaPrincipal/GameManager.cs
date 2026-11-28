@@ -13,17 +13,27 @@ namespace UnDiaAlBosc
 
     public class GameManager : MonoBehaviour
     {
-        [Header("Canvas")]
+        [Header("Canvas Dialeg")]
         [SerializeField] private GameObject canvaNomJugador;
         [SerializeField] private GameObject canvaCinematiques;
         [SerializeField] private GameObject canvaPersonatge1;
         [SerializeField] private GameObject canvaPersonatge2;
+
+        [Header("Canvas Pantalles")]
         [SerializeField] private GameObject canvaMostrador;
         [SerializeField] private GameObject canvaTaulell;
+
+        [Header("Canvas Configuracio")]
         [SerializeField] private GameObject canvaConfiguracio;
+        [SerializeField] private GameObject canvaMenuConfiguracio;
+        [SerializeField] private GameObject canvaConfiguracioSo;
+
+        [Header("Canvas Configuracio")]
         [SerializeField] private GameObject canvaReceptari;
         [SerializeField] private Image iconaReceptari;
         [SerializeField] private Sprite spriteReceptari;
+
+        [Header("Canvas Botons Canvi Pantalla")]
         [SerializeField] private Button canviaMostradorTaulell;
         [SerializeField] private Button canviaTaulellMostrador;
 
@@ -113,7 +123,7 @@ namespace UnDiaAlBosc
                 canvaMostrador.SetActive(true);
                 canvaTaulell.SetActive(true);
 
-                animationManager.CanviarMostradorTaulell(true, () => 
+                animationManager.CanviarMostradorTaulell(true, () =>
                 {
                     // Quan acaba l'animació cap al taulell:
                     if (levelManager.mostrarNovaRecepta)
@@ -139,7 +149,7 @@ namespace UnDiaAlBosc
                 canvaMostrador.SetActive(true);
                 canvaTaulell.SetActive(true);
 
-                animationManager.CanviarMostradorTaulell(false, () => 
+                animationManager.CanviarMostradorTaulell(false, () =>
                 {
                     canvaTaulell.SetActive(false);
 
@@ -165,10 +175,27 @@ namespace UnDiaAlBosc
             }
         }
 
+        // FUNCIONS DE LA CONFIGURACIÓ
+
         public void activarMenuConfiguracio(bool activar)
         {
             canvaConfiguracio.SetActive(activar);
         }
+
+        public void ActivarTutorial()
+        {
+            tutorialManager.tutorialComençat = true;
+            tutorialManager.ComençarSequenciaTutorial();
+            activarMenuConfiguracio(false);
+        }
+
+        public void ActivarConfiguracioSo(bool activar)
+        {
+            canvaMenuConfiguracio.SetActive(!activar);
+            canvaConfiguracioSo.SetActive(activar);
+        }
+
+        // FUNCIONS DE RECEPTARI
 
         public void activarReceptari(bool activar)
         {
