@@ -13,7 +13,9 @@ MonoBehaviour:
   m_Name: "Nivell1_valoraci\xF3Negativa"
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
   tornDialegLlista:
-  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: "Ac\xED tens Fina"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: bffef7f6c59986e43a6dbe4e007a34be, type: 2}
-    liniaDialeg: Malo coooo, dona'm un altre
+    liniaDialeg: "Aix\xF2 no \xE9s el que he demanat\u2026\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: bffef7f6c59986e43a6dbe4e007a34be, type: 2}
+    liniaDialeg: "Haurem de repassar els noms dels ingredients la pr\xF2xima classe.\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: bffef7f6c59986e43a6dbe4e007a34be, type: 2}
+    liniaDialeg: "Vinga, torna a repetir el plat! \r\n"

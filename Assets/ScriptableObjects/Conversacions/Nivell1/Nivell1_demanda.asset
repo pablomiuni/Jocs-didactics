@@ -13,7 +13,35 @@ MonoBehaviour:
   m_Name: Nivell1_demanda
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
   tornDialegLlista:
-  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: Hola profe
   - <Personatge>k__BackingField: {fileID: 11400000, guid: bffef7f6c59986e43a6dbe4e007a34be, type: 2}
-    liniaDialeg: Hola cooooooo
+    liniaDialeg: Bon dia xiquets meus, co-co-com esteu?
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
+    liniaDialeg: 'Holaa Finaa!!
+
+'
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "Molt b\xE9 mestra."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: bffef7f6c59986e43a6dbe4e007a34be, type: 2}
+    liniaDialeg: "Qu\xE8 esteu fent ac\xED? Qu\xE8 \xE9s tot a\xE7\xF2?\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "Doncs sempre que juguem ac\xED, veiem passar a molta gent.\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
+    liniaDialeg: "Per\xF2 sempre semblen cansats i sense energia. Aleshores, vam pensar-\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: "Vam pensar que s'animarien amb un bon plat equilibrat i delici\xF3s!!\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: bffef7f6c59986e43a6dbe4e007a34be, type: 2}
+    liniaDialeg: "Q-q-qu\xE8 gran idea!!\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: bffef7f6c59986e43a6dbe4e007a34be, type: 2}
+    liniaDialeg: "De fet, tinc molta fam. \r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "Qu\xE9 t'abellix menjar? "
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: bffef7f6c59986e43a6dbe4e007a34be, type: 2}
+    liniaDialeg: 'Tinc gana d''una bona paella. '
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "Bona elecci\xF3, per\xF2 no tenim arr\xF2s. "
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: bffef7f6c59986e43a6dbe4e007a34be, type: 2}
+    liniaDialeg: "No patiu, he anat a co-co-comprar, i em sobra un sac d'arr\xF2s!! "
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: "Perfecte, perqu\xE8 tinc unes bajoques guardades que li donarien molt de sabor!! "
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "QUE B\xC9, QUE B\xC9!!! DONCS JA SAPS QU\xC8 TOCA {input name}, A CUINAR!!! "
