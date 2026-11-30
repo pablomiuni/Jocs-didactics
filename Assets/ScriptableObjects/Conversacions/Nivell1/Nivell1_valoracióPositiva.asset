@@ -20,6 +20,10 @@ MonoBehaviour:
   - <Personatge>k__BackingField: {fileID: 11400000, guid: bffef7f6c59986e43a6dbe4e007a34be, type: 2}
     liniaDialeg: "Els dir\xE9 a les cuineres del menjador que ja tenen uns nous ajudants ;)\r\n"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: bffef7f6c59986e43a6dbe4e007a34be, type: 2}
+    liniaDialeg: "En agra\xEFment per aquest plat, preneu estos {ous} del supermercat.\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: "Jijij Moltes gr\xE0cies Fina!\r\n\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: bffef7f6c59986e43a6dbe4e007a34be, type: 2}
     liniaDialeg: "Uiii que tard s'ha fet! Me n'he d'anar nois, passeu-vos-ho b\xE9!\r\n"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
     liniaDialeg: "Gr\xE0cies mestra! ADEU!!\r\n"

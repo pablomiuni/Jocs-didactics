@@ -82,29 +82,22 @@ namespace UnDiaAlBosc
                                              .Replace("{input name:upper}", nomJugador.ToUpper())
                                              .Replace("{input name:lower}", nomJugador.ToLower())
                                              .Replace("{input name:capitalize}", char.ToUpper(nomJugador[0]) + nomJugador.Substring(1).ToLower());
-            
-            textoFormateado = textoFormateado.Replace("[v]", "<color=#1EB019><b>")
-                                             .Replace("[/v]", "</b></color>")
-                                             .Replace("[r]", "<color=#BA2D1A><b>")
-                                             .Replace("[/r]", "</b></color>")
-                                             .Replace("[g]", "<color=#AB9B11><b>")
-                                             .Replace("[/g]", "</b></color>");
-
-            textoFormateado = textoFormateado.Replace("{icono_carn}", "<sprite name=\"carn\" tint=0>")
-                                             .Replace("{icono_pa}", "<sprite name=\"pa\" tint=0>")
-                                             .Replace("{icono_tomaca}", "<sprite name=\"tomaca\" tint=0>")
-                                             .Replace("{icono_arròs}", "<sprite name=\"arròs\" tint=0>")
-                                             .Replace("{icono_bajoca}", "<sprite name=\"bajoca\" tint=0>")
-                                             .Replace("{icono_ou}", "<sprite name=\"ou\" tint=0>")
-                                             .Replace("{icono_pasta}", "<sprite name=\"pasta\" tint=0>")
-                                             .Replace("{icono_ceba}", "<sprite name=\"ceba\" tint=0>")
-                                             .Replace("{icono_llet}", "<sprite name=\"llet\" tint=0>")
-                                             .Replace("{icono_farina}", "<sprite name=\"farina\" tint=0>")
-                                             .Replace("{icono_poma}", "<sprite name=\"poma\" tint=0>")
-                                             .Replace("{icono_creïlla}", "<sprite name=\"creïlla\" tint=0>")
-                                             .Replace("{icono_llima}", "<sprite name=\"llima\" tint=0>")
-                                             .Replace("{icono_peix}", "<sprite name=\"peix\" tint=0>")
-                                             .Replace("{icono_nori}", "<sprite name=\"nori\" tint=0>");
+        
+            textoFormateado = textoFormateado.Replace("{carn}","<color=#BA2D1A><b>carn</b></color><sprite name=\"carn\" tint=0>")
+                                             .Replace("{pa}", "<color=#AB9B11><b>pa</b></color><sprite name=\"pa\" tint=0>")
+                                             .Replace("{tomaca}", "<color=#1EB019><b>tomaques</b></color><sprite name=\"tomaca\" tint=0>")
+                                             .Replace("{arròs}", "<color=#AB9B11><b>arròs</b></color><sprite name=\"arròs\" tint=0>")
+                                             .Replace("{bajoques}", "<color=#1EB019><b>bajoques</b></color><sprite name=\"bajoca\" tint=0>")
+                                             .Replace("{ous}", "<color=#BA2D1A><b>ous</b></color><sprite name=\"ou\" tint=0>")
+                                             .Replace("{pasta}", "<color=#AB9B11><b>pasta</b></color><sprite name=\"pasta\" tint=0>")
+                                             .Replace("{cebes}", "<color=#1EB019><b>cebes</b></color><sprite name=\"ceba\" tint=0>")
+                                             .Replace("{llet}", "<color=#BA2D1A><b>llet</b></color><sprite name=\"llet\" tint=0>")
+                                             .Replace("{farina}", "<color=#AB9B11><b>farina</b></color><sprite name=\"farina\" tint=0>")
+                                             .Replace("{poma}", "<color=#1EB019><b>poma</b></color><sprite name=\"poma\" tint=0>")
+                                             .Replace("{creïlla}", "<color=#AB9B11><b>creïlla</b></color><sprite name=\"creïlla\" tint=0>")
+                                             .Replace("{llima}", "<color=#1EB019><b>llima</b></color><sprite name=\"llima\" tint=0>")
+                                             .Replace("{peix}", "<color=#BA2D1A><b>peix</b></color><sprite name=\"peix\" tint=0>")
+                                             .Replace("{nori}", "<color=#1EB019><b>nori</b></color><sprite name=\"nori\" tint=0>");
 
             return textoFormateado;
         }
