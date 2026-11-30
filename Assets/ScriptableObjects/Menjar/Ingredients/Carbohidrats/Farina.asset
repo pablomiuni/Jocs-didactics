@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Farina
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
   desbloquejatPerDefecte: 0
-  imatge: {fileID: 21300000, guid: 2626c115e33e60d49864315846028165, type: 3}
+  imatge: {fileID: -328817792, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: Farina
   descripcio: Serveix per a fer masses per a pastissos.
   grupAlimentari: 1

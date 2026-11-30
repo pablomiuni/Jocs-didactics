@@ -115,15 +115,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "Ilustracio\u0301n_sin_ti\u0301tulo-7 4_0"
+      name: coca_poma
       rect:
         serializedVersion: 2
         x: 717
-        y: 519
+        y: 463
         width: 345
-        height: 217
+        height: 337
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -140,7 +140,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 2d21f6be9e8339840b68d409a3458c87
     internalID: 0
     vertices: []
     indices: 
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "Ilustracio\u0301n_sin_ti\u0301tulo-7 4_0": -413745796122831992
+      coca_poma: -413745796122831992
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
   tornDialegLlista:
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: Hola profe
+    liniaDialeg: Hola profe <sprite=0>
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 6de7be02d879aeb41a4b1e567dc85259, type: 2}
     liniaDialeg: Hola cooooooo

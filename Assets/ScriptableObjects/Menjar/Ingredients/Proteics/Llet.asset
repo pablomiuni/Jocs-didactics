@@ -10,10 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bf3dcfe4ca73eb14197011738194ce55, type: 3}
-  m_Name: Lleit
+  m_Name: Llet
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
   desbloquejatPerDefecte: 0
-  imatge: {fileID: 1368461449837188400, guid: 7011fef47dfc56f4d8c6b7d6ae32b9d7, type: 3}
+  imatge: {fileID: 1715871072, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: Llet
   descripcio: "Qu\xE8 bo que est\xE0 pels matins!!!"
   grupAlimentari: 0

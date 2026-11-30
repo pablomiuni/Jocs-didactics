@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Pa
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
   desbloquejatPerDefecte: 1
-  imatge: {fileID: -6722253564923889162, guid: 63d6b2c39aba20d438ea823dd330e1f3, type: 3}
+  imatge: {fileID: -1721962946, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: Pa
   descripcio: Compra'l a la panaderia
   grupAlimentari: 1

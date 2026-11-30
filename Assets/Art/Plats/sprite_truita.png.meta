@@ -115,15 +115,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "Ilustracio\u0301n_sin_ti\u0301tulo-9 4_0"
+      name: truIta
       rect:
         serializedVersion: 2
-        x: 689
-        y: 751
-        width: 374
-        height: 207
+        x: 721
+        y: 711
+        width: 354
+        height: 314
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -140,7 +140,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: cb07f7d10629a9a46ac0b20df9bc6402
     internalID: 0
     vertices: []
     indices: 
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "Ilustracio\u0301n_sin_ti\u0301tulo-9 4_0": -3825659688741713969
+      truIta: -3825659688741713969
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

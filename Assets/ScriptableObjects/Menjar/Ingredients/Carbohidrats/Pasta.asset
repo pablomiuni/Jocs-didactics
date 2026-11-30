@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Pasta
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
   desbloquejatPerDefecte: 0
-  imatge: {fileID: 1126184242571905544, guid: 3fe7fcccc0eb5fa4399677bc71170218, type: 3}
+  imatge: {fileID: 1582173235, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: Pasta
   descripcio: "Fets amb blat, son una base per fer plats bon\xEDssims. Les peces estan dures, per\xF2 si les bulls amb aigua, es fan blanes i m\xE9s grans. Poden tenir varies formes."
   grupAlimentari: 1

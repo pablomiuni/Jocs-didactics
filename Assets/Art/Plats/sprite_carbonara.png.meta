@@ -115,15 +115,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "Ilustracio\u0301n_sin_ti\u0301tulo-10 4_0"
+      name: carbonara
       rect:
         serializedVersion: 2
-        x: 1160
-        y: 498
-        width: 287
-        height: 216
+        x: 1157
+        y: 468
+        width: 296
+        height: 275
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -140,7 +140,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 4bfe132c8c8256f4796af120c5511f64
     internalID: 0
     vertices: []
     indices: 
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "Ilustracio\u0301n_sin_ti\u0301tulo-10 4_0": 7376267220825811353
+      carbonara: 7376267220825811353
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

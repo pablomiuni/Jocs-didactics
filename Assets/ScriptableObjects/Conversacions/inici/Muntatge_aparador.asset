@@ -28,8 +28,8 @@ MonoBehaviour:
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
     liniaDialeg: 'TINC UNA IDEA!! '
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: "El meu plat favorit es l'entrep\xE0 de llonganisses que fa ma mare. "
+    liniaDialeg: "El meu plat favorit \xE9s l'entrep\xE0 de llonganisses que fa ma mare. "
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: "Ara que he pensat en ells m'ha entrat gana\u2026 "
+    liniaDialeg: "Ara que he pensat en ell m'ha entrat gana\u2026 "
   - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
     liniaDialeg: 'Perfecte!! Tenim els ingredients ideals per aquest plat. '

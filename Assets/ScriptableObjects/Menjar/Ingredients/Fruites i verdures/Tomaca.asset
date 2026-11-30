@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Tomaca
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
   desbloquejatPerDefecte: 1
-  imatge: {fileID: 4755501368384418833, guid: 389f5abe80ab4dd4d8464172f3e20607, type: 3}
+  imatge: {fileID: 849424504, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: Tomaca
   descripcio: "Molta gent es pensa que \xE9s una verdura, per\xF2 \xE9s una fruita. Es pot fer servir per amanides o per fer salses. T\xE9 vitamines A i C."
   grupAlimentari: 2

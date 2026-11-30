@@ -10,11 +10,11 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bf3dcfe4ca73eb14197011738194ce55, type: 3}
-  m_Name: Pataca
+  m_Name: "Cre\xEFlla"
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
-  desbloquejatPerDefecte: 0
-  imatge: {fileID: -4773284867566944892, guid: 8c11aeb39259dbb4c86efa7956988f1c, type: 3}
-  nom: Pataca
+  desbloquejatPerDefecte: 1
+  imatge: {fileID: 500468074, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
+  nom: "Cre\xEFlla"
   descripcio: "Ve del terra. En Fran\xE7a li diuen pomes del terra."
   grupAlimentari: 1
   platsPertanyen:

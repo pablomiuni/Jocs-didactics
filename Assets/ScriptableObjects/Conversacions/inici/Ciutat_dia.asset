@@ -14,26 +14,26 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
   tornDialegLlista:
   - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
-    liniaDialeg: "Bon dia Ramon, ja est\xE0s preparat per avui?"
+    liniaDialeg: "Bon dia Ramon, ja est\xE0s preparat per avui? "
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: "S\xED Marta! estic MOLT EMOCIONAT!! Encara no ha vingut {input name}?"
+    liniaDialeg: "S\xED Marta! Estic MOLT EMOCIONAT!! Encara no ha vingut {input name}?"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
     liniaDialeg: 'No, ja fa una estona que vos espere. '
   - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
     liniaDialeg: "Per cert, qu\xE8 t'han donat els teus pares?"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: M'han donat una barra de pa del dia, i a tu?
+    liniaDialeg: M'han donat una barra de {icono_pa} [g]pa[/g] del dia, i a tu?
   - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
-    liniaDialeg: "Qu\xE8 b\xE9! A mi m'han donat unes tom\xE0ques de l'hort."
+    liniaDialeg: "Que b\xE9! A mi m'han donat unes {icono_tomaca} [v]tomaques[/v] de l'hort."
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
     liniaDialeg: 'Ei! Mira qui ha arribat! Hola {input name}. '
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
     liniaDialeg: "Bon dia xics!! Perdoneu la tardan\xE7a. "
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
-    liniaDialeg: 'Havia d''anar a la carniceria dels meus pares per recollir alguns trossos de carn. '
+    liniaDialeg: 'Havia d''anar a la carnisseria dels meus pares per recollir alguns trossos de {icono_carn} [r]carn[/r]. '
   - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
-    liniaDialeg: 'No passa res. Ja tinc algunes receptes en ment que podem fer jiji. '
+    liniaDialeg: 'No passa res. Ja tinc algunes receptes al cap que podem fer jiji. '
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: "Ja sabem que t'agrada molt cuinar! Per qu\xE8 no ens les contes mentres marxem al bosc? "
+    liniaDialeg: "Sabem que t'agrada molt cuinar, Marta! Per qu\xE8 no ens les contes mentres marxem al bosc? "
   - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
     liniaDialeg: 'Siii vinga! Anem-hi!  '

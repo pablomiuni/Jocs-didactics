@@ -38,10 +38,10 @@ MonoBehaviour:
   - <Personatge>k__BackingField: {fileID: 11400000, guid: bffef7f6c59986e43a6dbe4e007a34be, type: 2}
     liniaDialeg: 'Tinc gana d''una bona paella. '
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: "Bona elecci\xF3, per\xF2 no tenim arr\xF2s. "
+    liniaDialeg: "Bona elecci\xF3, per\xF2 no tenim {icono_arr\xF2s} [g]arr\xF2s[/g]. "
   - <Personatge>k__BackingField: {fileID: 11400000, guid: bffef7f6c59986e43a6dbe4e007a34be, type: 2}
-    liniaDialeg: "No patiu, he anat a co-co-comprar, i em sobra un sac d'arr\xF2s!! "
+    liniaDialeg: "No patiu, he anat a co-co-comprar, i em sobra un sac d'[g]arr\xF2s[/g] {icono_arr\xF2s}!! "
   - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
-    liniaDialeg: "Perfecte, perqu\xE8 tinc unes bajoques guardades que li donarien molt de sabor!! "
+    liniaDialeg: "Perfecte, perqu\xE8 tinc unes {icono_bajoca} [v]bajoques[/v] guardades que li donarien molt de sabor!! "
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
     liniaDialeg: "QUE B\xC9, QUE B\xC9!!! DONCS JA SAPS QU\xC8 TOCA {input name}, A CUINAR!!! "

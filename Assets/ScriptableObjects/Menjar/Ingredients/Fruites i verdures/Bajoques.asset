@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Bajoques
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.IngredientSO
   desbloquejatPerDefecte: 0
-  imatge: {fileID: -3709591430509608663, guid: 5c155f3294fe15f4d89b87d8891ab388, type: 3}
+  imatge: {fileID: -1507578074, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: Bajoques
   descripcio: Se fan amb pataques
   grupAlimentari: 2

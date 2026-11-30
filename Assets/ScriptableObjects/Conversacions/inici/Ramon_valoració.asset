@@ -16,13 +16,13 @@ MonoBehaviour:
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
     liniaDialeg: "A-ac\xED tens Ram\xF3n."
   - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
-    liniaDialeg: "A que v\xE9nen ixos nervis? Segur que est\xE0 bo!"
+    liniaDialeg: "A qu\xE8 venen eixos nervis? Segur que est\xE0 bo!"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
     liniaDialeg: "Segur que s\xED {input name}!"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: 'nyom nyom nyom - slurp '
+    liniaDialeg: '/nyom nyom nyom - slurp/ '
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: "QU\xC9 BO QUE EST\xC0!! MARE MEUA, QUINA DEL\xCDCIA!!"
+    liniaDialeg: "QUE BO QUE EST\xC0!! MARE MEUA, QUINA DEL\xCDCIA!!"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
     liniaDialeg: "Mo-moltes gr\xE0cies :)"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
