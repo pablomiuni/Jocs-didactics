@@ -13,7 +13,37 @@ MonoBehaviour:
   m_Name: Nivell2_demanda
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
   tornDialegLlista:
-  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: Hola profe <sprite=0>
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 6de7be02d879aeb41a4b1e567dc85259, type: 2}
-    liniaDialeg: Hola cooooooo
+    liniaDialeg: 'Hola, bon dia.
+
+'
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: 'Bon dia senyora, soc Ramon. Vol alguna cosa?
+
+'
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 6de7be02d879aeb41a4b1e567dc85259, type: 2}
+    liniaDialeg: 'Hola Ramon, jo soc Paca, la grangera.
+
+'
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 6de7be02d879aeb41a4b1e567dc85259, type: 2}
+    liniaDialeg: "M'he creuat en Fina i m'ha dit que ac\xED feu una paella espectacular.\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "Aix\xED \xE9s Paca, Marta i {input name} s\xF3n molt bons cuiners!!\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: 'Voldria provar alguna cosa?
+
+'
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 6de7be02d879aeb41a4b1e567dc85259, type: 2}
+    liniaDialeg: 'Tinc molta gana de menjar pasta, en teniu?
+
+'
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "Justament pasta\u2026\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: "I tant que S\xCD!! Sempre duc un pot d'espaguetis baix del barret de cuinera per a emerg\xE8ncies.\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 6de7be02d879aeb41a4b1e567dc85259, type: 2}
+    liniaDialeg: 'Genial!! Preneu estes {cebes} i em feu una carbonara, per favor.
+
+'
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "Doncs, de seguida tindr\xE0 el seu plat Paca!!\r\n"

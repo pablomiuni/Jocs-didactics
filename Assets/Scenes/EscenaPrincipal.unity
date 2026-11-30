@@ -5839,7 +5839,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: text ns
+  m_text: '{carn}
+
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 16a89689318aca24fb25176d9645f58c, type: 2}
   m_sharedMaterial: {fileID: 4733921306999155521, guid: 16a89689318aca24fb25176d9645f58c, type: 2}
