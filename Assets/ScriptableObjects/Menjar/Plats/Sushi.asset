@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 0
   imatge: {fileID: -3990193172455995110, guid: 2a53075633c55d947bc2d583a48c1d47, type: 3}
   nom: Sushi
-  descripcio: "Un delici\xF3s plat equilibrat i sencill de fer. Es fa amb carn, pasta i tomaca."
+  descripcio: "Plat t\xEDpic japon\xE9s fet de peix, alga i arr\xF2s. Un plat exquisit amb gran quantitat greixos saludables, vitamines i minerals."
   ingredients:
   - {fileID: 11400000, guid: e4408fefea9319342952a036d925b6ae, type: 2}
   - {fileID: 11400000, guid: b9ceed3825f160841bbdaf1b4761b4ba, type: 2}

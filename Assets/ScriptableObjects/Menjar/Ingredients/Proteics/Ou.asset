@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 0
   imatge: {fileID: 14621280, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: Ou
-  descripcio: El produiexen les gallines
+  descripcio: "Procedent de les gallines i amb una gran quantitat de prote\xEFna."
   grupAlimentari: 0
   platsPertanyen:
   - {fileID: 11400000, guid: 1ab440798e5303f429b0beff28298aba, type: 2}

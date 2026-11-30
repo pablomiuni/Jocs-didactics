@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 0
   imatge: {fileID: 2094797559, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: Poma
-  descripcio: "B\xE0sica"
+  descripcio: "Fruita provinent d\u2019arbres pomera, aporta molta quantitat de fibra i antioxidants."
   grupAlimentari: 2
   platsPertanyen:
   - {fileID: 11400000, guid: 8fec42428d7bbaf4eb2776322e2a60a9, type: 2}

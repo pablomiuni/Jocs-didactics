@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 0
   imatge: {fileID: 7376267220825811353, guid: 118a7f8aea31ef14d83f01cb3d668469, type: 3}
   nom: Carbonara
-  descripcio: "Un delici\xF3s plat equilibrat i sencill de fer. Es fa amb carn, pasta i tomaca."
+  descripcio: "Un cl\xE0ssic plat d'espaguetis que cont\xE9 gran quantitat de carbohidrats i prote\xEFna gr\xE0cies a l\u2019ou acompanyat de ceba. Hi ha m\xE9s formes de fer la carbonara."
   ingredients:
   - {fileID: 11400000, guid: b5c65480a5c9af64fac6ad9f8cc2893d, type: 2}
   - {fileID: 11400000, guid: 624a72680fe28c64b9365e4388a3ca06, type: 2}

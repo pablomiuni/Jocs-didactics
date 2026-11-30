@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 0
   imatge: {fileID: -3825659688741713969, guid: cf732a31490ca4e4bb3ada287370801a, type: 3}
   nom: Truita
-  descripcio: Espanya
+  descripcio: "Cre\xEFlles, ous i ceba \xE9s l'\xFAnic que necessites per a crear una explosi\xF3 de sabor. Sobretot cont\xE9 prote\xEFna, carbohidrats i fibra. T\xEDpic d'Espanya."
   ingredients:
   - {fileID: 11400000, guid: b5c65480a5c9af64fac6ad9f8cc2893d, type: 2}
   - {fileID: 11400000, guid: eb3745482cc02f54586cf1f717b8a647, type: 2}

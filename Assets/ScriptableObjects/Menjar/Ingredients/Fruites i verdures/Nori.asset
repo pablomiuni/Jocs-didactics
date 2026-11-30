@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 0
   imatge: {fileID: -1141714266, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: Nori
-  descripcio: "\xC9s una alga"
+  descripcio: "Verdura provinent del mar que en japon\xE9s significa alga comestible. Cont\xE9 iode, ferro, potassi i calci."
   grupAlimentari: 2
   platsPertanyen:
   - {fileID: 11400000, guid: a397a749bc182d84092a60c9e06dab0b, type: 2}

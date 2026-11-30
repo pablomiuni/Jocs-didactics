@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 0
   imatge: {fileID: 1582173235, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: Pasta
-  descripcio: "Fets amb blat, son una base per fer plats bon\xEDssims. Les peces estan dures, per\xF2 si les bulls amb aigua, es fan blanes i m\xE9s grans. Poden tenir varies formes."
+  descripcio: "Fet amb farina i aigua, una de les fonts principals de carbohidrats. A It\xE0lia es fa de moltes formes."
   grupAlimentari: 1
   platsPertanyen:
   - {fileID: 11400000, guid: 1ab440798e5303f429b0beff28298aba, type: 2}

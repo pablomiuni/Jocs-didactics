@@ -2722,6 +2722,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2123331511}
     m_Modifications:
+    - target: {fileID: 4948414094157032802, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
+      propertyPath: m_text
+      value: En aquest mantell roig tens tots els aliments proteics.
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948414094157032802, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
+      propertyPath: m_fontSize
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948414094157032802, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 40
+      objectReference: {fileID: 0}
     - target: {fileID: 6292705121070417188, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
       propertyPath: m_Name
       value: RecuadreTextProteic
@@ -8106,7 +8118,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: Primer de tot, anem veure quins ingredients tenim! Per a fer-ho, prem la fletxa per a canviar al taulell.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 16a89689318aca24fb25176d9645f58c, type: 2}
   m_sharedMaterial: {fileID: 4733921306999155521, guid: 16a89689318aca24fb25176d9645f58c, type: 2}
@@ -8133,8 +8145,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 33
+  m_fontSizeBase: 33
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -9836,6 +9848,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2123331511}
     m_Modifications:
+    - target: {fileID: 4948414094157032802, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
+      propertyPath: m_text
+      value: I en aquesta zona verda pertanyen les fruites i verdures.
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948414094157032802, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
+      propertyPath: m_fontSize
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948414094157032802, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 40
+      objectReference: {fileID: 0}
     - target: {fileID: 6292705121070417188, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
       propertyPath: m_Name
       value: RecuadreTextFruVer
@@ -10279,6 +10303,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2123331511}
     m_Modifications:
+    - target: {fileID: 4948414094157032802, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
+      propertyPath: m_text
+      value: "Quan tingues 3 ingredients dins del plat, podr\xE0s emplatar-lo. Si ho has fet b\xE9, despr\xE9s podr\xE0s entregar-lo, si no l'haur\xE0s de tornar a intentar. "
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948414094157032802, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
+      propertyPath: m_fontSize
+      value: 28
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948414094157032802, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 28
+      objectReference: {fileID: 0}
     - target: {fileID: 6292705121070417188, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
       propertyPath: m_Name
       value: RecuadreTextEntrega
@@ -10386,6 +10422,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2123331511}
     m_Modifications:
+    - target: {fileID: 4948414094157032802, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
+      propertyPath: m_text
+      value: Et deixe aquest receptari per si el necessites. Si alguna volta no saps quins ingredients triar, pots veure amb quins ingredients es fa el plat que necessites.
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948414094157032802, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
+      propertyPath: m_fontSize
+      value: 27
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948414094157032802, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 27
+      objectReference: {fileID: 0}
     - target: {fileID: 6292705121070417188, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
       propertyPath: m_Name
       value: RecuadreTextReceptari
@@ -10493,6 +10541,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2123331511}
     m_Modifications:
+    - target: {fileID: 4948414094157032802, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
+      propertyPath: m_text
+      value: Sobre el color groc estan els aliments amb carbohidrats.
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948414094157032802, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
+      propertyPath: m_fontSize
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948414094157032802, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 40
+      objectReference: {fileID: 0}
     - target: {fileID: 6292705121070417188, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
       propertyPath: m_Name
       value: RecuadreTextCarbohidrats
@@ -11670,6 +11730,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2123331511}
     m_Modifications:
+    - target: {fileID: 4948414094157032802, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
+      propertyPath: m_text
+      value: "Ac\xED tens el plat. Arrossega els ingredients fins a les ombres per a col\xB7locar-los. Pensa que un plat equilibrat necessita un ingredient de cada grup alimentari. Anem a mirar qu\xE8 tenim!"
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948414094157032802, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
+      propertyPath: m_fontSize
+      value: 26
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948414094157032802, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 26
+      objectReference: {fileID: 0}
     - target: {fileID: 6292705121070417188, guid: f24857ee53088bd42a0aa1b90bfceb5a, type: 3}
       propertyPath: m_Name
       value: RecuadreTextPlat

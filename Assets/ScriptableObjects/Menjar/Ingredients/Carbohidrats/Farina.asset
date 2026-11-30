@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 0
   imatge: {fileID: -328817792, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: Farina
-  descripcio: Serveix per a fer masses per a pastissos.
+  descripcio: "Pols que s'obt\xE9 en moldre cereals com el blat i que aporta molta energia gr\xE0cies als seus carbohidrats. \xC9s la base per a preparar pa, pastissos i pasta."
   grupAlimentari: 1
   platsPertanyen:
   - {fileID: 11400000, guid: 8fec42428d7bbaf4eb2776322e2a60a9, type: 2}

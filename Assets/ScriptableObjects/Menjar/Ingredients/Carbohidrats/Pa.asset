@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 1
   imatge: {fileID: -1721962946, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: Pa
-  descripcio: Compra'l a la panaderia
+  descripcio: "Cereal de blat fet des de fa molt de temps per la seua diversitat d'\xFAs i nutrici\xF3 rica en carbohidrats i fibra. Hui en dia es fa d'altres cereals per a la gent que no pot menjar blat."
   grupAlimentari: 1
   platsPertanyen:
   - {fileID: 11400000, guid: 843e5e3920f04e547a6f64d7893c6f32, type: 2}

@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 1
   imatge: {fileID: -8193187354350388675, guid: 8f7686cfdee78b746a2475be02f2ca04, type: 3}
   nom: "Entrep\xE0 de llonganisses"
-  descripcio: Un bon plat de llonganisses protiques amb tomaca fregida entre dos pans
+  descripcio: Un bon plat de llonganisses proteiques amb tomaca fregida entre dos pans.
   ingredients:
   - {fileID: 11400000, guid: 9d2b4433f94e9584a95d6333a4d185e1, type: 2}
   - {fileID: 11400000, guid: 651ec3e0823e4334997b1af6eaa7f332, type: 2}

@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 0
   imatge: {fileID: 598649249, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: Peix
-  descripcio: "Puaj, qu\xE8 pudor!!!"
+  descripcio: "Cont\xE9 molta prote\xEFna i greixos saludables per al teu cos. Es troba a la peixateria."
   grupAlimentari: 0
   platsPertanyen:
   - {fileID: 11400000, guid: 523036ffb60cbf04a88d94e23e5f47bd, type: 2}

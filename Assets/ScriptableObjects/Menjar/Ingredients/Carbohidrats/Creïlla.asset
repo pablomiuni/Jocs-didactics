@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 0
   imatge: {fileID: 500468074, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: "Cre\xEFlla"
-  descripcio: "Ve del terra. En Fran\xE7a li diuen pomes del terra."
+  descripcio: "Un tubercle comestible que es caracteritza per contenir carbohidrats. \xC9s un ingredient molt com\xFA al m\xF3n. En Fran\xE7a li diuen poma de terra."
   grupAlimentari: 1
   platsPertanyen:
   - {fileID: 11400000, guid: 6a84b017c72353a4495f723772298107, type: 2}

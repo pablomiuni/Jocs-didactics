@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 0
   imatge: {fileID: 5283934858841488953, guid: 0d5fcbbb5cb3c214c9b777ea1de371ae, type: 3}
   nom: Peix al forn
-  descripcio: "Un delici\xF3s plat equilibrat i sencill de fer. Es fa amb carn, pasta i tomaca."
+  descripcio: "Un peix ple de prote\xEFna fregit al forn submergit en carbohidrats, fibra i vitamines gr\xE0cies a la llima."
   ingredients:
   - {fileID: 11400000, guid: e4408fefea9319342952a036d925b6ae, type: 2}
   - {fileID: 11400000, guid: eb3745482cc02f54586cf1f717b8a647, type: 2}

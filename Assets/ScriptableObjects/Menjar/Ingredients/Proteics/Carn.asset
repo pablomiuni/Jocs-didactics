@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 1
   imatge: {fileID: 2041804881, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: Carn
-  descripcio: "Un tro\xE7 de carn que aporta molta prote\xEFna als plats per obtindre energia."
+  descripcio: "Et dona prote\xEFna que enforteix els m\xFAsculs. Es compra a la carnisseria."
   grupAlimentari: 0
   platsPertanyen:
   - {fileID: 11400000, guid: 843e5e3920f04e547a6f64d7893c6f32, type: 2}

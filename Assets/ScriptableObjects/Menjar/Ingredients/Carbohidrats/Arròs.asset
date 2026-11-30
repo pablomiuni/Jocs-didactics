@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 0
   imatge: {fileID: -2027977604, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: "Arr\xF2s"
-  descripcio: "Es pot fer de moltes maneres diferents, per\xF2 sempre l'has de bullir."
+  descripcio: "Un dels aliments m\xE9s comuns i menjats del m\xF3n per l'energia que et donen els carbohidrats. Moltes cultures en gasten, per\xF2 cadascuna el cuina de manera diferent."
   grupAlimentari: 1
   platsPertanyen:
   - {fileID: 11400000, guid: f20096256b2b0124fb91a8b4ebae9c8d, type: 2}

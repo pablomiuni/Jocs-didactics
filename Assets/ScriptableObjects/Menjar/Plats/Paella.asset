@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 0
   imatge: {fileID: 6475348188344277648, guid: b6cbcf032a1f5cb469e52d073ff555bb, type: 3}
   nom: Paella
-  descripcio: "Un plat tradicional de la Comunitat Valenciana. Es pot fer amb diversos ingredients, per\xF2 el ingredient principal sempre \xE9s l'arr\xF2s."
+  descripcio: "Una gran paellera d'arr\xF2s plena de carbohidrats acompanyat de carn i bajoques per a donar-li m\xE9s sabor. \xC9s el t\xEDpic plat valenci\xE0."
   ingredients:
   - {fileID: 11400000, guid: 651ec3e0823e4334997b1af6eaa7f332, type: 2}
   - {fileID: 11400000, guid: b9ceed3825f160841bbdaf1b4761b4ba, type: 2}
