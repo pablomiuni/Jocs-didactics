@@ -45,7 +45,7 @@ namespace UnDiaAlBosc
         void Update()
         {
             // Si el tutorial está en marcha y el jugador pulsa Espacio, avanzamos al siguiente paso
-            if (tutorialActiu && Input.GetKeyDown(KeyCode.Space))
+            if (tutorialActiu && (Input.GetKeyDown(KeyCode.Space) || Input.GetMouseButtonDown(0)))
             {
                 MostrarSeguentPas();
             }

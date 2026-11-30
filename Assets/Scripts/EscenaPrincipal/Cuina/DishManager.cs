@@ -84,15 +84,6 @@ namespace UnDiaAlBosc
             BloquejarIngredients();
             ActualitzarBotoEmplatar();
 
-            botoEmplatar.SetActive(false);
-            botoEntregar.SetActive(true);
-
-            if (platFinal != null)
-            {
-                platFinal.GetComponent<Image>().sprite = nivellActual.platDemanat.Imatge;
-                platFinal.SetActive(true);
-            }
-
             // Opcional: Si vols retornar els ingredients a la taula quan es prem el botó
             for (int i = 0; i < ingredientsEnSlots.Length; i++)
             {
@@ -102,7 +93,6 @@ namespace UnDiaAlBosc
                 }
             }
 
-
             IngredientSO[] plat = new IngredientSO[ingredientsEnSlots.Length];
 
             for (int i = 0;i < ingredientsEnSlots.Length; i++)
@@ -110,10 +100,25 @@ namespace UnDiaAlBosc
                 plat[i] = ingredientsEnSlots[i].ingredient;
             }
 
-            estrelles = ComprobarPlat(0, plat);
-
             ingredientsEnSlots = new IngredientController[3];
             ingredientsAlPlatCount = 0;
+
+            estrelles = ComprobarPlat(0, plat);
+            if (estrelles < 2)
+            {
+                OnPlatEntregat?.Invoke();
+                DesbloquejarIngredients();
+                return;
+            }
+
+            botoEmplatar.SetActive(false);
+            botoEntregar.SetActive(true);
+
+            if (platFinal != null)
+            {
+                platFinal.GetComponent<Image>().sprite = nivellActual.platDemanat.Imatge;
+                platFinal.SetActive(true);
+            }
         }
 
         private int ComprobarPlat(int mode, IngredientSO[] platFet)

@@ -149,11 +149,6 @@ namespace UnDiaAlBosc
 
         public void OnDemandaFinalitzada()
         {
-            if (botoCanviPantalla != null)
-            {
-                botoCanviPantalla.gameObject.SetActive(true);
-            }
-
             if (nivellActual.ingredientsObtesosPreEntrega.Length > 0)
             {
                 StartCoroutine(ObtindreIngredients(true));
@@ -199,7 +194,7 @@ namespace UnDiaAlBosc
                 // Passa de nivell
                 if (nivellActual != null && valoracio != null)
                 {
-                    dialegManager.IniciarDialeg(valoracio, PasarNivellFinalitzada);
+                    PasarNivellFinalitzada();
                 }
             }
             else
@@ -211,7 +206,30 @@ namespace UnDiaAlBosc
 
         private void PasarNivellFinalitzada()
         {
-            StartCoroutine(FaseFinalitzacioSequence());
+            StartCoroutine(FaseValoracioIDialegSequence());
+        }
+
+        private IEnumerator FaseValoracioIDialegSequence()
+        {
+            yield return new WaitForSeconds(0.7f);
+            // 1r la valoració
+            yield return StartCoroutine(AnimacioValoracio());
+
+
+            dialegManager.IniciarDialeg(nivellActual.convValoracioPositiva, () => 
+            {
+                StartCoroutine(FasePostDialegSequence());
+            });
+        }
+
+        private IEnumerator FasePostDialegSequence()
+        {
+            yield return StartCoroutine(ObtindreIngredients(false));
+            animationManager.marxarClient();
+            yield return new WaitForSeconds(5f);
+            animationManager.FlipImatgeClient();
+            indexNivellActual++;
+            nouNivell(indexNivellActual);
         }
 
         private void RepetirNivell()
@@ -222,24 +240,13 @@ namespace UnDiaAlBosc
 
         private IEnumerator AnimacioValoracio()
         {
-        int estrellesAconseguides = dishManager.estrelles;
+            int estrellesAconseguides = dishManager.estrelles;
 
-        // 2. Executem l'animació de les estrelles i ESPEREM que acabi
-        yield return StartCoroutine(animationManager.AnimacioEstrellesCoroutine(estrellesAconseguides));
+            // 2. Executem l'animació de les estrelles i ESPEREM que acabi
+            yield return StartCoroutine(animationManager.AnimacioEstrellesCoroutine(estrellesAconseguides));
 
-        // 3. Petit temps d'espera opcional després que desapareguin les estrelles
-        yield return new WaitForSeconds(0.5f);
-        }
-
-        private IEnumerator FaseFinalitzacioSequence()
-        {
-            yield return StartCoroutine(AnimacioValoracio());
-            yield return StartCoroutine(ObtindreIngredients(false));
-            animationManager.marxarClient();
-            yield return new WaitForSeconds(5f);
-            animationManager.FlipImatgeClient();
-            indexNivellActual++;
-            nouNivell(indexNivellActual);
+            // 3. Petit temps d'espera opcional després que desapareguin les estrelles
+            yield return new WaitForSeconds(0.5f);
         }
 
         private IEnumerator ObtindreIngredients(bool preEntrega)
@@ -251,6 +258,8 @@ namespace UnDiaAlBosc
                     receptesManager.DesbloquetjarIngredient(i);
                     yield return StartCoroutine(DesbloquetjarIngredient(i));
                 }
+
+                botoCanviPantalla.gameObject.SetActive(true);
             } else {
                 foreach (IngredientSO i in nivellActual.ingredientsObtesosPostEntrega)
                 {
