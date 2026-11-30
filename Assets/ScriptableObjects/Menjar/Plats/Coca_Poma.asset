@@ -17,6 +17,6 @@ MonoBehaviour:
   nom: Coca de poma
   descripcio: "Un delici\xF3s plat equilibrat i sencill de fer. Es fa amb carn, pasta i tomaca."
   ingredients:
-  - {fileID: 11400000, guid: b5c65480a5c9af64fac6ad9f8cc2893d, type: 2}
   - {fileID: 11400000, guid: f9a526e92ab2e0745be1f9617d98208c, type: 2}
+  - {fileID: 11400000, guid: 1983290dfb3f93c4b850ee441fe5a4c8, type: 2}
   - {fileID: 11400000, guid: c781bb702ebccbf45b32d080307e180c, type: 2}
