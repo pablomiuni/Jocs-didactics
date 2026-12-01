@@ -16,6 +16,13 @@ namespace UnDiaAlBosc
         [Header("Llista de nivells")]
         [SerializeField] private List<NivellSO> llistaNivells;
 
+        [Header("Configuració canvi de temps")]
+        [SerializeField] private int nivellCanviTarde;
+        [SerializeField] private int nivellCanviNit;
+        [SerializeField] private Color colorDia = Color.white;
+        [SerializeField] private Color colorTarde = Color.orange;
+        [SerializeField] private Color colorNit = Color.blue;
+
         [Header("Managers")]
         [SerializeField] private AnimationManager animationManager;
         [SerializeField] private GameManager gameManager;
@@ -33,6 +40,9 @@ namespace UnDiaAlBosc
         [SerializeField] private Transform contenidorIngredientsCarbohirats;
         [SerializeField] private Transform contenidorIngredientsFV;
         [SerializeField] private GameObject ingredientPrefab; // El prefab de 1 botón de plato
+
+        [Header("Imatge Client (per assegurar)")]
+        [SerializeField] private Image imatgeClient;
 
         [Header("No tocar aquest paràmetre")]
         public bool mostrarNovaRecepta;
@@ -121,12 +131,17 @@ namespace UnDiaAlBosc
             {
                 indexNivellActual = 0;
                 i = 0;
+                CanviarColorFons(colorDia);
             }
 
             if (llistaNivells != null && i >= 0 && i < llistaNivells.Count)
             {
                 nivellActual = llistaNivells[i];
                 indexNivellActual = i;
+
+                if (indexNivellActual == nivellCanviTarde) CanviarColorFons(colorTarde);
+                if (indexNivellActual == nivellCanviNit) CanviarColorFons(colorNit);
+
                 if (nivellActual.clientNivell != null) 
                 {
                     animationManager.ConfigurarClient(nivellActual.clientNivell.ImatgeP);
@@ -147,8 +162,15 @@ namespace UnDiaAlBosc
             else Debug.LogWarning("No hi ha més nivells a la llista.");
         }
 
+        private void CanviarColorFons(Color c)
+        {
+            fonsSprite.color = c;
+        }
+
         public void OnDemandaFinalitzada()
         {
+            imatgeClient.sprite = nivellActual.clientNivell.ImatgeP;
+
             if (nivellActual.ingredientsObtesosPreEntrega.Length > 0)
             {
                 StartCoroutine(ObtindreIngredients(true));

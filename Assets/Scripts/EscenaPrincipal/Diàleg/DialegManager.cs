@@ -68,6 +68,8 @@ namespace UnDiaAlBosc
                 yield return new WaitUntil(() => Input.GetKeyDown(KeyCode.Space) || Input.GetMouseButtonDown(0));
                 yield return null;
             }
+
+            fotoPersonatge2.color = Color.white;
             OcultarDialeg();
             alFinalitzar?.Invoke();
         }

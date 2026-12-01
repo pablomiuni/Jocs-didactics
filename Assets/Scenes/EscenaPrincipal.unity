@@ -3458,6 +3458,11 @@ MonoBehaviour:
   - {fileID: 11400000, guid: f7b78895bd4d8cb438c09fd900f38c1d, type: 2}
   - {fileID: 11400000, guid: 15c2ce9c7112b3448befe62c9af7fedf, type: 2}
   - {fileID: 11400000, guid: 6b06fbe87954da44f92e11a927f52514, type: 2}
+  nivellCanviTarde: 3
+  nivellCanviNit: 5
+  colorDia: {r: 1, g: 1, b: 1, a: 1}
+  colorTarde: {r: 0.7372549, g: 0.45882353, b: 0.20784314, a: 1}
+  colorNit: {r: 0.2627451, g: 0.21176471, b: 0.7372549, a: 1}
   animationManager: {fileID: 167714853}
   gameManager: {fileID: 450414423}
   dishManager: {fileID: 664909020}
@@ -3470,6 +3475,7 @@ MonoBehaviour:
   contenidorIngredientsCarbohirats: {fileID: 191024003}
   contenidorIngredientsFV: {fileID: 54325008}
   ingredientPrefab: {fileID: 2010599280}
+  imatgeClient: {fileID: 560858042}
   mostrarNovaRecepta: 0
 --- !u!1 &632520658
 GameObject:
