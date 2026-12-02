@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.DialogoPersonaje
   nomPersonatge: Tu
   imatgePersonatge: {fileID: 0}
-  costat: 2
+  costat: 1

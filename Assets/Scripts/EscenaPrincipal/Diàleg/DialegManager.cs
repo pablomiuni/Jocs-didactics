@@ -131,8 +131,9 @@ namespace UnDiaAlBosc
             }
             else if (personatge.Costat == 2)
             {
-                siguientRecuadreNom.SetActive(true);
-                nomPersonatge1.text = personatge.NomP;
+                recuadreNom2.SetActive(true);
+                siguientRecuadreNom = recuadreNom1;
+                nomPersonatge2.text = personatge.NomP;
             }
         }
 

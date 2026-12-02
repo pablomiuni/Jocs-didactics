@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Paca
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.DialogoPersonaje
   nomPersonatge: Paca
-  imatgePersonatge: {fileID: 21300000, guid: cd5408ed6c429984b99404834cda5398, type: 3}
+  imatgePersonatge: {fileID: 21300000, guid: 1287ef7ed0d0c404d8b34a328559b92f, type: 3}
   costat: 0
