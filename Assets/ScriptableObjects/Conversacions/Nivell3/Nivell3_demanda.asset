@@ -14,6 +14,36 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
   tornDialegLlista:
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: Hola profe
+    liniaDialeg: "Mira \xE9s Pol. HOLA POOOL!!"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 1499bddfb51066f4a92640fa1c4fb4e4, type: 2}
-    liniaDialeg: Hola cooooooo
+    liniaDialeg: "HOLAAA!! Com est\xE0s Ramon?? Jo estic b\xE9 :D Vinc d'una supermissi\xF3 d'explorador en els Esquirol Scouts!"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 1499bddfb51066f4a92640fa1c4fb4e4, type: 2}
+    liniaDialeg: "Ja saps, una missi\xF3 de pr\xE0ctiques t\xE0ctiques on hem d'escalar arbres."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: Que interessant Pol, com se't dona??
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 1499bddfb51066f4a92640fa1c4fb4e4, type: 2}
+    liniaDialeg: "Suuuper b\xE9! Soc el millor del grup! \u2026 tamb\xE9 soc l'\xFAnic, per\xF2\u2026 "
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 1499bddfb51066f4a92640fa1c4fb4e4, type: 2}
+    liniaDialeg: "Ai!! Si tamb\xE9 est\xE0n ac\xED {input name} i Marta!!"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
+    liniaDialeg: Hola Pol co-
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 1499bddfb51066f4a92640fa1c4fb4e4, type: 2}
+    liniaDialeg: "MIREU MIREU!! He arreplegat estes {pomes} de dalt dels arbres! S\xF3n s\xFAper roges i pareixen delicioses!"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: "S\xED que \xE9s de veres, s\xED. Tens gana d'alguna cosa dolceta, Pol?\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 1499bddfb51066f4a92640fa1c4fb4e4, type: 2}
+    liniaDialeg: "Doncs ja he dinat, per\xF2 no he menjat postres. "
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 1499bddfb51066f4a92640fa1c4fb4e4, type: 2}
+    liniaDialeg: "Ja sabeu que el dol\xE7 despr\xE9s d'un bon dinar \xE9s imprescindible JAJAJA\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: 'Amb eixes {pomes} i amb la {farina} que tinc, puc fer-te una coca de poma espectacular!
+
+'
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
+    liniaDialeg: Marta, d'on traus tants ingredients??
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: "Shhh, \xE9s secret de cuinera."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: 'VINGA VA, NO VOLEM FER ESPERAR AL NOSTRE ROSEGADOR CLIENT!
+
+'

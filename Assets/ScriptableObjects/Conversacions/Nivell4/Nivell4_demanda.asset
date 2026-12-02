@@ -14,6 +14,32 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
   tornDialegLlista:
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: Hola profe
+    liniaDialeg: "Espera, eixa \xE9s\u2026  \xC9S LA RABOSA ROSA! LA CANTANT FAMOSA!!\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "QU\xC8 FEM? QU\xC8 FEM?! "
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "Val, val\u2026 Ramon tranquil\xB7litza't!"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 9e0519fb0c1436241ad955da57a41a75, type: 2}
-    liniaDialeg: Hola cooooooo
+    liniaDialeg: "Hola, bon dia. M'han parlat molt b\xE9 d'aquest lloc. M'agradaria demanar alguna cosa."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "H-h-hola Rosa\u2026 S\xED, clar que s\xED!\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9e0519fb0c1436241ad955da57a41a75, type: 2}
+    liniaDialeg: "Uii veig que coneixeu el meu nom. No \xE9s d'estranyar ;)\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "S\xED senyoreta Rosa, me s\xE9 TOTES les teues can\xE7ons!!\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9e0519fb0c1436241ad955da57a41a75, type: 2}
+    liniaDialeg: "Jiji Eres molt graci\xF3s petit colom.\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: 'Doncs, q-que li agradaria menjar a-a-avui?
+
+'
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9e0519fb0c1436241ad955da57a41a75, type: 2}
+    liniaDialeg: "Vull una truita de cre\xEFlla. Per\xF2 no vull {cre\xEFlles} qualsevol.\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9e0519fb0c1436241ad955da57a41a75, type: 2}
+    liniaDialeg: "Jo nom\xE9s menge {cre\xEFlles} naturals del meu hort. S\xF3n les de millor qualitat.\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9e0519fb0c1436241ad955da57a41a75, type: 2}
+    liniaDialeg: "Preneu estes que porte en el cab\xE0s, per\xF2 no les malgasteu.\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "Gr\xE0cies Rosa, no et defraudarem!\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9e0519fb0c1436241ad955da57a41a75, type: 2}
+    liniaDialeg: "Aix\xF2 espere\u2026"

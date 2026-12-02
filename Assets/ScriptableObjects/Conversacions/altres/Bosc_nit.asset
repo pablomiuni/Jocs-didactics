@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51da102d0743f684f99f35c12db30c6c, type: 3}
+  m_Name: Bosc_nit
+  m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
+  tornDialegLlista:
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
+    liniaDialeg: "A-ac\xED tens Ram\xF3n."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
+    liniaDialeg: "Ramon, estaves molt nervi\xF3s, que t'ha passat??"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: "\xC9s de veres, eixa actitud \xE9s m\xE9s normal en {input name}, no en tu\u2026"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "\xC9S EL DIAA M\xC9S FELI\xC7 DE LA MEUA VIDAA!!"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
+    liniaDialeg: "Crec que no est\xE0 amb nosaltres\u2026"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "M'HA LLEN\xC7AT UN BESET!!"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: "Deixa'l, est\xE0 tocat de l'ala.\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
+    liniaDialeg: "Ui si et fixes ja s'ha fet de nit\u2026 Deur\xEDem tornar?\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: "Espera un moment, que per ah\xED ve un altre client! \r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: Ramon, espavila!!
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: Ejem ejem, VAIG! Perdoneu ^^'

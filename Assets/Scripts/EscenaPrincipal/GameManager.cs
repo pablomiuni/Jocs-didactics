@@ -7,7 +7,8 @@ namespace UnDiaAlBosc
     public enum FaseJoc
     {
         CiutatDia,
-        Bosc,
+        BoscDia,
+        BoscNit,
         CiutatNit
     }
 
@@ -50,6 +51,7 @@ namespace UnDiaAlBosc
         [Header("Cinemàtiques")]
         [SerializeField] private ConversacionSO convInicial;
         [SerializeField] private ConversacionSO convBosc;
+        [SerializeField] private ConversacionSO nitBosc;
 
 
         [Header("Estat d'animació (per bloquetjar mecàniques)")]
@@ -223,10 +225,12 @@ namespace UnDiaAlBosc
                     levelManager.canviarFons(0);
                     dialegManager.IniciarDialeg(convInicial, marxaAlBosc);
                     break;
-                case FaseJoc.Bosc:
+                case FaseJoc.BoscDia:
                     levelManager.canviarFons(1);
                     canvaCinematiques.SetActive(true);
                     dialegManager.IniciarDialeg(convBosc, mostrarMostrador);
+                    break;
+                case FaseJoc.BoscNit:
                     break;
                 case FaseJoc.CiutatNit:
                     levelManager.canviarFons(3);
@@ -241,7 +245,7 @@ namespace UnDiaAlBosc
         public void marxaAlBosc()
         {
             canvaCinematiques.SetActive(false);
-            canviarFase(FaseJoc.Bosc);
+            canviarFase(FaseJoc.BoscDia);
         }
 
         public void mostrarMostrador()

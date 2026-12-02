@@ -13,7 +13,13 @@ MonoBehaviour:
   m_Name: "Nivell3_valoraci\xF3Positiva"
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
   tornDialegLlista:
-  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: "Ac\xED tens Fina"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 1499bddfb51066f4a92640fa1c4fb4e4, type: 2}
-    liniaDialeg: "Qu\xE8 bo!!! Coooo"
+    liniaDialeg: "BUAAAAAA QUE BO QUE EST\xC0!!!!"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 1499bddfb51066f4a92640fa1c4fb4e4, type: 2}
+    liniaDialeg: "La poma li dona una dol\xE7or inigualable."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "\xC9s clar que est\xE0 bo, els nostres amics s\xF3n EXCEL\xB7LENTS CUINERS\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 1499bddfb51066f4a92640fa1c4fb4e4, type: 2}
+    liniaDialeg: "SISISI, he de parlar-li d\u2019aquest lloc a la meua iaia, ADEUUuuu\u2026\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: Ade- jijiji Pol sempre va amb presses.

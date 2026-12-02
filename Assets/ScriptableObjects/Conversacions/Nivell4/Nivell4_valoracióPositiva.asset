@@ -13,7 +13,17 @@ MonoBehaviour:
   m_Name: "Nivell4_valoraci\xF3Positiva"
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
   tornDialegLlista:
-  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: "Ac\xED tens Fina"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 9e0519fb0c1436241ad955da57a41a75, type: 2}
-    liniaDialeg: "Qu\xE8 bo!!! Coooo"
+    liniaDialeg: "Quina delic\xEDa. Mai havia provat una truita aix\xED de bona! M'heu sorpr\xE9s xiquets.\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "G-g-gr\xE0cies Rosa!\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "Com agra\xEFment us donar\xE9 aquestes {llimes}.\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "\xC9s un aliment molt peculiar per\xF2 amb molt de sabor.\r"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "Espere tornar a veure-vos algun dia, Chao\u2026 *beset*\r\n"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
+    liniaDialeg: 'Adeu Rosa!
+
+'
