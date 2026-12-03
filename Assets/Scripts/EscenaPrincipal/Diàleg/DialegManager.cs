@@ -112,6 +112,7 @@ namespace UnDiaAlBosc
                                              .Replace("{llet}", "<color=#BA2D1A><b>llet</b></color><sprite name=\"llet\" tint=0>")
                                              .Replace("{farina}", "<color=#AB9B11><b>farina</b></color><sprite name=\"farina\" tint=0>")
                                              .Replace("{pomes}", "<color=#1EB019><b>pomes</b></color><sprite name=\"poma\" tint=0>")
+                                             .Replace("{poma}", "<color=#1EB019><b>poma</b></color><sprite name=\"poma\" tint=0>")
                                              .Replace("{creïlles}", "<color=#AB9B11><b>creïlles</b></color><sprite name=\"creïlla\" tint=0>")
                                              .Replace("{llimes}", "<color=#1EB019><b>llimes</b></color><sprite name=\"llima\" tint=0>")
                                              .Replace("{peix}", "<color=#BA2D1A><b>peix</b></color><sprite name=\"peix\" tint=0>")
@@ -131,7 +132,7 @@ namespace UnDiaAlBosc
                 if (personatge.NomP != "Tu")
                 {
                     fotoPersonatge1.sprite = personatge.ImatgeP;
-                    Personatge1.sizeDelta = new Vector2(750, 750);
+                    Personatge1.sizeDelta = new Vector2(950, 950);
                     fotoPersonatge1.color = new Color32(255, 255, 255, 255);
                 }
             }
@@ -147,7 +148,7 @@ namespace UnDiaAlBosc
                 if (personatge.NomP != "Tu")
                 {
                     fotoPersonatge2.sprite = personatge.ImatgeP;
-                    Personatge2.sizeDelta = new Vector2(750, 750);
+                    Personatge2.sizeDelta = new Vector2(950, 950);
                     fotoPersonatge2.color = new Color32(255, 255, 255, 255);
                 }
             }
@@ -160,8 +161,8 @@ namespace UnDiaAlBosc
             recuadreNom2.SetActive(false);
             fotoPersonatge1.color = new Color32(123, 123, 123, 255);
             fotoPersonatge2.color = new Color32(123, 123, 123, 255);
-            Personatge1.sizeDelta = new Vector2(700, 700);
-            Personatge2.sizeDelta = new Vector2(700, 700);
+            Personatge1.sizeDelta = new Vector2(900, 900);
+            Personatge2.sizeDelta = new Vector2(900, 900);
         }
 
         public void MostrarDialeg()

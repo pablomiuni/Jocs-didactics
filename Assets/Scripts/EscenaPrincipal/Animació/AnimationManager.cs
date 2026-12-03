@@ -147,14 +147,14 @@ namespace UnDiaAlBosc
             {
                 clientImage.sprite = spriteClient;
                 clientImage.color = new Color32(255, 255, 255, 255);
-                clientRectTransform.sizeDelta = new Vector2(700, 700);
+                clientRectTransform.sizeDelta = new Vector2(900, 900);
             }
         }
 
         public void FlipImatgeClient()
         {
             clientImage.color = new Color32(255, 255, 255, 255);
-            clientRectTransform.sizeDelta = new Vector2(700, 700);
+            clientRectTransform.sizeDelta = new Vector2(900, 900);
             Vector3 scale = clientRectTransform.localScale;
             scale.x *= -1f;
             clientRectTransform.localScale = scale;
@@ -168,8 +168,8 @@ namespace UnDiaAlBosc
         public void marxarClient(Action alFinalitzar = null)
         {
             FlipImatgeClient();
-            Vector2 posInici = posFinalClient + new Vector2(700f, 0f);
-            Vector2 posFinal = posIniciClient + new Vector2(700f, 0f);
+            Vector2 posInici = posFinalClient + new Vector2(900f, 0f);
+            Vector2 posFinal = posIniciClient + new Vector2(900f, 0f);
             StartCoroutine(MoureAmbSalts(clientRectTransform, posInici, posFinal, duracioAnimacio, alturaSalt, numeroSalts, alFinalitzar));
         }
 
