@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
+using TMPro;
 using System.Collections;
 using System.Collections.Generic;
 
@@ -16,7 +17,16 @@ namespace UnDiaAlBosc
         [Header("Llista de nivells")]
         [SerializeField] private List<NivellSO> llistaNivells;
 
+        [Header("Ramon i Marta")]
+        [SerializeField] private Sprite ramonImatge;
+        [SerializeField] private Sprite martaImatge;
+
+        [Header("RecuadreMarta")]
+        [SerializeField] private GameObject recuadreMarta;
+        [SerializeField] private TextMeshProUGUI descripcioIngredientMarta;
+
         [Header("Configuració canvi de temps")]
+        [SerializeField] private ConversacionSO conversaCanviNit;
         [SerializeField] private int nivellCanviTarde;
         [SerializeField] private int nivellCanviNit;
         [SerializeField] private Color colorDia = Color.white;
@@ -139,27 +149,41 @@ namespace UnDiaAlBosc
                 nivellActual = llistaNivells[i];
                 indexNivellActual = i;
 
-                if (indexNivellActual == nivellCanviTarde) CanviarColorFons(colorTarde);
-                if (indexNivellActual == nivellCanviNit) CanviarColorFons(colorNit);
-
-                if (nivellActual.clientNivell != null) 
+                if (indexNivellActual == nivellCanviTarde)
                 {
-                    animationManager.ConfigurarClient(nivellActual.clientNivell.ImatgeP);
+                    CanviarColorFons(colorTarde);
+                    FerCanviNivell();
                 }
-
-                if (botoCanviPantalla != null)
+                else if (indexNivellActual == nivellCanviNit)
                 {
-                    botoCanviPantalla.gameObject.SetActive(false);
+                    CanviarColorFons(colorNit);
+                    dialegManager.ColocarPersonatges(martaImatge);
+                    dialegManager.IniciarDialeg(conversaCanviNit, FerCanviNivell);
+                } else {
+                    FerCanviNivell();
                 }
-
-                animationManager.vindreClient(() =>
-                {
-                    dialegManager.IniciarDialeg(nivellActual.convDemanda, OnDemandaFinalitzada);
-                });
-
-                dishManager.nivellActual = nivellActual;
             }
             else Debug.LogWarning("No hi ha més nivells a la llista.");
+        }
+
+        private void FerCanviNivell()
+        {
+            if (nivellActual.clientNivell != null) 
+            {
+                animationManager.ConfigurarClient(nivellActual.clientNivell.ImatgeP);
+            }
+
+            if (botoCanviPantalla != null)
+            {
+                botoCanviPantalla.gameObject.SetActive(false);
+            }
+
+            animationManager.vindreClient(() =>
+            {
+                dialegManager.IniciarDialeg(nivellActual.convDemanda, OnDemandaFinalitzada);
+            });
+
+            dishManager.nivellActual = nivellActual;
         }
 
         private void CanviarColorFons(Color c)
@@ -247,6 +271,7 @@ namespace UnDiaAlBosc
         private IEnumerator FasePostDialegSequence()
         {
             yield return StartCoroutine(ObtindreIngredients(false));
+            dialegManager.AsegurarMarxaClient(ramonImatge, nivellActual.clientNivell.ImatgeP);
             animationManager.marxarClient();
             yield return new WaitForSeconds(5f);
             animationManager.FlipImatgeClient();
@@ -279,6 +304,7 @@ namespace UnDiaAlBosc
                 {
                     receptesManager.DesbloquetjarIngredient(i);
                     yield return StartCoroutine(DesbloquetjarIngredient(i));
+                    yield return StartCoroutine(MostrarRecuadreMarta(i));
                 }
 
                 botoCanviPantalla.gameObject.SetActive(true);
@@ -287,10 +313,26 @@ namespace UnDiaAlBosc
                 {
                     receptesManager.DesbloquetjarIngredient(i);
                     yield return StartCoroutine(DesbloquetjarIngredient(i));
+                    yield return StartCoroutine(MostrarRecuadreMarta(i));
                 }
             }
             
             yield return null;
+        }
+
+        private IEnumerator MostrarRecuadreMarta(IngredientSO i)
+        {
+            recuadreMarta.SetActive(true);
+            descripcioIngredientMarta.text = i.Descripcio;
+
+            // Espera un frame para evitar que un clic previo cierre el recuadro al instante
+            yield return null;
+
+            yield return new WaitUntil(() =>
+                Input.GetMouseButtonDown(0) || Input.GetKeyDown(KeyCode.Space)
+            );
+
+            recuadreMarta.SetActive(false);
         }
 
         private IEnumerator DesbloquetjarIngredient(IngredientSO nouIngredient)

@@ -112,9 +112,12 @@ namespace UnDiaAlBosc
                 recuadreNom1.SetActive(true);
                 siguientRecuadreNom = recuadreNom2;
                 nomPersonatge1.text = personatge.NomP;
-                fotoPersonatge1.sprite = personatge.ImatgeP;
-                Personatge1.sizeDelta = new Vector2(750, 750);
-                fotoPersonatge1.color = new Color32(255, 255, 255, 255);
+                if (personatge.NomP != "Tu")
+                {
+                    fotoPersonatge1.sprite = personatge.ImatgeP;
+                    Personatge1.sizeDelta = new Vector2(750, 750);
+                    fotoPersonatge1.color = new Color32(255, 255, 255, 255);
+                }
             }
             else if (personatge.Costat == 1)
             {
@@ -125,15 +128,12 @@ namespace UnDiaAlBosc
                 recuadreNom2.SetActive(true);
                 siguientRecuadreNom = recuadreNom1;
                 nomPersonatge2.text = personatge.NomP;
-                fotoPersonatge2.sprite = personatge.ImatgeP;
-                Personatge2.sizeDelta = new Vector2(750, 750);
-                fotoPersonatge2.color = new Color32(255, 255, 255, 255);
-            }
-            else if (personatge.Costat == 2)
-            {
-                recuadreNom2.SetActive(true);
-                siguientRecuadreNom = recuadreNom1;
-                nomPersonatge2.text = personatge.NomP;
+                if (personatge.NomP != "Tu")
+                {
+                    fotoPersonatge2.sprite = personatge.ImatgeP;
+                    Personatge2.sizeDelta = new Vector2(750, 750);
+                    fotoPersonatge2.color = new Color32(255, 255, 255, 255);
+                }
             }
         }
 
@@ -159,5 +159,19 @@ namespace UnDiaAlBosc
             fotoPersonatge1.color = new Color32(255, 255, 255, 255);
         }
 
+        public void AsegurarMarxaClient(Sprite ramon, Sprite client)
+        {
+            fotoPersonatge1.sprite = client;
+            fotoPersonatge2.sprite = ramon;
+        }
+
+        public void ColocarPersonatges(Sprite s)
+        {
+            fotoPersonatge1.rectTransform.anchoredPosition = new Vector2(
+                90f,
+                fotoPersonatge1.rectTransform.anchoredPosition.y
+            );
+            fotoPersonatge1.sprite = s;
+        }
     }
 }
