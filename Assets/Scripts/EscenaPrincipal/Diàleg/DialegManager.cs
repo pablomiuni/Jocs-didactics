@@ -73,7 +73,7 @@ namespace UnDiaAlBosc
 
                 while (maquinaEscriure.EstaEscrivint)
                 {
-                    if (Input.GetKeyDown(KeyCode.Space))
+                    if (Input.GetKeyDown(KeyCode.Space) || Input.GetMouseButtonDown(0))
                     {
                         maquinaEscriure.CompletarDeCop();
                     }
@@ -81,7 +81,7 @@ namespace UnDiaAlBosc
                 }
 
                 yield return null;
-                yield return new WaitUntil(() => Input.GetKeyDown(KeyCode.Space));
+                yield return new WaitUntil(() => Input.GetKeyDown(KeyCode.Space) || Input.GetMouseButtonDown(0));
                 yield return null;
             }
 
