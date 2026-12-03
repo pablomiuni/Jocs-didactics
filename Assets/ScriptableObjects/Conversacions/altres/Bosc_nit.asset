@@ -14,8 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
   tornDialegLlista:
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
-    liniaDialeg: "A-ac\xED tens Ram\xF3n."
-  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
     liniaDialeg: "Ramon, estaves molt nervi\xF3s, que t'ha passat??"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
     liniaDialeg: "\xC9s de veres, eixa actitud \xE9s m\xE9s normal en {input name}, no en tu\u2026"
