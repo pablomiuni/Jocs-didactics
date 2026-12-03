@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Thor
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.DialogoPersonaje
   nomPersonatge: Thor
-  imatgePersonatge: {fileID: 21300000, guid: cd5408ed6c429984b99404834cda5398, type: 3}
+  imatgePersonatge: {fileID: 21300000, guid: 0b8aa7adf5c559649b7bfbdfd811c913, type: 3}
   costat: 0

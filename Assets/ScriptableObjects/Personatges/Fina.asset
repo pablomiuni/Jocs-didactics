@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Fina
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.DialogoPersonaje
   nomPersonatge: Fina
-  imatgePersonatge: {fileID: 21300000, guid: 4ade7719ed9850143aaaeba51e717b5b, type: 3}
+  imatgePersonatge: {fileID: 21300000, guid: ad531d0d1dd8be5408d9efa947c0e227, type: 3}
   costat: 0

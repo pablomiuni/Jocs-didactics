@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: db59d90e3c1ced648881518094660f60
+guid: 2f0f16dcdbb3c5547af9c8dca7cd2446
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -98,6 +98,19 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -105,8 +118,8 @@ TextureImporter:
       name: Marta_0
       rect:
         serializedVersion: 2
-        x: 219
-        y: 51
+        x: 419
+        y: 90
         width: 548
         height: 840
       alignment: 0

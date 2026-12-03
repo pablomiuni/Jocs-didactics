@@ -14,6 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
   tornDialegLlista:
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: "Ac\xED tens Fina"
+    liniaDialeg: "La pasta\u2026, la ceba\u2026, l\u2019ou\u2026, QUIN SABOR! QUINA TEXTURA! QUE B\xD2 QUE EST\xC0!"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: "Gr\xE0cies Paca jiji Les cebes que ens has donat s\xF3n de molt bona qualitat"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 6de7be02d879aeb41a4b1e567dc85259, type: 2}
-    liniaDialeg: "Qu\xE8 bo!!! Coooo"
+    liniaDialeg: "Moooltes gr\xE0cies per aquest plat xiquets"

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 3c06bad97dcc0e245b3d5c413918f28d
+guid: 0b8aa7adf5c559649b7bfbdfd811c913
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8397991394971173692
-    second: gallina_0
+      213: 1665455197840733621
+    second: Thor_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: gallina_0
+      name: Thor_0
       rect:
         serializedVersion: 2
-        x: 120
-        y: 0
-        width: 593
-        height: 749
+        x: 171
+        y: 87
+        width: 1127
+        height: 879
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4ccb4fb1257547b80800000000000000
-      internalID: -8397991394971173692
+      spriteID: 5b5ff90bda2ec1710800000000000000
+      internalID: 1665455197840733621
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      gallina_0: -8397991394971173692
+      Thor_0: 1665455197840733621
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

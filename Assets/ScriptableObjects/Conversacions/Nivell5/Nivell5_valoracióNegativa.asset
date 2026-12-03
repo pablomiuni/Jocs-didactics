@@ -13,7 +13,9 @@ MonoBehaviour:
   m_Name: "Nivell5_valoraci\xF3Negativa"
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
   tornDialegLlista:
-  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: "Ac\xED tens Fina"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 39809dea4385a0241b6b1726148907c3, type: 2}
-    liniaDialeg: Malo coooo, dona'm un altre
+    liniaDialeg: T'ha pessigat el dit un cranc?
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 39809dea4385a0241b6b1726148907c3, type: 2}
+    liniaDialeg: "A\xE7\xF2 no \xE9s del meu gust, torna-ho a repetir."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 39809dea4385a0241b6b1726148907c3, type: 2}
+    liniaDialeg: "Asegura't de fer-ho b\xE9 esta vegada."

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 47e022434372c944aa133e07843dc0ea
+guid: 465edce494f68444bb3a44492896ec54
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8894186740977116944
-    second: "Ramo\u0301n_0"
+      213: 1186297507653794281
+    second: Marc_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -98,17 +98,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "Ramo\u0301n_0"
+      name: Marc_0
       rect:
         serializedVersion: 2
-        x: 226
-        y: 32
-        width: 675
-        height: 651
+        x: 346
+        y: 103
+        width: 651
+        height: 839
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0f8d1125840819480800000000000000
-      internalID: -8894186740977116944
+      spriteID: 9e9b2a54c43967010800000000000000
+      internalID: 1186297507653794281
       vertices: []
       indices: 
       edges: []
@@ -137,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "Ramo\u0301n_0": -8894186740977116944
+      Marc_0: 1186297507653794281
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Rosa
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.DialogoPersonaje
   nomPersonatge: Rosa
-  imatgePersonatge: {fileID: 21300000, guid: cd5408ed6c429984b99404834cda5398, type: 3}
+  imatgePersonatge: {fileID: 21300000, guid: 47380a75cf87b0840ab91b5102622de9, type: 3}
   costat: 0

@@ -13,7 +13,29 @@ MonoBehaviour:
   m_Name: Nivell6_demanda
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
   tornDialegLlista:
-  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: Hola profe
   - <Personatge>k__BackingField: {fileID: 11400000, guid: b7be72f450179a44eac55c762f369735, type: 2}
-    liniaDialeg: Hola cooooooo
+    liniaDialeg: Bona nit xiquets, m'anomene Marc.
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: Bon nit, senyor.
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: b7be72f450179a44eac55c762f369735, type: 2}
+    liniaDialeg: "Passejava pel bosc i m'ha arribat una olor deliciosa que venia d'ac\xED."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: b7be72f450179a44eac55c762f369735, type: 2}
+    liniaDialeg: Per casualitat, no haureu cuinat peix?
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: "S\xED, peix al forn, concretament."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: b7be72f450179a44eac55c762f369735, type: 2}
+    liniaDialeg: "Quina meravella! Aix\xED doncs, em podr\xEDeu preparar un plat espl\xE8ndid?"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
+    liniaDialeg: "Per descomptat que s\xED, senyor Marc!"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: b7be72f450179a44eac55c762f369735, type: 2}
+    liniaDialeg: "Excel\xB7lent. Tinc un antull de sushi... Sabeu com es prepara?"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: "Doncs... s\xE9 que porta {arr\xF2s} i {peix}, per\xF2 no s\xE9 com es diu el que l'envolta."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: b7be72f450179a44eac55c762f369735, type: 2}
+    liniaDialeg: "S'anomena {nori}, que significa alga en japon\xE9s. No patiu, jo vos en deixe una mica."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "Perfecte! Moltes gr\xE0cies, senyor Marc. \xC9s molt amable."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: Espere un moment i de seguida li'n fem. :)
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: b7be72f450179a44eac55c762f369735, type: 2}
+    liniaDialeg: "D'acord. I recordeu que la paci\xE8ncia en la cuina \xE9s fonamental."

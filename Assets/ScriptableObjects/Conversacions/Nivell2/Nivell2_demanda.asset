@@ -34,11 +34,11 @@ MonoBehaviour:
 
 '
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 6de7be02d879aeb41a4b1e567dc85259, type: 2}
-    liniaDialeg: 'Tinc molta gana de menjar pasta, en teniu?
+    liniaDialeg: 'Tinc molta gana de menjar {pasta}, en teniu?
 
 '
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: "Justament pasta\u2026\r\n"
+    liniaDialeg: "Justament {pasta}\u2026\r\n"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
     liniaDialeg: "I tant que S\xCD!! Sempre duc un pot d'espaguetis baix del barret de cuinera per a emerg\xE8ncies.\r\n"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 6de7be02d879aeb41a4b1e567dc85259, type: 2}

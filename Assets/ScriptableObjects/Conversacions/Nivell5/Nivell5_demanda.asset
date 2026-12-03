@@ -13,7 +13,33 @@ MonoBehaviour:
   m_Name: Nivell5_demanda
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
   tornDialegLlista:
-  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: Hola profe
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 39809dea4385a0241b6b1726148907c3, type: 2}
-    liniaDialeg: Hola cooooooo
+    liniaDialeg: "Bona nit\u2026 *badall*"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 39809dea4385a0241b6b1726148907c3, type: 2}
+    liniaDialeg: "Aquesta paradeta \xE9s nova? No recordava res igual per la zona."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "Bona nit! Hui \xE9s el primer dia que estem ac\xED."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "Per cert, no m'he presentat, hahaha quins modals! Jo soc Ramon, i vost\xE9?"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 39809dea4385a0241b6b1726148907c3, type: 2}
+    liniaDialeg: '*badall* Jo soc Thor, el pescador.'
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: Encantat Thor! Sembles cansat.
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
+    liniaDialeg: Has estat dormint tot el dia?
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 39809dea4385a0241b6b1726148907c3, type: 2}
+    liniaDialeg: "S\xED, jo vaig a pescar de nit i pel dia dorm."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 39809dea4385a0241b6b1726148907c3, type: 2}
+    liniaDialeg: "M'he al\xE7at en molta gana, per\xF2 no s\xE9 on podria menjar."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "Doncs, est\xE0s al lloc indicat, nosaltres cuinem tota classe de plats."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 39809dea4385a0241b6b1726148907c3, type: 2}
+    liniaDialeg: "Quina meravella xics. I b\xE9, qu\xE8 me podeu fer?"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: Veig que portes {peix} al poal. Si ens deixes te'n podem cuinar un de ben bo.
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 39809dea4385a0241b6b1726148907c3, type: 2}
+    liniaDialeg: "Bona idea. M'agradaria que el cuin\xE0reu al forn, podeu per a mi?"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 9bba4d8f610e32b49af8b183ccbd75b3, type: 2}
+    liniaDialeg: "Clar que s\xED!"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: fb2f071c4582b3c4682a9aed5b74c829, type: 2}
+    liniaDialeg: Vinga {input name}, a cuinar!!!

@@ -13,7 +13,13 @@ MonoBehaviour:
   m_Name: "Nivell5_valoraci\xF3Positiva"
   m_EditorClassIdentifier: Assembly-CSharp::UnDiaAlBosc.ConversacionSO
   tornDialegLlista:
-  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
-    liniaDialeg: "Ac\xED tens Fina"
   - <Personatge>k__BackingField: {fileID: 11400000, guid: 39809dea4385a0241b6b1726148907c3, type: 2}
-    liniaDialeg: "Qu\xE8 bo!!! Coooo"
+    liniaDialeg: "Per les barbes d'Odin, a\xE7\xF2 s\xED qu\xE8 \xE9s un peix de qualitat!"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 39809dea4385a0241b6b1726148907c3, type: 2}
+    liniaDialeg: M'ha agradat molt el menjar, xics, teniu talent.
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: "Moltes gr\xE0cies Thor."
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 39809dea4385a0241b6b1726148907c3, type: 2}
+    liniaDialeg: "Vaig a pescar m\xE9s peixos, bona nit!"
+  - <Personatge>k__BackingField: {fileID: 11400000, guid: 4e3ca43ee66c7a64a907f3bb1742ab56, type: 2}
+    liniaDialeg: Bona nit!
