@@ -47,6 +47,11 @@ namespace UnDiaAlBosc
         [SerializeField] private DialegManager dialegManager;
         [SerializeField] private AnimationManager animationManager;
         [SerializeField] private TutorialManager tutorialManager;
+        [SerializeField] private AudioManager audioManager;
+
+        [Header("Música")]
+        [SerializeField] private AudioClip musicaCiutatDia;
+        [SerializeField] private AudioClip musicaBoscDia;
 
         [Header("Cinemàtiques")]
         [SerializeField] private ConversacionSO convInicial;
@@ -223,10 +228,12 @@ namespace UnDiaAlBosc
             {
                 case FaseJoc.CiutatDia:
                     levelManager.canviarFons(0);
+                    if (audioManager != null) audioManager.PlayMusic(musicaCiutatDia);
                     dialegManager.IniciarDialeg(convInicial, marxaAlBosc);
                     break;
                 case FaseJoc.BoscDia:
                     levelManager.canviarFons(1);
+                    if (audioManager != null) audioManager.PlayMusic(musicaBoscDia);
                     canvaCinematiques.SetActive(true);
                     dialegManager.IniciarDialeg(convBosc, mostrarMostrador);
                     break;

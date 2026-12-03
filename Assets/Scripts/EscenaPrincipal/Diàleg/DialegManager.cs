@@ -20,7 +20,8 @@ namespace UnDiaAlBosc
         [SerializeField] private TextMeshProUGUI nomPersonatge1;
         [SerializeField] private TextMeshProUGUI nomPersonatge2;
         [SerializeField] private TextMeshProUGUI textDialeg;
-        
+        [SerializeField] private EfecteMaquinaEscriure maquinaEscriure;
+
         private string nomJugador;
 
         private Queue<DialogoTurno> tornDialegCua;
@@ -64,8 +65,23 @@ namespace UnDiaAlBosc
                 DialogoTurno tornDialeg = tornDialegCua.Dequeue();
                 LimpiarDialeg();
                 SetPersonatge(tornDialeg.Personatge);
-                textDialeg.text = FormatearTexto(tornDialeg.LiniaDialeg);
-                yield return new WaitUntil(() => Input.GetKeyDown(KeyCode.Space) || Input.GetMouseButtonDown(0));
+
+                string textProcessat = FormatearTexto(tornDialeg.LiniaDialeg);
+                maquinaEscriure.IniciarEscritura(textProcessat);
+
+                yield return null;
+
+                while (maquinaEscriure.EstaEscrivint)
+                {
+                    if (Input.GetKeyDown(KeyCode.Space))
+                    {
+                        maquinaEscriure.CompletarDeCop();
+                    }
+                    yield return null;
+                }
+
+                yield return null;
+                yield return new WaitUntil(() => Input.GetKeyDown(KeyCode.Space));
                 yield return null;
             }
 
