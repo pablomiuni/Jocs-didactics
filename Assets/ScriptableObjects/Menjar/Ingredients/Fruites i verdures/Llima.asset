@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 0
   imatge: {fileID: 1424617114, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: Llima
-  descripcio: "Fruita coneguda per ser \xE0cida, aportant vitamina C i augmenta l'absorci\xF3 de ferro d\u2019altres aliments."
+  descripcio: "Fruita molt \xE0cida que saboritza els plats. Si la juntes amb un poc de mel, te cura el mal de gola."
   grupAlimentari: 2
   platsPertanyen:
   - {fileID: 11400000, guid: 523036ffb60cbf04a88d94e23e5f47bd, type: 2}

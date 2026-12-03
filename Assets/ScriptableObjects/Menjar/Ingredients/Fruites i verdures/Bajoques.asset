@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 0
   imatge: {fileID: -1507578074, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: Bajoques
-  descripcio: "Verdura f\xE0cilment reconeixible la qual nodreix el cos amb minerals, fibra i vitamines."
+  descripcio: "Verdura allargada de color verd que \xE9s essencial per a fer una bona paella Valenciana."
   grupAlimentari: 2
   platsPertanyen:
   - {fileID: 11400000, guid: f20096256b2b0124fb91a8b4ebae9c8d, type: 2}

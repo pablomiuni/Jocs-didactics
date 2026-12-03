@@ -15,7 +15,7 @@ MonoBehaviour:
   desbloquejatPerDefecte: 0
   imatge: {fileID: -167674881, guid: 0ef8dd6bcc9a82d48b8af72caca6c0a1, type: 3}
   nom: Ceba
-  descripcio: "Verdura feta servir per a donar m\xE9s sabor als plats la qual aporta potassi, fibra i vitamina C."
+  descripcio: "Verdura que serveix per a donar m\xE9s sabor als plats. Ves en compte al tallar-la perqu\xE8 et fa plorar. "
   grupAlimentari: 2
   platsPertanyen:
   - {fileID: 11400000, guid: 1ab440798e5303f429b0beff28298aba, type: 2}
